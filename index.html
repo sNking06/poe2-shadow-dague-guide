@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoE 2 (1.0) — Guide &amp; Leveling Shadow Dague (Sans Pièges)</title>
+  <meta name="description" content="Guide interactif et plan de leveling Actes 1 à 6 pour le Shadow 100 % Dague sur Path of Exile 2 Version 1.0 (Conquerors of Wraeclast)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Topbar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.5 17.5 3 6V3h3l11.5 11.5" />
+            <path d="M13 19l6-6" />
+            <path d="M16 16l4 4" />
+            <path d="M19 21l2-2" />
+          </svg>
+        </span>
+        <span>SHADOW DAGUE 1.0</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#patch-1-0">Patch 1.0</a>
+        <a href="#boucle">Mécaniques</a>
+        <a href="#leveling">Leveling A1–A6</a>
+        <a href="#archetypes">Archétypes</a>
+        <a href="#arsenal">Gemmes</a>
+        <a href="#ascendancies">Ascendancies</a>
+        <a href="#outils">Regex &amp; Gear</a>
+      </nav>
+
+      <div class="topbar-progress" title="Progression de la checklist de leveling">
+        <span id="topbar-progress-text">0%</span>
+        <div class="mini-meter" aria-hidden="true">
+          <div class="mini-meter-fill" id="topbar-progress-bar"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <img
+      src="./assets/hero-shadow.jpg"
+      alt="Assassin Shadow de Path of Exile 2 émergeant de la brume furtive avec deux dagues runiques et son clone d'ombre"
+      class="hero-bg"
+      fetchpriority="high"
+    />
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-kicker">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Path of Exile 2 • Release 1.0 — Conquerors of Wraeclast</span>
+      </div>
+
+      <h1>Shadow <span>100 % Dague</span><br />Guide &amp; Leveling</h1>
+      <p class="hero-subtitle">
+        Compagnon second écran pour le lancement du <strong>11 décembre 2026 (20h00 CET)</strong> :
+        gameplay furtif <strong>Stealth / Ambush / Darkness / Shades</strong>, plan Actes 1 à 6 interactif,
+        liens de gemmes visuels et <strong>zéro piège</strong>.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#leveling">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          Ouvrir le Plan Leveling A1–A6
+        </a>
+        <a class="btn btn-secondary" href="#outils">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Regex Vendeurs
+        </a>
+      </div>
+
+      <div class="hero-stats-strip">
+        <div class="hero-stat">
+          <span class="hero-stat-label">Lancement 1.0 (CET)</span>
+          <span class="hero-stat-value" id="launch-countdown">11 déc. • 20h00</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-label">Route Campagne</span>
+          <span class="hero-stat-value poison">Dual Dague Poison</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-label">Ascendancy #1</span>
+          <span class="hero-stat-value eclipse">Assassin (0 Traps)</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-label">Spirit Cible</span>
+          <span class="hero-stat-value">120 (Grim + Cloak)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Section 1: 3 Critical 1.0 Changes -->
+    <section class="section" id="patch-1-0" aria-labelledby="patch-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">01 • Règles d'or du patch</span>
+          <h2 id="patch-heading">Les 3 Changements de la 1.0 à Ne Pas Rater</h2>
+          <p class="section-desc">Ce qui change radicalement votre arbre passif et vos crafts par rapport aux habitudes d'Early Access.</p>
+        </div>
+      </div>
+
+      <div class="patch-grid">
+        <article class="patch-card crit">
+          <span class="patch-tag">Crit Rework 1.0</span>
+          <h3>Le Crit Chance vient du Stuff</h3>
+          <p>
+            La quasi-totalité des sources d'<em>Increased Critical Strike Chance</em> a été retirée de l'arbre passif et des joyaux.
+            Les dagues montent jusqu'à <strong>+66 % local Crit Chance</strong> (plus les gants et l'Ascendancy). L'arbre sert au <em>Crit Damage</em>, à l'Attack Speed et à l'Accuracy.
+          </p>
+        </article>
+
+        <article class="patch-card poison">
+          <span class="patch-tag">Poison &amp; Necrotic Poison</span>
+          <h3>Plus de « Chance to Poison » générique</h3>
+          <p>
+            Durée de base du poison : <strong>4 secondes</strong>. L'arbre et les joyaux ne donnent plus de chance générique d'empoisonner : utilisez les skills natifs (<code>Viper Strike</code>, <code>Pestilent Volley</code>) et leurs supports. Le nouveau <strong>Necrotic Poison</strong> échappe à la limite de stacks simultanés.
+          </p>
+        </article>
+
+        <article class="patch-card dual">
+          <span class="patch-tag">Dual Wielding Dagues</span>
+          <h3>Double Dague obligatoire dès le Niv. 1</h3>
+          <p>
+            Le Dual Wielding booste directement vos gemmes : <strong>+1 poison simultané</strong> sur <code>Viper Strike</code>, <strong>+30 % more Attack Speed</strong> sur <code>Blade of Night</code>, et débloque le contre défensif <code>Duplicity</code>. Utilisez l'astuce de la plage dès le niveau 1 !
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Combat Loop Diagram -->
+    <section class="section" id="boucle" aria-labelledby="loop-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">02 • Schéma interactif</span>
+          <h2 id="loop-heading">La Boucle de Combat Shadow Dague</h2>
+          <p class="section-desc">Cliquez sur chaque nœud du schéma pour voir son rôle exact en mapping et sur les boss.</p>
+        </div>
+      </div>
+
+      <div class="loop-shell">
+        <div class="loop-svg-wrap">
+          <svg class="loop-svg" viewBox="0 0 680 340" role="img" aria-label="Diagramme interactif de la boucle Stealth, Ambush, Darkness, Guard et Eclipse">
+            <defs>
+              <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#d4af5a" />
+              </marker>
+              <marker id="arrow-poison" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399" />
+              </marker>
+              <marker id="arrow-eclipse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#b46cff" />
+              </marker>
+            </defs>
+
+            <!-- Connectors -->
+            <path d="M 185 88 L 246 88" stroke="#d4af5a" stroke-width="2.2" fill="none" marker-end="url(#arrow-gold)" />
+            <path d="M 426 88 L 486 88" stroke="#b46cff" stroke-width="2.2" fill="none" marker-end="url(#arrow-eclipse)" />
+            <path d="M 578 130 L 578 205" stroke="#b46cff" stroke-width="2.2" fill="none" marker-end="url(#arrow-eclipse)" />
+            <path d="M 518 130 C 480 175, 420 185, 386 212" stroke="#d4af5a" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#arrow-gold)" />
+            <path d="M 336 130 C 336 185, 220 205, 162 212" stroke="#34d399" stroke-width="2.2" fill="none" marker-end="url(#arrow-poison)" />
+            <path d="M 96 212 C 62 175, 62 150, 88 130" stroke="#34d399" stroke-width="2.2" fill="none" marker-end="url(#arrow-poison)" />
+
+            <!-- Node 1: Shroud -->
+            <g class="loop-node is-active" data-loop="shroud" tabindex="0" role="button" aria-label="Shroud : Stealth, Blind et Shade">
+              <rect x="20" y="44" width="165" height="84" rx="12" fill="#141826" stroke="#b46cff" stroke-width="1.8" />
+              <text x="102" y="75" text-anchor="middle" fill="#d8b4fe" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">1 • ENTRÉE</text>
+              <text x="102" y="96" text-anchor="middle" fill="#ffffff" font-family="Cinzel, serif" font-size="16" font-weight="700">SHROUD</text>
+              <text x="102" y="114" text-anchor="middle" fill="#a8abb8" font-family="Inter, sans-serif" font-size="11">Stealth • Blind • Shade</text>
+            </g>
+
+            <!-- Node 2: Ambush -->
+            <g class="loop-node" data-loop="ambush" tabindex="0" role="button" aria-label="Ambush : Viper Strike et Blade of Night">
+              <rect x="252" y="44" width="174" height="84" rx="12" fill="#141826" stroke="#34d399" stroke-width="1.8" />
+              <text x="339" y="75" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2 • FRAPPE</text>
+              <text x="339" y="96" text-anchor="middle" fill="#ffffff" font-family="Cinzel, serif" font-size="16" font-weight="700">AMBUSH</text>
+              <text x="339" y="114" text-anchor="middle" fill="#a8abb8" font-family="Inter, sans-serif" font-size="11">Dash • Burst • Engulf</text>
+            </g>
+
+            <!-- Node 3: Darkness & Glory -->
+            <g class="loop-node" data-loop="darkness" tabindex="0" role="button" aria-label="Darkness et Glory via Grim Bargain">
+              <rect x="492" y="44" width="170" height="84" rx="12" fill="#141826" stroke="#d4af5a" stroke-width="1.8" />
+              <text x="577" y="75" text-anchor="middle" fill="#f0d58c" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">3 • RESSOURCE</text>
+              <text x="577" y="96" text-anchor="middle" fill="#ffffff" font-family="Cinzel, serif" font-size="15" font-weight="700">DARKNESS</text>
+              <text x="577" y="114" text-anchor="middle" fill="#a8abb8" font-family="Inter, sans-serif" font-size="11">Crits • Remnants → Glory</text>
+            </g>
+
+            <!-- Node 4: Reset on Kill -->
+            <g class="loop-node" data-loop="reset" tabindex="0" role="button" aria-label="Reset sur Kill en mapping">
+              <rect x="24" y="216" width="184" height="82" rx="12" fill="#111b1a" stroke="#34d399" stroke-width="1.8" />
+              <text x="116" y="246" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">MAPPING LOOP</text>
+              <text x="116" y="267" text-anchor="middle" fill="#ffffff" font-family="Cinzel, serif" font-size="15" font-weight="700">KILL RESET</text>
+              <text x="116" y="285" text-anchor="middle" fill="#a8abb8" font-family="Inter, sans-serif" font-size="11">Reset CD Shroud + Killstreak</text>
+            </g>
+
+            <!-- Node 5: Cloak of Darkness -->
+            <g class="loop-node" data-loop="cloak" tabindex="0" role="button" aria-label="Cloak of Darkness : Guard défensif">
+              <rect x="246" y="216" width="194" height="82" rx="12" fill="#171622" stroke="#d4af5a" stroke-width="1.8" />
+              <text x="343" y="246" text-anchor="middle" fill="#f0d58c" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SPIRIT DÉFENSIF</text>
+              <text x="343" y="267" text-anchor="middle" fill="#ffffff" font-family="Cinzel, serif" font-size="14" font-weight="700">CLOAK OF DARKNESS</text>
+              <text x="343" y="285" text-anchor="middle" fill="#a8abb8" font-family="Inter, sans-serif" font-size="11">1 Darkness → 10 Guard (4s)</text>
+            </g>
+
+            <!-- Node 6: Eclipse -->
+            <g class="loop-node" data-loop="eclipse" tabindex="0" role="button" aria-label="Eclipse : Ultime 100 Glory">
+              <rect x="478" y="216" width="184" height="82" rx="12" fill="#1c1329" stroke="#b46cff" stroke-width="2" />
+              <text x="570" y="246" text-anchor="middle" fill="#d8b4fe" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">ULTIME • 100 GLORY</text>
+              <text x="570" y="267" text-anchor="middle" fill="#ffffff" font-family="Cinzel, serif" font-size="16" font-weight="700">ECLIPSE</text>
+              <text x="570" y="285" text-anchor="middle" fill="#a8abb8" font-family="Inter, sans-serif" font-size="11">Spam Ambush + Shades</text>
+            </g>
+          </svg>
+        </div>
+
+        <aside class="loop-inspector" id="loop-inspector" aria-live="polite">
+          <span class="loop-inspector-badge" id="loop-badge">1 • Entrée furtive</span>
+          <h3 id="loop-title">Shroud (Stealth + Blind + Shade)</h3>
+          <p id="loop-desc">
+            Interrompt votre animation en cours, vous propulse en Stealth sans malus de vitesse, aveugle les monstres proches et laisse un clone (Shade) qui attire l'aggro.
+          </p>
+          <div class="loop-inspector-tip" id="loop-tip">
+            <strong>Astuce 1.0 :</strong> Vous pouvez lancer <code>Whispers of the Damned</code> ou <code>Ethereal Knives</code> en Ambush <em>sans briser</em> votre Stealth. Ne sprintez jamais dans un cône de détection ennemi !
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Leveling Plan Acts 1 to 6 -->
+    <section class="section" id="leveling" aria-labelledby="leveling-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">03 • Compagnon de campagne interactif</span>
+          <h2 id="leveling-heading">Plan de Leveling Actes 1 à 6 (Niv. 1 → 65)</h2>
+          <p class="section-desc">Cochez vos étapes en direct — votre progression et votre jauge de Spirit sont sauvegardées localement dans le navigateur.</p>
+        </div>
+        <button type="button" class="btn btn-ghost" id="reset-progress-btn">Réinitialiser la progression</button>
+      </div>
+
+      <!-- HUD: Global Checklist Progress + Live Spirit Gauge -->
+      <div class="tracker-hud">
+        <div class="hud-box">
+          <div class="hud-top">
+            <h3 class="hud-title">Progression Campagne</h3>
+            <span class="hud-metric" id="campaign-progress-label">0 / 19 objectifs</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="campaign-progressbar">
+            <div class="progress-bar-fill" id="campaign-progress-fill"></div>
+          </div>
+          <span style="font-size: 0.8rem; color: var(--text-muted);">
+            Astuce : utilisez <kbd>Ctrl/Cmd + F</kbd> — les onglets utilisent <code>hidden="until-found"</code> pour rester trouvables.
+          </span>
+        </div>
+
+        <div class="hud-box">
+          <div class="hud-top">
+            <h3 class="hud-title">Jauge de Spirit (Objectif : 120)</h3>
+            <span class="hud-metric" id="spirit-total-label">0 / 120 Spirit</span>
+          </div>
+          <div class="spirit-track" aria-hidden="true">
+            <div class="spirit-seg" data-spirit-seg="a1-spirit" title="Acte 1 : King in the Mists (+30)"></div>
+            <div class="spirit-seg" data-spirit-seg="a3-spirit" title="Acte 3 : Ignagduk (+30)"></div>
+            <div class="spirit-seg" data-spirit-seg="a56-spirit" title="Actes 5-6 : Quête Spirit (+40)"></div>
+            <div class="spirit-seg" data-spirit-seg="maps-spirit" title="Amulette / Torse / Soul Core (+20)"></div>
+          </div>
+          <div class="spirit-pills">
+            <span class="spirit-pill" id="pill-grim">Grim Bargain (60 Spirit)</span>
+            <span class="spirit-pill" id="pill-cloak">Cloak of Darkness (+60 = 120 Spirit)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Accessible Tabs (modern-web-guidance) -->
+      <div class="tabs" id="leveling-tabs">
+        <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="Actes de la campagne Path of Exile 2">
+          <button type="button" role="tab" id="tab-a1" aria-selected="true" focusgroupstart>Acte 1 <span class="tab-lvl">Niv. 1–15</span></button>
+          <button type="button" role="tab" id="tab-a2" aria-selected="false">Acte 2 <span class="tab-lvl">Niv. 16–28</span></button>
+          <button type="button" role="tab" id="tab-a3" aria-selected="false">Acte 3 <span class="tab-lvl">Niv. 29–40</span></button>
+          <button type="button" role="tab" id="tab-a4" aria-selected="false">Acte 4 <span class="tab-lvl">Niv. 41–50</span></button>
+          <button type="button" role="tab" id="tab-a56" aria-selected="false">Actes 5 &amp; 6 <span class="tab-lvl">Niv. 51–65</span></button>
+          <button type="button" role="tab" id="tab-maps" aria-selected="false">Maps 1.0 <span class="tab-lvl">Endgame</span></button>
+        </div>
+
+        <div class="tabpanels-stack">
+          <!-- ACTE 1 -->
+          <div role="tabpanel" aria-labelledby="tab-a1" tabindex="0">
+            <div class="panel-inner">
+              <div class="act-banner-note">
+                <span>🗡️</span>
+                <div>
+                  <strong>Astuce Plage Niveau 1 (Dual Wield instantané) :</strong> Ramassez la première dague sur le zombie <em>sans l'équiper</em>, puis respawnez au checkpoint pour recevoir une seconde dague immédiatement. Laissez le piège de départ de côté.
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Checklist Acte 1</h3>
+                <ul class="checklist">
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a1-beach" />
+                      <span class="check-text">Récupérer 2 dagues sur la plage (Dual Wield) + <code>Shroud</code> <span class="check-badge trick">ASTUCE</span></span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a1-spirit" data-spirit-value="30" />
+                      <span class="check-text">Freythorn : tuer <strong>King in the Mists</strong> et consommer le crâne <span class="check-badge spirit">+30 SPIRIT</span></span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a1-vendor" />
+                      <span class="check-text">Acheter bottes <strong>Movement Speed</strong> (10–15 %) + dagues <em>Flat Phys</em></span>
+                    </label>
+                  </li>
+                </ul>
+
+                <div class="tree-box">
+                  <strong>Arbre passif (Niv. 1–15) :</strong> Zone Nord-Est (Dex/Int). Cherchez d'abord <em>Dégâts Physiques / Dagues</em>, <em>Attack Speed</em>, <em>Accuracy</em> et vos premiers nœuds de survie avant le boss d'Acte 1. Zéro point en Traps.
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Liens de Gemmes (Tier 1 → Tier 3)</h3>
+                <div class="gem-links-list">
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot poison"></span>Viper Strike</span>
+                      <span class="gem-role">Monocible / Boss (T1)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill support-poison">Deadly Poison I</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">Concentrated Area</span>
+                    </div>
+                  </div>
+
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot eclipse"></span>Blade of Night</span>
+                      <span class="gem-role">Clear + Engulf in Darkness (T3)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill">Magnified Area I</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">Brutality I</span>
+                    </div>
+                  </div>
+
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot gold"></span>Shroud &amp; Ethereal Knives</span>
+                      <span class="gem-role">Stealth + Ouverture (T1)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill support-eclipse">Shroud (Blind + Shade)</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">EK + Brutality I</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ACTE 2 -->
+          <div role="tabpanel" aria-labelledby="tab-a2" hidden="until-found">
+            <div class="panel-inner">
+              <div class="act-banner-note">
+                <span>☠️</span>
+                <div>
+                  <strong>Rotation de Clear Acte 2 :</strong> <code>Shroud</code> → <code>Viper Strike</code> (Ambush + <em>Virulent Burst</em>) → <code>Pestilent Volley</code> (bond arrière + <em>Gas Cloud</em> qui propage votre plus gros poison) → Kill = <strong>Reset instantané de Shroud</strong>.
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Checklist Acte 2</h3>
+                <ul class="checklist">
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a2-pestilent" />
+                      <span class="check-text">Débloquer <code>Pestilent Volley</code> (Tier 3) pour le clear poison en zone</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a2-asc1" />
+                      <span class="check-text"><strong>1re Ascendancy (Sekhemas)</strong> → Assassin : <code>Killstreak</code> ou <code>Lethal Venom</code> <span class="check-badge asc">2 PTS</span></span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a2-daggers" />
+                      <span class="check-text">Mettre à jour les deux dagues (Niv. 20–24) + socket <em>Iron Rune</em></span>
+                    </label>
+                  </li>
+                </ul>
+
+                <div class="tree-box">
+                  <strong>Arbre passif (Niv. 16–28) :</strong> Prenez les clusters <em>Poison Magnitude</em>, <em>Poison Duration</em>, <em>Dual Wield Attack Speed</em> et les nœuds hybrides <em>Evasion / Energy Shield</em>.
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Liens de Gemmes Acte 2</h3>
+                <div class="gem-links-list">
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot poison"></span>Pestilent Volley</span>
+                      <span class="gem-role">Clear &amp; Recul (T3)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill">Magnified Area I</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill support-poison">Deadly Poison I</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill support-poison">Multiple Poison</span>
+                    </div>
+                  </div>
+
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot poison"></span>Viper Strike</span>
+                      <span class="gem-role">Boss / Rares (T1)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill support-poison">Deadly Poison I</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">Rapid Attacks I</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">Concentrated Area</span>
+                    </div>
+                  </div>
+
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot eclipse"></span>Grim Bargain (Niv. 26)</span>
+                      <span class="gem-role">Spirit Gem • 60 Spirit</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill support-eclipse">+5 Darkness sur Coup Critique</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">+10 % Darkness consommée</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ACTE 3 -->
+          <div role="tabpanel" aria-labelledby="tab-a3" hidden="until-found">
+            <div class="panel-inner">
+              <div class="act-banner-note">
+                <span>🔮</span>
+                <div>
+                  <strong>Cap des 60 Spirit natifs :</strong> Dès qu'Ignagduk tombe à l'Azak Bog, vous atteignez 60 Spirit sans rien sur votre stuff — activez <strong>Grim Bargain</strong> pour générer de la Darkness en continu sur les boss !
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Checklist Acte 3</h3>
+                <ul class="checklist">
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a3-spirit" data-spirit-value="30" />
+                      <span class="check-text">Azak Bog : tuer <strong>Ignagduk, the Bog Witch</strong> et consommer le crâne <span class="check-badge spirit">+30 SPIRIT</span></span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a3-whispers" />
+                      <span class="check-text">Débloquer <code>Whispers of the Damned</code> (T5 — castable en Stealth !)</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a3-asc2" />
+                      <span class="check-text"><strong>2e Ascendancy (Trial of Chaos)</strong> → 2e Notable Assassin <span class="check-badge asc">4 PTS</span></span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a3-res" />
+                      <span class="check-text">Monter vos résistances élémentaires à 45–50 %+ avant l'Acte 4</span>
+                    </label>
+                  </li>
+                </ul>
+
+                <div class="tree-box">
+                  <strong>Arbre passif (Niv. 29–40) :</strong> Consolidez l'Evasion/ES et la précision. Si vous prévoyez un pivot <strong>Crit / Darkness</strong> plus tard, commencez à vous rapprocher des clusters <em>Critical Damage Bonus</em>.
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Ajouts Gemmes (Tier 5 &amp; Tier 7)</h3>
+                <div class="gem-links-list">
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot eclipse"></span>Whispers of the Damned</span>
+                      <span class="gem-role">Malédiction Stealth (T5)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill support-eclipse">Ne brise PAS le Stealth</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">Cooldown Recovery I</span>
+                    </div>
+                  </div>
+
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot gold"></span>Shadow Assault / Extraction</span>
+                      <span class="gem-role">Shades &amp; Burst (T5 / T7)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill">Rapid Attacks I</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">Corrosion (Armor Break)</span>
+                    </div>
+                  </div>
+
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot gold"></span>Whirling Blades</span>
+                      <span class="gem-role">Mobilité Dague (T7)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill">Attack Speed / Utility</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ACTE 4 -->
+          <div role="tabpanel" aria-labelledby="tab-a4" hidden="until-found">
+            <div class="panel-inner">
+              <div class="act-banner-note warning">
+                <span>⚡</span>
+                <div>
+                  <strong>Préparez les Actes 5 &amp; 6 :</strong> L'Acte 4 est le vrai moment de dépenser vos <em>Artificer's Orbs</em>, <em>Whetstones</em> et <em>Essences</em> sur deux nouvelles bases de dagues, et de verrouiller <strong>Duplicity</strong> sur une touche réflexe.
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Checklist Acte 4</h3>
+                <ul class="checklist">
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a4-duplicity" />
+                      <span class="check-text">Débloquer <code>Duplicity</code> (Tier 9 — contre/TP dans le dos, requiert Dual Daggers)</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a4-craft" />
+                      <span class="check-text">Premier vrai craft sur 2 dagues Niv. 42–48 (Flat Phys + % Phys / AS ou Local Crit)</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a4-flasks" />
+                      <span class="check-text">Mettre à niveau Life Flask (récupération rapide/instantanée) &amp; Mana Flask</span>
+                    </label>
+                  </li>
+                </ul>
+
+                <div class="tree-box">
+                  <strong>Survie Acte 4 :</strong> Ne négligez pas l'Evasion + ES. Ajoutez <code>Ghost Dance</code> si vous avez du Spirit excédentaire, et utilisez <code>Duplicity</code> pour absorber les gros slams télégraphiés.
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Setup Défensif &amp; Utilitaire</h3>
+                <div class="gem-links-list">
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot eclipse"></span>Duplicity</span>
+                      <span class="gem-role">Contre / TP derrière boss (T9)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill support-eclipse">Shade encaisse le coup</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">Cooldown Recovery</span>
+                    </div>
+                  </div>
+
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot poison"></span>Noyau DPS Acte 4</span>
+                      <span class="gem-role">Liens 4-Socket</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill support-poison">Deadly Poison</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill support-poison">Swift Affliction</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">Rapid Attacks</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ACTES 5 & 6 -->
+          <div role="tabpanel" aria-labelledby="tab-a56" hidden="until-found">
+            <div class="panel-inner">
+              <div class="act-banner-note">
+                <span>🌘</span>
+                <div>
+                  <strong>Power Spike Final 1.0 (Oriath — 24 nouvelles zones, 18 boss) :</strong> Vous débloquez la trinité endgame du Shadow : <code>Blade Vortex</code> (T11), <code>Cloak of Darkness</code> (Niv. 58) et l'ultime <code>Eclipse</code> (T13).
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Checklist Actes 5 &amp; 6</h3>
+                <ul class="checklist">
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a56-spirit" data-spirit-value="40" />
+                      <span class="check-text">Récupérer le dernier bonus de campagne Spirit (total 100 natif) <span class="check-badge spirit">+40 SPIRIT</span></span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a56-cloak" />
+                      <span class="check-text">Niv. 58 : acheter <code>Cloak of Darkness</code> (60 Spirit — 10 Guard / Darkness)</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="a56-eclipse" />
+                      <span class="check-text">Débloquer <code>Blade Vortex</code> (T11) et l'ultime <code>Eclipse</code> (T13 — 100 Glory)</span>
+                    </label>
+                  </li>
+                </ul>
+
+                <div class="tree-box">
+                  <strong>Routine Boss Fin de Campagne :</strong> <code>Shroud</code> → <code>Whispers of the Damned</code> → monter 100 Glory via crits (<code>Grim Bargain</code>) → lancer <strong>Eclipse</strong> → spammer vos attaques Ambush pendant que vos Shades les copient.
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Déblocages Majeurs (T11 → T13)</h3>
+                <div class="gem-links-list">
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot eclipse"></span>Eclipse</span>
+                      <span class="gem-role">Ultime Boss • 100 Glory (T13)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill support-eclipse">Toutes attaques = Stealth</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">Shades figées &amp; miroir</span>
+                    </div>
+                  </div>
+
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot gold"></span>Cloak of Darkness (Niv. 58)</span>
+                      <span class="gem-role">Spirit Défensif • 60 Spirit</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill">10 Guard / Darkness (4s)</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill support-eclipse">Couplé à Grim Bargain</span>
+                    </div>
+                  </div>
+
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot poison"></span>Blade Vortex</span>
+                      <span class="gem-role">Tourbillon de lames (T11)</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill">Durée par nombre de hits</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">DPS orbital continu</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MAPS 1.0 -->
+          <div role="tabpanel" aria-labelledby="tab-maps" hidden="until-found">
+            <div class="panel-inner">
+              <div class="act-banner-note">
+                <span>🗺️</span>
+                <div>
+                  <strong>Entrée Atlas (*Conquerors of Wraeclast* — 75 points) :</strong> Ne pivotez vers la variante <em>Crit / Darkness</em> que lorsque vos <strong>deux dagues ont +40–66 % Local Crit Chance</strong>. Sinon, restez Poison jusqu'aux maps rouges !
+                </div>
+              </div>
+
+              <div class="panel-col">
+                <h3>Checklist Pré-Maps</h3>
+                <ul class="checklist">
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="maps-spirit" data-spirit-value="20" />
+                      <span class="check-text">Obtenir <strong>+20 Spirit</strong> (Amulette / Torse / Soul Core) → 120 Spirit total <span class="check-badge spirit">+20 SPIRIT</span></span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="maps-res" />
+                      <span class="check-text">Capper Résistances Élémentaires à <strong>75 %</strong> + début Chaos Res</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="maps-asc3" />
+                      <span class="check-text"><strong>3e Ascendancy</strong> via clé Niv. 60+ (<em>Djinn Barya</em> / <em>Ultimatum</em>) <span class="check-badge asc">6 PTS</span></span>
+                    </label>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="panel-col">
+                <h3>Double Réservation Endgame</h3>
+                <div class="gem-links-list">
+                  <div class="gem-link-row">
+                    <div class="gem-link-header">
+                      <span class="gem-active-name"><span class="gem-dot eclipse"></span>Grim Bargain (60) + Cloak of Darkness (60)</span>
+                      <span class="gem-role">120 Spirit Total</span>
+                    </div>
+                    <div class="socket-chain">
+                      <span class="socket-pill support-eclipse">Crits → Darkness → Glory</span>
+                      <span class="socket-link-bar"></span>
+                      <span class="socket-pill">Darkness dépensée → Guard</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="tree-box">
+                  <strong>Critère de Pivot Endgame :</strong> Si vos dagues Niv. 60+ ont un gros roll <em>Flat Phys + Local Crit</em> et que vos gants ajoutent du Crit, passez en <strong>Crit / Blade of Night / Eclipse</strong>. Sinon, <strong>Assassin Poison</strong> détruit tout le contenu à moindre coût.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Endgame Archetypes with Custom Artwork -->
+    <section class="section" id="archetypes" aria-labelledby="archetypes-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">04 • Spécialisations Endgame</span>
+          <h2 id="archetypes-heading">Choisissez Votre Archétype 100 % Dague</h2>
+          <p class="section-desc">Deux identités pures sans aucun piège. Sélectionnez une carte pour filtrer et mettre en valeur ses gemmes clés dans l'arsenal ci-dessous.</p>
+        </div>
+      </div>
+
+      <div class="archetype-grid">
+        <article class="card poison-theme is-selected" data-archetype="poison">
+          <img src="./assets/archetype-poison.jpg" alt="Dagues incurvées d'assassin enduites de venin émeraude et brume toxique nécrotique" loading="lazy" />
+          <header>
+            <span class="card-badge">Meilleur League Starter</span>
+            <h3>Assassin Poison &amp; Virulent Burst</h3>
+          </header>
+          <div class="card-content">
+            <p>Fluide dès l'Acte 1, peu exigeant en équipement et redoutable sur les boss grâce au double stack Dual Wield et aux nuages de <strong>Necrotic Poison</strong>.</p>
+            <ul>
+              <li><strong>Noyau :</strong> <code>Shroud</code> → <code>Whispers</code> → <code>Viper Strike</code> → <code>Pestilent Volley</code> + <code>Eclipse</code></li>
+              <li><strong>Ascendancy :</strong> <code>Killstreak</code> → <code>Lethal Venom</code> → <code>Reaper's Touch</code></li>
+              <li><strong>Scaling :</strong> Flat Phys/Chaos, Poison Magnitude, Attack Speed</li>
+            </ul>
+          </div>
+          <footer>
+            <div class="archetype-meter">
+              <span>Budget: ★☆☆</span>
+              <span>Clear: ★★★★☆</span>
+              <span>Boss: ★★★★☆</span>
+            </div>
+            <button type="button" class="btn btn-secondary select-archetype-btn" data-target-archetype="poison">Actif : Poison</button>
+          </footer>
+        </article>
+
+        <article class="card eclipse-theme" data-archetype="eclipse">
+          <img src="./assets/archetype-eclipse.jpg" alt="Dagues runiques sous une éclipse violette entourées d'un tourbillon de lames spectrales" loading="lazy" />
+          <header>
+            <span class="card-badge">Plafond DPS Endgame</span>
+            <h3>Crit, Darkness &amp; Shades (Eclipse)</h3>
+          </header>
+          <div class="card-content">
+            <p>Explose les écrans dès que vous craftez deux dagues à haut <strong>Local Crit Chance</strong>. Vos crits chargent la Darkness, le Guard et l'ultime <strong>Eclipse</strong>.</p>
+            <ul>
+              <li><strong>Noyau :</strong> <code>Shroud</code> → <code>Ethereal Knives</code> → <code>Blade of Night</code> → <code>Shadow Extraction</code> / <code>Blade Vortex</code> + <code>Eclipse</code></li>
+              <li><strong>Ascendancy :</strong> Assassin (<code>Killstreak</code> + <code>Dark Fortune</code>) ou Infiltrator (<code>Stolen Sight</code>)</li>
+              <li><strong>Scaling :</strong> Local Crit Chance (dagues), Crit Damage, Accuracy, Flat Phys</li>
+            </ul>
+          </div>
+          <footer>
+            <div class="archetype-meter">
+              <span>Budget: ★★★</span>
+              <span>Clear: ★★★★★</span>
+              <span>Boss: ★★★★★</span>
+            </div>
+            <button type="button" class="btn btn-secondary select-archetype-btn" data-target-archetype="eclipse">Mettre en avant</button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 5: Filterable Dagger Arsenal -->
+    <section class="section" id="arsenal" aria-labelledby="arsenal-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">05 • Base de données 1.0</span>
+          <h2 id="arsenal-heading">Arsenal Dague Complet (Tier 1 → Tier 13)</h2>
+          <p class="section-desc">Toutes les gemmes Dagues et Spirit du Shadow utiles sans jamais équiper de Trap.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filtrer les gemmes par rôle">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Toutes (13)</button>
+        <button type="button" class="filter-btn" data-filter="poison" aria-pressed="false">Archétype Poison</button>
+        <button type="button" class="filter-btn" data-filter="eclipse" aria-pressed="false">Archétype Crit / Darkness</button>
+        <button type="button" class="filter-btn" data-filter="defense" aria-pressed="false">Stealth &amp; Défense</button>
+        <button type="button" class="filter-btn" data-filter="spirit" aria-pressed="false">Spirit Gems</button>
+      </div>
+
+      <div class="arsenal-grid" id="arsenal-grid">
+        <article class="skill-card" data-tags="all poison eclipse defense">
+          <div class="skill-top"><span class="skill-tier">Tier 1</span></div>
+          <h3>Shroud</h3>
+          <p>Dash en Stealth, aveugle les ennemis proches et laisse une Shade. Interrompt l'action en cours.</p>
+          <div class="skill-synergy eclipse">Reset CD sur kill hors Stealth</div>
+        </article>
+
+        <article class="skill-card" data-tags="all poison">
+          <div class="skill-top"><span class="skill-tier">Tier 1</span></div>
+          <h3>Viper Strike</h3>
+          <p>Frappe poison rapide (+100 % more magnitude). En Ambush, charge vos coups suivants en <em>Virulent Burst</em>.</p>
+          <div class="skill-synergy">Dual Wield : +1 poison simultané</div>
+        </article>
+
+        <article class="skill-card" data-tags="all eclipse">
+          <div class="skill-top"><span class="skill-tier">Tier 1</span></div>
+          <h3>Ethereal Knives</h3>
+          <p>Salve de lames spectrales à mi-distance. Applique <em>Spectral Impale</em> en cône serré.</p>
+          <div class="skill-synergy eclipse">Ne brise PAS le Stealth en Ambush</div>
+        </article>
+
+        <article class="skill-card" data-tags="all poison">
+          <div class="skill-top"><span class="skill-tier">Tier 3</span></div>
+          <h3>Pestilent Volley</h3>
+          <p>Bond arrière + pluie de dagues explosives. Crée un <em>Gas Cloud</em> sur cible déjà empoisonnée.</p>
+          <div class="skill-synergy">Propage le plus gros poison (Necrotic)</div>
+        </article>
+
+        <article class="skill-card" data-tags="all eclipse poison">
+          <div class="skill-top"><span class="skill-tier">Tier 3</span></div>
+          <h3>Blade of Night</h3>
+          <p>Cleave posant <em>Engulf in Darkness</em> (explosion + Remnants +5 Darkness). Large dash en Ambush.</p>
+          <div class="skill-synergy eclipse">Dual Wield : +30 % more Attack Speed</div>
+        </article>
+
+        <article class="skill-card" data-tags="all eclipse">
+          <div class="skill-top"><span class="skill-tier">Tier 5</span></div>
+          <h3>Shadow Assault</h3>
+          <p>Combo de 3 frappes rapides invoquant une Shade qui dash à travers les cibles.</p>
+          <div class="skill-synergy eclipse">Ambush : déclenche le finisher direct</div>
+        </article>
+
+        <article class="skill-card" data-tags="all poison eclipse defense">
+          <div class="skill-top"><span class="skill-tier">Tier 5</span></div>
+          <h3>Whispers of the Damned</h3>
+          <p>Malédiction qui relie les ennemis entre eux pour amplifier vos dégâts de zone et boss.</p>
+          <div class="skill-synergy eclipse">Castable en Stealth sans le casser</div>
+        </article>
+
+        <article class="skill-card" data-tags="all eclipse">
+          <div class="skill-top"><span class="skill-tier">Tier 7</span></div>
+          <h3>Shadow Extraction</h3>
+          <p>Toupie vers l'avant frappant deux fois, consommant <em>Engulf in Darkness</em> pour créer des Shades.</p>
+          <div class="skill-synergy eclipse">Synergie directe avec Blade of Night</div>
+        </article>
+
+        <article class="skill-card" data-tags="all poison eclipse defense">
+          <div class="skill-top"><span class="skill-tier">Tier 7</span></div>
+          <h3>Whirling Blades</h3>
+          <p>Déplacement rapide à la dague à travers les packs pour maintenir le rythme de map.</p>
+          <div class="skill-synergy">Mobilité fluide entre deux Shrouds</div>
+        </article>
+
+        <article class="skill-card" data-tags="all poison eclipse defense">
+          <div class="skill-top"><span class="skill-tier">Tier 9</span></div>
+          <h3>Duplicity</h3>
+          <p>Contre réactif : vous téléporte dans le dos de l'attaquant tandis qu'une Shade encaisse le coup.</p>
+          <div class="skill-synergy eclipse">Requiert Dual Daggers / Parrying Shield</div>
+        </article>
+
+        <article class="skill-card" data-tags="all eclipse">
+          <div class="skill-top"><span class="skill-tier">Tier 11</span></div>
+          <h3>Blade Vortex</h3>
+          <p>Rework 1.0 : rappelle les lames plantées dans les ennemis en un tourbillon orbital autour de vous.</p>
+          <div class="skill-synergy eclipse">Durée basée sur le nombre de hits</div>
+        </article>
+
+        <article class="skill-card" data-tags="all poison eclipse">
+          <div class="skill-top"><span class="skill-tier">Tier 13</span></div>
+          <h3>Eclipse</h3>
+          <p>Ultime (100 Glory) : toutes vos attaques comptent comme lancées depuis le Stealth pendant que la Darkness se draine.</p>
+          <div class="skill-synergy eclipse">Shades immortelles qui copient vos frappes</div>
+        </article>
+
+        <article class="skill-card" data-tags="all poison eclipse spirit">
+          <div class="skill-top"><span class="skill-tier spirit">Spirit • 60</span></div>
+          <h3>Grim Bargain &amp; Cloak of Darkness</h3>
+          <p><strong>Grim Bargain (Niv. 26) :</strong> +5 Darkness sur Crit. <strong>Cloak of Darkness (Niv. 58) :</strong> +10 Guard par Darkness consommée (4s).</p>
+          <div class="skill-synergy eclipse">Duo obligatoire en bossing (120 Spirit)</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 6: Ascendancies -->
+    <section class="section" id="ascendancies" aria-labelledby="asc-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">06 • Choix de spécialisation</span>
+          <h2 id="asc-heading">Assassin vs Infiltrator (Sans Traps)</h2>
+          <p class="section-desc">L'Assassin est le choix naturel en Dague pure ; l'Infiltrator reste une excellente alternative défensive en ignorant ses branches Traps.</p>
+        </div>
+      </div>
+
+      <div class="asc-grid">
+        <div class="asc-panel recommended">
+          <div class="asc-head">
+            <h3>Assassin</h3>
+            <span class="card-badge" style="background: var(--gold-dim); color: var(--gold-bright); border: 1px solid var(--border-strong); margin: 0;">Recommandé • Dague Pure</span>
+          </div>
+          <div class="asc-nodes">
+            <div class="asc-node">
+              <strong>Killstreak</strong>
+              <span>Paliers permanents dans la zone au fil des kills : Evasion/ES, Skill Speed, jusqu'à +40 % Crit Chance et Culling Strike sur les Uniques.</span>
+            </div>
+            <div class="asc-node poison">
+              <strong>Lethal Venom</strong>
+              <span>Cœur de la variante Poison : accélère les ticks, amplifie la létalité et interagit avec les <em>Necrotic Poisons</em>.</span>
+            </div>
+            <div class="asc-node">
+              <strong>Reaper's Touch</strong>
+              <span>Exécutions rapides et seuils de Culling pour nettoyer les rares et finir les boss.</span>
+            </div>
+            <div class="asc-node eclipse">
+              <strong>Dark Fortune / Prospero's Blade</strong>
+              <span>Synergies critiques, Stealth et contrats de Prospero sur les boss uniques.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="asc-panel">
+          <div class="asc-head">
+            <h3>Infiltrator</h3>
+            <span class="card-badge" style="background: var(--eclipse-dim); color: var(--eclipse-bright); border: 1px solid var(--border-eclipse); margin: 0;">Alternative Tanky / Bossing</span>
+          </div>
+          <div class="asc-nodes">
+            <div class="asc-node eclipse">
+              <strong>Stolen Sight</strong>
+              <span>Blind auto via <code>Shroud</code> → +20 % more Accuracy, +20 % more Evasion, +30 % increased Crit Chance et ennemis -30 % Crit.</span>
+            </div>
+            <div class="asc-node eclipse">
+              <strong>Perfect Crime / Scapegoat</strong>
+              <span>Fait apparaître une Shade quand vous êtes touché et transfère 20 % des dégâts pris à la Shade la plus proche.</span>
+            </div>
+            <div class="asc-node">
+              <strong>Dissimulation &amp; Deceptive Coin</strong>
+              <span>+2 Shades max au total et 25 % de chance que les dégâts ennemis contre vous soient <em>Unlucky</em>.</span>
+            </div>
+            <div class="asc-node">
+              <strong>Expert Planning</strong>
+              <span>+30 % Cooldown Recovery &amp; <strong>+1 charge de cooldown</strong> sur <code>Shroud</code>, <code>Duplicity</code> et <code>Whispers</code>.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Toolkit (Vendor Regex + Gear & Defenses Accordion) -->
+    <section class="section" id="outils" aria-labelledby="tools-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">07 • Boîte à outils second écran</span>
+          <h2 id="tools-heading">Regex Vendeurs &amp; Guide de Survie</h2>
+          <p class="section-desc">Copiez ces filtres en 1 clic dans la barre de recherche des marchands en ville pendant votre leveling.</p>
+        </div>
+      </div>
+
+      <div class="toolkit-grid">
+        <div class="regex-list">
+          <div class="regex-card">
+            <div class="regex-head">
+              <h3>1. Dagues Leveling (Actes 1–4)</h3>
+              <button type="button" class="btn btn-ghost copy-regex-btn" data-regex="&quot;physical|chaos|attack speed|socket&quot;">Copier</button>
+            </div>
+            <code class="regex-code">"physical|chaos|attack speed|socket"</code>
+            <p class="regex-note">Met en surbrillance les dagues avec dégâts physiques/chaos plats, vitesse d'attaque ou châsses de runes.</p>
+          </div>
+
+          <div class="regex-card">
+            <div class="regex-head">
+              <h3>2. Bottes Movement Speed &amp; Résistances</h3>
+              <button type="button" class="btn btn-ghost copy-regex-btn" data-regex="&quot;movement speed|resistance|maximum life&quot;">Copier</button>
+            </div>
+            <code class="regex-code">"movement speed|resistance|maximum life"</code>
+            <p class="regex-note">Priorité absolue dès l'Acte 1 : ne quittez jamais la ville sans vérifier les bottes 10–30 % MS.</p>
+          </div>
+
+          <div class="regex-card">
+            <div class="regex-head">
+              <h3>3. Dagues &amp; Gants Crit (Actes 5–6 / Pivot)</h3>
+              <button type="button" class="btn btn-ghost copy-regex-btn" data-regex="&quot;critical|attack speed|physical|spirit&quot;">Copier</button>
+            </div>
+            <code class="regex-code">"critical|attack speed|physical|spirit"</code>
+            <p class="regex-note">Indispensable dès l'Acte 5 pour repérer le local Crit Chance (jusqu'à +66 % sur dague) et le +Spirit.</p>
+          </div>
+        </div>
+
+        <section class="accordion" aria-label="Priorités d'équipement et conseils défensifs">
+          <details open>
+            <summary>Priorités de stats par emplacement d'équipement</summary>
+            <div class="accordion-body">
+              <ul>
+                <li><strong>Dagues (x2) :</strong> Flat Physical / Chaos → <strong>Local Crit Chance</strong> (critique en 1.0) → Attack Speed / +Levels.</li>
+                <li><strong>Gants :</strong> Attack Speed, Flat Phys/Chaos, <strong>modificateurs Critiques</strong>, Accuracy, Vie/Res.</li>
+                <li><strong>Armures :</strong> Bases hybrides <strong>Evasion + Energy Shield</strong>, Vie max, 75 % Res Élémentaires, 25–35 % MS sur bottes.</li>
+                <li><strong>Amulette / Anneaux :</strong> <strong>+20 Spirit</strong> (pour 120 total), Accuracy, Flat Damage, Dex/Int, Résistances.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details>
+            <summary>Les 5 couches défensives d'un Shadow Mêlée</summary>
+            <div class="accordion-body">
+              <ul>
+                <li><strong>Mobilité permanente :</strong> Ambush → recul (<code>Pestilent Volley</code> / <code>Whirling Blades</code>) → <code>Shroud</code>.</li>
+                <li><strong>Blind permanent :</strong> Appliqué automatiquement par <code>Shroud</code>.</li>
+                <li><strong>Evasion + ES (+ Ghost Dance) :</strong> Base défensive Dex/Int.</li>
+                <li><strong>Guard via Cloak of Darkness :</strong> 10 Guard par Darkness consommée pendant 4 s.</li>
+                <li><strong>Duplicity + Aggro des Shades :</strong> Gardez <code>Duplicity</code> prêt pour téléporter derrière les slams de boss.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details>
+            <summary>Piège classique : gérer les boss sans reset de Shroud</summary>
+            <div class="accordion-body">
+              En mapping, chaque kill hors Stealth réinitialise <code>Shroud</code>. Contre un boss isolé, ce reset disparaît !
+              C'est pourquoi <strong>Grim Bargain (crit → +5 Darkness)</strong> + <strong>Eclipse (100 Glory → attaques en Stealth permanent)</strong> + <strong>Duplicity</strong> constituent votre vrai kit de bossing.
+            </div>
+          </details>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Guide local Path of Exile 2 (Version 1.0 — <em>Conquerors of Wraeclast</em>) • Shadow 100 % Dague • Progression sauvegardée dans <code>localStorage</code>.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
