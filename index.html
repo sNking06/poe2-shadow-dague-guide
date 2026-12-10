@@ -1138,6 +1138,28 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <!-- PoE2DB Floating Hovercard (Native Popover API) -->
+  <div id="poe2db-hovercard" popover="manual" role="tooltip" class="poe2db-card" aria-hidden="true">
+    <div class="poe2db-head">
+      <img id="poe2db-icon" class="poe2db-card-icon" src="" alt="" width="52" height="52" />
+      <div class="poe2db-head-meta">
+        <h4 id="poe2db-title" class="poe2db-title"></h4>
+        <div id="poe2db-sub" class="poe2db-sub"></div>
+      </div>
+    </div>
+    <div class="poe2db-body">
+      <div id="poe2db-tags" class="poe2db-tags"></div>
+      <div id="poe2db-props" class="poe2db-props"></div>
+      <p id="poe2db-desc" class="poe2db-desc"></p>
+      <ul id="poe2db-mods" class="poe2db-mods"></ul>
+    </div>
+    <div class="poe2db-foot">
+      <span>PoE2DB • Patch 1.0</span>
+      <span>Cliquer pour ouvrir ↗</span>
+    </div>
+  </div>
+
+  <script src="./poe2db-data.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>
