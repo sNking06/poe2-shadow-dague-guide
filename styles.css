@@ -1356,6 +1356,11 @@ main {
   border-left-color: var(--eclipse);
 }
 
+.asc-node.warn {
+  border-left-color: var(--crimson);
+  background: rgba(244, 63, 94, 0.06);
+}
+
 .asc-node strong {
   display: block;
   color: #fff;
@@ -1366,6 +1371,99 @@ main {
 .asc-node span {
   font-size: 0.85rem;
   color: var(--text-secondary);
+}
+
+.killstreak-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.55rem;
+}
+
+.ks-pill {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  padding: 0.18rem 0.48rem;
+  border-radius: 4px;
+  background: rgba(212, 175, 90, 0.1);
+  border: 1px solid rgba(212, 175, 90, 0.28);
+  color: var(--gold-bright);
+}
+
+/* Creator Meta Comparison Strip */
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.1rem;
+}
+
+.meta-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  box-shadow: var(--shadow-card);
+}
+
+.meta-card.highlight {
+  border-color: var(--border-poison);
+}
+
+.meta-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.meta-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.06rem;
+  margin: 0;
+  color: #fff;
+}
+
+.meta-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  padding: 0.18rem 0.5rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--text-secondary);
+}
+
+.meta-tag.dagger {
+  background: var(--poison-dim);
+  color: var(--poison-bright);
+}
+
+.meta-tag.traps {
+  background: var(--crimson-dim);
+  color: #fda4af;
+}
+
+.meta-tag.infiltrator {
+  background: var(--eclipse-dim);
+  color: var(--eclipse-bright);
+}
+
+.meta-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.meta-takeaway {
+  margin-top: auto;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.82rem;
+  color: var(--gold-bright);
 }
 
 /* ==========================================================================

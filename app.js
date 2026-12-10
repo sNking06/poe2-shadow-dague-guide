@@ -43,15 +43,15 @@
     },
     darkness: {
       badge: "3 • Moteur de Ressources",
-      title: "Darkness & Glory (Grim Bargain)",
-      desc: "La Darkness amplifie vos dégâts d'Ambush et charge votre jauge de Glory jusqu'à 100. Vous la générez en ramassant les Remnants d'<em>Engulf in Darkness</em> ou via les crits avec <code>Grim Bargain</code> (+5 Darkness/Crit).",
-      tip: "<strong>Pourquoi Grim Bargain ?</strong> En bossing sans adds, les crits deviennent votre unique source fiable de Darkness et de Glory."
+      title: "Darkness & Glory (Grim Bargain / Dark Fortune)",
+      desc: "La Darkness (cap 30 par défaut) donne +2 % à +3 % more Damage par point dépensé en Ambush et charge votre Glory jusqu'à 100. Générez-la via les Remnants d'<em>Engulf in Darkness</em>, <code>Dark Fortune</code> (+3 Darkness/sec + 5 stacks de Shadowcloak par Remnant) ou <code>Grim Bargain</code> (+5 Darkness/Crit).",
+      tip: "<strong>Pourquoi Grim Bargain + Dark Fortune ?</strong> En bossing sans adds, ils garantissent un flux continu de Darkness, de mitigation physique (Shadowcloak) et de Glory."
     },
     reset: {
       badge: "Boucle Mapping",
-      title: "Kill Reset & Killstreak",
-      desc: "Tuer un ennemi hors Stealth réinitialise instantanément le cooldown de <code>Shroud</code>. En Assassin, vos kills enchaînés débloquent les paliers permanents de <code>Killstreak</code> dans toute la map.",
-      tip: "<strong>Rythme idéal :</strong> Shroud → Ambush → Pestilent Volley / Blade of Night → kill d'un mob faible → Shroud prêt pour le pack suivant."
+      title: "Kill Reset & Soul Collector",
+      desc: "Tuer un ennemi hors Stealth réinitialise instantanément le cooldown de <code>Shroud</code>. En Assassin, <code>Reaper's Touch</code> one-shot les blancs/bleus et <code>Soul Collector</code> débloque vos paliers permanents de Killstreak (25 → 400 kills).",
+      tip: "<strong>Rythme idéal :</strong> Shroud → Ambush (Blade of Night / Viper Strike) → kill d'un mob faible → Shroud prêt pour le pack suivant."
     },
     cloak: {
       badge: "Couche Défensive • 60 Spirit",
