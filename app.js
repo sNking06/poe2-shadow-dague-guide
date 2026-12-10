@@ -174,18 +174,28 @@
   const pillCloak = document.getElementById("pill-cloak");
   const resetBtn = document.getElementById("reset-progress-btn");
 
+  const TOTAL_OBJECTIVES = 19;
+
   function loadProgress() {
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
       checkboxes.forEach((cb) => {
         cb.checked = Boolean(saved[cb.dataset.checkId]);
       });
+      // Even on pages without checkboxes, keep topbar progress badge synced!
+      if (!checkboxes.length) {
+        const checkedCount = Object.values(saved).filter(Boolean).length;
+        const pct = Math.min(100, Math.round((checkedCount / TOTAL_OBJECTIVES) * 100));
+        if (topbarProgressText) topbarProgressText.textContent = `${pct}%`;
+        if (topbarProgressBar) topbarProgressBar.style.width = `${pct}%`;
+      }
     } catch {
       // Ignore storage read errors
     }
   }
 
   function saveAndRenderProgress() {
+    if (!checkboxes.length) return;
     const state = {};
     let checkedCount = 0;
     let totalSpirit = 0;
@@ -239,26 +249,36 @@
   saveAndRenderProgress();
 
   // =========================================================================
-  // 5. Archetype Selector + Filterable Dagger Arsenal
+  // 5. Archetype Selector + Filterable & Searchable Dagger Arsenal
   // =========================================================================
   const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
   const skillCards = Array.from(document.querySelectorAll(".skill-card"));
+  const arsenalSearch = document.getElementById("arsenal-search");
   const archetypeCards = Array.from(document.querySelectorAll(".archetype-grid .card"));
   const archetypeBtns = Array.from(document.querySelectorAll(".select-archetype-btn"));
+  let currentFilter = "all";
 
-  function applyArsenalFilter(filter) {
+  function applyArsenalFilter(filter = currentFilter) {
+    currentFilter = filter;
+    const query = (arsenalSearch ? arsenalSearch.value : "").trim().toLowerCase();
     filterBtns.forEach((btn) => {
       btn.setAttribute("aria-pressed", String(btn.dataset.filter === filter));
     });
     skillCards.forEach((card) => {
       const tags = (card.dataset.tags || "").split(" ");
-      card.hidden = filter !== "all" && !tags.includes(filter);
+      const matchesTag = filter === "all" || tags.includes(filter);
+      const matchesQuery = !query || card.textContent.toLowerCase().includes(query);
+      card.hidden = !(matchesTag && matchesQuery);
     });
   }
 
   filterBtns.forEach((btn) => {
     btn.addEventListener("click", () => applyArsenalFilter(btn.dataset.filter));
   });
+
+  if (arsenalSearch) {
+    arsenalSearch.addEventListener("input", () => applyArsenalFilter(currentFilter));
+  }
 
   function selectArchetype(type, { notify = false } = {}) {
     archetypeCards.forEach((card) => {
@@ -304,9 +324,17 @@
   }
 
   // =========================================================================
-  // 6. Copyable Vendor Regex + Toast
+  // 6. Copyable Vendor Regex + Auto-Injected Toast & PoE2DB Hovercard
   // =========================================================================
-  const toastEl = document.getElementById("toast");
+  let toastEl = document.getElementById("toast");
+  if (!toastEl) {
+    toastEl = document.createElement("div");
+    toastEl.id = "toast";
+    toastEl.className = "toast";
+    toastEl.setAttribute("role", "status");
+    toastEl.setAttribute("aria-live", "polite");
+    document.body.appendChild(toastEl);
+  }
   let toastTimer = null;
 
   function showToast(msg) {
@@ -538,8 +566,36 @@
     });
   }
 
-  // Hovercard Popover Controller
-  const hovercard = document.getElementById("poe2db-hovercard");
+  // Auto-inject Hovercard Popover if not present in the page HTML
+  let hovercard = document.getElementById("poe2db-hovercard");
+  if (!hovercard) {
+    hovercard = document.createElement("div");
+    hovercard.id = "poe2db-hovercard";
+    hovercard.setAttribute("popover", "manual");
+    hovercard.setAttribute("role", "tooltip");
+    hovercard.className = "poe2db-card";
+    hovercard.setAttribute("aria-hidden", "true");
+    hovercard.innerHTML = `
+      <div class="poe2db-head">
+        <img id="poe2db-icon" class="poe2db-card-icon" src="" alt="" width="52" height="52" />
+        <div class="poe2db-head-meta">
+          <h4 id="poe2db-title" class="poe2db-title"></h4>
+          <div id="poe2db-sub" class="poe2db-sub"></div>
+        </div>
+      </div>
+      <div class="poe2db-body">
+        <div id="poe2db-tags" class="poe2db-tags"></div>
+        <div id="poe2db-props" class="poe2db-props"></div>
+        <p id="poe2db-desc" class="poe2db-desc"></p>
+        <ul id="poe2db-mods" class="poe2db-mods"></ul>
+      </div>
+      <div class="poe2db-foot">
+        <span>PoE2DB • Patch 1.0</span>
+        <span>Cliquer pour ouvrir ↗</span>
+      </div>
+    `;
+    document.body.appendChild(hovercard);
+  }
   const hcIcon = document.getElementById("poe2db-icon");
   const hcTitle = document.getElementById("poe2db-title");
   const hcSub = document.getElementById("poe2db-sub");

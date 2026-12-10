@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Builds, Ascendancies &amp; Méta 1.0 — Shadow Dague PoE 2</title>
+  <meta name="description" content="Comparatif des archétypes endgame 100 % Dague, valeurs confirmées Assassin vs Infiltrator, et point méta 1.0 (Fubgun, GuyThatDies, Peuget2)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.5 17.5 3 6V3h3l11.5 11.5" /><path d="M13 19l6-6" /><path d="M16 16l4 4" /><path d="M19 21l2-2" />
+          </svg>
+        </span>
+        <span>SHADOW DAGUE 1.0</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="./index.html">Accueil</a>
+        <a href="./leveling.html">Leveling A1–A6</a>
+        <a href="./builds.html" aria-current="page">Builds &amp; Méta</a>
+        <a href="./gemmes.html">Gemmes PoE2DB</a>
+        <a href="./outils.html">Regex &amp; Mémo</a>
+      </nav>
+
+      <a class="topbar-progress" href="./leveling.html" title="Ouvrir la checklist de leveling">
+        <span id="topbar-progress-text">0%</span>
+        <div class="mini-meter" aria-hidden="true">
+          <div class="mini-meter-fill" id="topbar-progress-bar"></div>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="page-banner-inner">
+      <div class="breadcrumb"><a href="./index.html">Accueil</a> / <span>Builds, Ascendancies &amp; Méta 1.0</span></div>
+      <h1>Archétypes Endgame, Ascendancies &amp; Méta 1.0</h1>
+      <p>Choisissez votre identité 100 % Dague, vérifiez les valeurs confirmées de l'Assassin et de l'Infiltrator (sans traps), et comparez les approches des créateurs avant le lancement.</p>
+    </div>
+  </section>
+
+  <main>
+    <!-- Endgame Archetypes -->
+    <section class="section" id="archetypes" style="padding-top: 2.2rem;" aria-labelledby="archetypes-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">01 • Spécialisations Endgame</span>
+          <h2 id="archetypes-heading">Choisissez Votre Archétype 100 % Dague</h2>
+          <p class="section-desc">Deux builds purs sans aucun piège. Survolez les noms de sorts pour consulter leur fiche PoE2DB.</p>
+        </div>
+      </div>
+
+      <div class="archetype-grid">
+        <article class="card poison-theme is-selected" data-archetype="poison">
+          <img src="./assets/archetype-poison.jpg" alt="Dagues incurvées d'assassin enduites de venin émeraude et brume toxique nécrotique" />
+          <header>
+            <span class="card-badge">Meilleur League Starter</span>
+            <h3>Assassin Poison &amp; Virulent Burst</h3>
+          </header>
+          <div class="card-content">
+            <p>Fluide dès l'Acte 1, peu exigeant en équipement et redoutable sur les boss grâce au double stack Dual Wield et aux nuages de <strong>Necrotic Poison</strong>.</p>
+            <ul>
+              <li><strong>Noyau :</strong> <code>Shroud</code> → <code>Whispers</code> → <code>Viper Strike</code> → <code>Pestilent Volley</code> + <code>Eclipse</code></li>
+              <li><strong>Ascendancy :</strong> <strong>Reaper's Touch</strong> → <strong>Soul Collector</strong> → <strong>Lethal Venom</strong> <em>(durée réduite)</em> → <strong>Prospero's Blade</strong></li>
+              <li><strong>Scaling :</strong> Flat Phys/Chaos, Poison Magnitude, Attack Speed, <code>Swift Affliction I</code></li>
+            </ul>
+          </div>
+          <footer>
+            <div class="archetype-meter">
+              <span>Budget: ★☆☆</span>
+              <span>Clear: ★★★★☆</span>
+              <span>Boss: ★★★★☆</span>
+            </div>
+            <button type="button" class="btn btn-secondary select-archetype-btn" data-target-archetype="poison">Actif : Poison</button>
+          </footer>
+        </article>
+
+        <article class="card eclipse-theme" data-archetype="eclipse">
+          <img src="./assets/archetype-eclipse.jpg" alt="Dagues runiques sous une éclipse violette entourées d'un tourbillon de lames spectrales" />
+          <header>
+            <span class="card-badge">Plafond DPS Endgame</span>
+            <h3>Crit, Darkness &amp; Shades (Eclipse)</h3>
+          </header>
+          <div class="card-content">
+            <p>Explose les écrans dès que vous craftez deux dagues à haut <strong>Local Crit Chance</strong>. Vos crits chargent la Darkness, le Guard et l'ultime <strong>Eclipse</strong>.</p>
+            <ul>
+              <li><strong>Noyau :</strong> <code>Shroud</code> → <code>Ethereal Knives</code> → <code>Blade of Night</code> → <code>Shadow Assault</code> / <code>Shadow Extraction</code> + <code>Eclipse</code></li>
+              <li><strong>Ascendancy :</strong> Assassin (<strong>Reaper's Touch</strong> → <strong>Dark Fortune</strong> → <strong>Soul Collector</strong>) ou Infiltrator (<em>Peuget2</em> : <strong>Stolen Sight</strong> + <strong>Expert Planning</strong>)</li>
+              <li><strong>Scaling :</strong> Local Crit Chance (dagues), Crit Damage, Accuracy, Flat Phys/Elem</li>
+            </ul>
+          </div>
+          <footer>
+            <div class="archetype-meter">
+              <span>Budget: ★★★</span>
+              <span>Clear: ★★★★★</span>
+              <span>Boss: ★★★★★</span>
+            </div>
+            <button type="button" class="btn btn-secondary select-archetype-btn" data-target-archetype="eclipse">Mettre en avant</button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ascendancies -->
+    <section class="section" id="ascendancies" aria-labelledby="asc-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">02 • Arbres d'Ascendancy confirmés 1.0</span>
+          <h2 id="asc-heading">Assassin vs Infiltrator (Sans Traps)</h2>
+          <p class="section-desc">L'Assassin est le choix naturel en Dague pure ; l'Infiltrator reste une excellente alternative défensive en ignorant ses branches Traps.</p>
+        </div>
+      </div>
+
+      <div class="asc-grid">
+        <div class="asc-panel recommended">
+          <div class="asc-head">
+            <h3>Assassin</h3>
+            <span class="card-badge" style="background: var(--gold-dim); color: var(--gold-bright); border: 1px solid var(--border-strong); margin: 0;">Valeurs confirmées 1.0</span>
+          </div>
+          <div class="asc-nodes">
+            <div class="asc-node">
+              <strong>Reaper's Touch (Nœud de base • prérequis Soul Collector)</strong>
+              <span>Max <strong>100 stacks</strong> (gagnés par Power de Rares/Uniques, perdus si 10 s sans gain). Consomme 1 stack sur Normal/Magic pour un <strong>Culling Strike infini (one-shot)</strong>. Donne <strong>+15 % More Damage vs Uniques</strong>.</span>
+            </div>
+            <div class="asc-node">
+              <strong>Soul Collector (Système Killstreak — reset au palier si 8 s sans kill)</strong>
+              <span>Paliers permanents dans la zone :</span>
+              <div class="killstreak-pills">
+                <span class="ks-pill">25: +15% More EV/ES</span>
+                <span class="ks-pill">60: +20 Reaper's Touch</span>
+                <span class="ks-pill">100: +5 Life Opening</span>
+                <span class="ks-pill">150: Haunted</span>
+                <span class="ks-pill">250: +8% Skill Speed</span>
+                <span class="ks-pill">400: Intimidate</span>
+              </div>
+            </div>
+            <div class="asc-node eclipse">
+              <strong>Dark Fortune (Pilier Blade of Night / Darkness)</strong>
+              <span>Régénère passivement <strong>3 Darkness / sec</strong>. Chaque <em>Darkness Remnant</em> créé octroie aussi <strong>5 stacks de Shadowcloak</strong> (-1 dégât physique pré-mitigation par stack).</span>
+            </div>
+            <div class="asc-node warn">
+              <strong>Lethal Venom (⚠️ Attention au stacking !)</strong>
+              <span>Poisons <strong>30 % plus rapides</strong>, mais <strong>interdit de stacker des poisons normaux</strong>. À l'expiration, <strong>20 % de chance de réappliquer en Necrotic Poison fixe 20 s</strong> (sans limite). Ne prenez <em>PAS</em> de durée de poison avec ce nœud : réduisez-la (<code>Swift Affliction I</code>) !</span>
+            </div>
+            <div class="asc-node">
+              <strong>Prospero's Blade (Pièces de Prospero)</strong>
+              <span>Les boss Uniques droppent des <strong>Prospero's Coins</strong> (corrompues, Magic) avec 2 versions mineures d'Ascendancies d'autres classes (Deadeye, Amazon…) ou <code>+1 Shade Limit</code>. <strong>Jusqu'à 2 pièces</strong> socketables dans le portrait d'Assassin.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="asc-panel">
+          <div class="asc-head">
+            <h3>Infiltrator</h3>
+            <span class="card-badge" style="background: var(--eclipse-dim); color: var(--eclipse-bright); border: 1px solid var(--border-eclipse); margin: 0;">Alternative Tanky / Bossing</span>
+          </div>
+          <div class="asc-nodes">
+            <div class="asc-node eclipse">
+              <strong>Stolen Sight</strong>
+              <span>Blind auto via <code>Shroud</code> → +20 % more Accuracy, +20 % more Evasion, +30 % increased Crit Chance et ennemis -30 % Crit.</span>
+            </div>
+            <div class="asc-node eclipse">
+              <strong>Perfect Crime / Scapegoat</strong>
+              <span>Fait apparaître une Shade quand vous êtes touché et transfère 20 % des dégâts pris à la Shade la plus proche.</span>
+            </div>
+            <div class="asc-node">
+              <strong>Dissimulation &amp; Deceptive Coin</strong>
+              <span>+2 Shades max au total et 25 % de chance que les dégâts ennemis contre vous soient <em>Unlucky</em>.</span>
+            </div>
+            <div class="asc-node">
+              <strong>Expert Planning</strong>
+              <span>+30 % Cooldown Recovery &amp; <strong>+1 charge de cooldown</strong> sur <code>Shroud</code>, <code>Duplicity</code> et <code>Whispers</code>.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Creator Meta 1.0 Snapshot -->
+    <section class="section" id="meta" aria-labelledby="meta-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">03 • Point Méta Veille de Sortie (10 déc. 2026)</span>
+          <h2 id="meta-heading">Ce Que Font les Créateurs : Fubgun vs GuyThatDies vs Peuget2</h2>
+          <p class="section-desc">Synthèse des guides 1.0 publiés sur Mobalytics et YouTube juste avant l'ouverture des serveurs.</p>
+        </div>
+      </div>
+
+      <div class="meta-grid">
+        <article class="meta-card">
+          <div class="meta-card-head">
+            <h3>Fubgun</h3>
+            <span class="meta-tag traps">Traps Leveling → Pivot Dagues</span>
+          </div>
+          <p>
+            Dans <em>« Shadow is Broken »</em> et son <strong>[1.0] Shadow Leveling Guide</strong> (Mobalytics), Fubgun démarre en <strong>Infiltrator Traps</strong> (<em>Concussive → Urn → Cluster/Void Trap</em>) pour éviter de devoir upgrader <strong>deux dagues</strong> en permanence en économie vierge, puis pivote Dagues/Darkness en Endgame.
+          </p>
+          <div class="meta-takeaway">
+            À retenir même sans Traps : en Actes 1–2, prenez <strong>tout Flat Damage</strong> (phys ou elem) sur dagues + gants vendeurs, et gardez vos Orbs rares.
+          </div>
+        </article>
+
+        <article class="meta-card highlight">
+          <div class="meta-card-head">
+            <h3>GuyThatDies</h3>
+            <span class="meta-tag dagger">100 % Dagues • Assassin</span>
+          </div>
+          <p>
+            Son guide <strong>[1.0] The ULTIMATE Shadow Leveling Build</strong> (Mobalytics) défend le leveling <strong>100 % Dague dès le niveau 1</strong> : meilleure mobilité grâce aux dash intégrés et meilleur monocible early.
+          </p>
+          <div class="meta-takeaway">
+            Progression clé : Plage Dual Wield → <code>Contagion</code> + <code>Viper Strike</code> (Niv. 1–5) → <code>Blade of Night</code> (Niv. 6–13) → <code>Shadow Assault</code> + <code>Whispers</code> (Niv. 14+).
+          </div>
+        </article>
+
+        <article class="meta-card">
+          <div class="meta-card-head">
+            <h3>Peuget2</h3>
+            <span class="meta-tag infiltrator">100 % Dagues • Infiltrator</span>
+          </div>
+          <p>
+            Son guide <strong>[1.0] Blade of Night Infiltrator - League Start to Endgame</strong> (Mobalytics) joue <code>Blade of Night</code> + Darkness + Shades sans Traps en exploitant <strong>Stolen Sight</strong> et <strong>Expert Planning</strong>.
+          </p>
+          <div class="meta-takeaway">
+            Meilleure référence si vous voulez jouer <strong>Dague pure + Shades</strong> avec plus de confort défensif et +1 charge sur <code>Shroud</code> / <code>Duplicity</code>.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <nav class="page-pager" aria-label="Pagination du guide">
+      <a class="pager-link prev" href="./leveling.html">
+        <span class="pager-dir">← Page précédente</span>
+        <span class="pager-title">Plan de Leveling Actes 1 à 6</span>
+      </a>
+      <a class="pager-link next" href="./gemmes.html">
+        <span class="pager-dir">Page suivante →</span>
+        <span class="pager-title">Arsenal Dague &amp; Supports (PoE2DB)</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>Guide Path of Exile 2 (Version 1.0 — <em>Conquerors of Wraeclast</em>) • Fiches &amp; icônes PoE2DB intégrées.</p>
+  </footer>
+
+  <script src="./poe2db-data.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
