@@ -2158,6 +2158,19 @@ main {
   white-space: nowrap;
 }
 
+@media (max-width: 640px) {
+  .memo-table th,
+  .memo-table td {
+    padding: 0.65rem 0.72rem;
+    font-size: 0.84rem;
+  }
+
+  .memo-table td:first-child {
+    white-space: normal;
+    width: 34%;
+  }
+}
+
 /* Next / Previous Page Pager */
 .page-pager {
   margin-top: 3.5rem;

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arsenal Dague &amp; Supports PoE2DB — Shadow PoE 2 (1.0)</title>
-  <meta name="description" content="Base complète des gemmes Dague (Tier 1 à 13), Spirit et Supports pour le Shadow PoE 2 (1.0) avec icônes officielles et fiches PoE2DB au survol." />
+  <title>Arsenal Pièges, Dagues &amp; Supports PoE2DB (45 gemmes) — Shadow PoE 2 (1.0)</title>
+  <meta name="description" content="Base complète des 45 gemmes Shadow PoE 2 (1.0) : Starter Pièges Fubgun, Dagues (Tier 1 à 13), Malédictions, Spirit, Ascendancies Infiltrator &amp; Assassin et Supports PoE2DB." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
@@ -19,7 +19,7 @@
             <path d="M14.5 17.5 3 6V3h3l11.5 11.5" /><path d="M13 19l6-6" /><path d="M16 16l4 4" /><path d="M19 21l2-2" />
           </svg>
         </span>
-        <span>SHADOW DAGUE 1.0</span>
+        <span>SHADOW 1.0</span>
       </a>
 
       <nav class="nav-links" aria-label="Navigation principale">
@@ -43,8 +43,8 @@
   <section class="page-banner">
     <div class="page-banner-inner">
       <div class="breadcrumb"><a href="./index.html">Accueil</a> / <span>Gemmes PoE2DB</span></div>
-      <h1>Arsenal Dague &amp; Supports (Base PoE2DB 1.0)</h1>
-      <p>Toutes les gemmes actives (Tier 1 → 13), réservations Spirit et Supports utiles pour un Shadow 100 % Dague. <strong>Survolez un nom</strong> pour la fiche officielle PoE2DB, <strong>cliquez</strong> pour l'ouvrir sur poe2db.tw.</p>
+      <h1>Arsenal Pièges, Dagues &amp; Supports (Base PoE2DB 1.0)</h1>
+      <p>Les <strong>45 gemmes PoE2DB</strong> du guide : kit complet <strong>Starter Pièges Fubgun (Infiltrator)</strong>, gemmes <strong>Dague (Tier 1 → 13)</strong>, Malédictions, Spirit, Ascendancies et Supports. <strong>Survolez un nom</strong> pour la fiche officielle PoE2DB, <strong>cliquez</strong> pour l'ouvrir sur poe2db.tw.</p>
     </div>
   </section>
 
@@ -52,16 +52,17 @@
     <section class="section" id="arsenal" style="padding-top: 2.2rem;" aria-labelledby="arsenal-heading">
       <div class="section-header">
         <div>
-          <span class="section-eyebrow">29 fiches PoE2DB • Patch 1.0 Final (11 déc.)</span>
+          <span class="section-eyebrow">45 fiches PoE2DB • Patch 1.0 Final (11 déc.)</span>
           <h2 id="arsenal-heading">Filtrer l'Arsenal Complet</h2>
         </div>
       </div>
 
       <div class="arsenal-controls">
         <div class="filter-bar" role="group" aria-label="Filtrer les gemmes par rôle">
-          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Toutes (29)</button>
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Toutes (45)</button>
+          <button type="button" class="filter-btn" data-filter="traps" aria-pressed="false">Pièges &amp; Starter Fubgun</button>
+          <button type="button" class="filter-btn" data-filter="eclipse" aria-pressed="false">Empalement / Darkness</button>
           <button type="button" class="filter-btn" data-filter="poison" aria-pressed="false">Poison</button>
-          <button type="button" class="filter-btn" data-filter="eclipse" aria-pressed="false">Crit / Darkness</button>
           <button type="button" class="filter-btn" data-filter="defense" aria-pressed="false">Stealth &amp; Défense</button>
           <button type="button" class="filter-btn" data-filter="spirit" aria-pressed="false">Spirit Gems</button>
           <button type="button" class="filter-btn" data-filter="ascendancy" aria-pressed="false">Ascendancy</button>
@@ -71,12 +72,104 @@
       </div>
 
       <div class="arsenal-grid" id="arsenal-grid">
-        <!-- Active Skills -->
-        <article class="skill-card" data-tags="all poison eclipse defense">
+        <!-- Active Skills (Starter Fubgun Traps & Setup) -->
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Trap • Palier 1–51</span></div>
+          <h3>Freezing Trap</h3>
+          <p>Piège de froid central du starter Fubgun (paliers 1–51) pour geler les boss et activer la fenêtre de burst. Facultatif en dagues.</p>
+          <div class="skill-synergy eclipse">Lier à Deep Freeze dès le palier 31–51</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Base Arme • Niv. 11</span></div>
+          <h3>Shrapnel</h3>
+          <p>Compétence issue de la base d'arme <strong>Shrapnel Trap</strong> (~niv. 11, pas une gemme à tailler). Préparer 4 Shrapnel avant chaque boss.</p>
+          <div class="skill-synergy eclipse">Ne pas confondre avec Ruzhan's Trap</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Trap • Palier 6–51</span></div>
+          <h3>Concussive Trap</h3>
+          <p>Compétence de burst monocible du starter Fubgun (paliers 6–51) : lancer par 3–4 <strong>uniquement lorsque le boss est gelé</strong>.</p>
+          <div class="skill-synergy eclipse">Palier 31–51 : Shroud → 4 Concussive → Detonate</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Trap • Palier 52+</span></div>
+          <h3>Cluster Trap</h3>
+          <p>Compétence bossing du plan Fubgun 52+ alternée avec <code>Electrocution Trap</code> après la préparation des 4 <code>Shrapnel</code>.</p>
+          <div class="skill-synergy eclipse">Plan Fubgun 52+ (à tester en jeu)</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Trap • Palier 52+</span></div>
+          <h3>Electrocution Trap</h3>
+          <p>Seconde compétence de la boucle bossing 52+ (Fubgun), alternée après chaque <code>Cluster Trap</code> sous malédiction.</p>
+          <div class="skill-synergy eclipse">Plan Fubgun 52+ (à tester en jeu)</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Trap • Clear 52+</span></div>
+          <h3>Null Trap</h3>
+          <p>Compétence de clear de packs proposée par Fubgun au palier 52+ sur son starter Shadow Infiltrator.</p>
+          <div class="skill-synergy eclipse">Clear packs 52+ (à tester en jeu)</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Détonateur • Palier 31+</span></div>
+          <h3>Detonate</h3>
+          <p>Déclenche manuellement vos pièges posés au sol pour synchroniser l'explosion sur un boss gelé (palier 31–51).</p>
+          <div class="skill-synergy eclipse">Utilisé après 4 Concussive Trap sur cible gelée</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Setup • Palier 6–14</span></div>
+          <h3>Thunderstorm</h3>
+          <p>Compétence de mise en place jouée au palier 6–14 juste après les 4 <code>Shrapnel</code> et avant <code>Frost Bomb</code>.</p>
+          <div class="skill-synergy">Setup Fubgun Acte 1</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Exposure • Palier 6–30</span></div>
+          <h3>Frost Bomb</h3>
+          <p>Réduit la résistance au froid ennemie pour sécuriser le gel de <code>Freezing Trap</code> sur les boss (paliers 6–30).</p>
+          <div class="skill-synergy">Précède les 2 Freezing Trap</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Mark • Palier 15–30</span></div>
+          <h3>Freezing Mark</h3>
+          <p>Marque qui accélère l'accumulation de gel sur le boss dans la rotation Fubgun 15–30.</p>
+          <div class="skill-synergy">Combo Frost Bomb → Freezing Mark</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps">
+          <div class="skill-top"><span class="skill-tier">Curse • Palier 15–51</span></div>
+          <h3>Elemental Weakness</h3>
+          <p>Malédiction élémentaire appliquée avant les <code>Freezing Trap</code> sur les paliers 15–51 du starter Fubgun.</p>
+          <div class="skill-synergy">Amplifie froid &amp; gel sur boss</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps eclipse">
+          <div class="skill-top"><span class="skill-tier">Curse • Avant 3e épreuve</span></div>
+          <h3>Vulnerability</h3>
+          <p>Malédiction physique utilisée au palier 52+ <strong>avant la 3<sup>e</sup> épreuve</strong> (et utile pour tester un setup Empalement physique).</p>
+          <div class="skill-synergy">Remplacée par Despair après la 3e épreuve</div>
+        </article>
+
+        <article class="skill-card" data-tags="all traps poison eclipse">
+          <div class="skill-top"><span class="skill-tier">Curse • Après 3e épreuve</span></div>
+          <h3>Despair</h3>
+          <p>Malédiction Chaos utilisée au palier 52+ <strong>après la 3<sup>e</sup> épreuve</strong> (synergie <em>Target: Maligaro's Workshop</em> / Poison).</p>
+          <div class="skill-synergy">Bossing Chaos &amp; Spectral Impale</div>
+        </article>
+
+        <!-- Active Skills (Daggers & Stealth) -->
+        <article class="skill-card" data-tags="all traps poison eclipse defense">
           <div class="skill-top"><span class="skill-tier">Tier 1 • CD 9s</span></div>
           <h3>Shroud</h3>
-          <p>Dash en Stealth, aveugle les ennemis proches (8 m sur Uniques) et laisse une Shade. Interrompt l'action en cours.</p>
-          <div class="skill-synergy eclipse">Reset CD sur kill hors Stealth</div>
+          <p>Dash en Stealth, aveugle les ennemis proches (8 m sur Uniques) et laisse une Shade. Gardé en second set dague sur le starter Fubgun.</p>
+          <div class="skill-synergy eclipse">Reset CD sur kill + +1 charge via Expert Planning</div>
         </article>
 
         <article class="skill-card" data-tags="all poison">
@@ -185,7 +278,21 @@
           <div class="skill-synergy">Couche défensive Dex/Int</div>
         </article>
 
-        <!-- Ascendancy Granted Skills (NEW Dec 11) -->
+        <!-- Ascendancy Granted Skills -->
+        <article class="skill-card" data-tags="all traps ascendancy">
+          <div class="skill-top"><span class="skill-tier spirit">Infiltrator • Labyrinth</span></div>
+          <h3>Dart Traps</h3>
+          <p>Octroyé par <strong>Target: The Lord's Labyrinth</strong> (2<sup>e</sup> passif du starter Fubgun) : se déclenche quand l'un de vos <em>Hazards</em> détonne.</p>
+          <div class="skill-synergy eclipse">Core Infiltrator S-Tier</div>
+        </article>
+
+        <article class="skill-card" data-tags="all defense ascendancy">
+          <div class="skill-top"><span class="skill-tier spirit">Infiltrator • Crime</span></div>
+          <h3>Scapegoat</h3>
+          <p>Skill passif octroyé par <strong>Perfect Crime</strong> : subir un coup déclenche automatiquement l'apparition d'une Shade proche.</p>
+          <div class="skill-synergy eclipse">Couplé aux 20 % de dégâts transférés à la Shade</div>
+        </article>
+
         <article class="skill-card" data-tags="all poison eclipse defense ascendancy">
           <div class="skill-top"><span class="skill-tier spirit">Assassin • First Blood</span></div>
           <h3>Bloodstalker</h3>
@@ -200,14 +307,20 @@
           <div class="skill-synergy eclipse">Gros levier Crit après le rework 1.0</div>
         </article>
 
-        <article class="skill-card" data-tags="all defense ascendancy">
-          <div class="skill-top"><span class="skill-tier spirit">Infiltrator • Crime</span></div>
-          <h3>Scapegoat</h3>
-          <p>Skill passif octroyé par <strong>Perfect Crime</strong> : subir un coup déclenche automatiquement l'apparition d'une Shade proche.</p>
-          <div class="skill-synergy eclipse">Couplé aux 20 % de dégâts transférés à la Shade</div>
+        <article class="skill-card" data-tags="all eclipse defense ascendancy">
+          <div class="skill-top"><span class="skill-tier spirit">Assassin • 8e Notable</span></div>
+          <h3>Into The Shadows</h3>
+          <p>Compétence d'ascendance octroyée par le notable <strong>Into the Shadows</strong> (confirmé dans <code>poe2-skilltree-export</code> 1.0.0).</p>
+          <div class="skill-synergy eclipse">8e notable officiel Assassin</div>
         </article>
 
         <!-- Support Gems -->
+        <article class="skill-card" data-tags="all traps support">
+          <div class="skill-top"><span class="skill-tier">Support • Fubgun 31+</span></div>
+          <h3>Deep Freeze</h3>
+          <p>Support ajouté à <code>Freezing Trap</code> à partir du palier 31–51 pour prolonger la fenêtre de gel et caler 4 <code>Concussive Trap</code>.</p>
+          <div class="skill-synergy eclipse">Core palier 31–51</div>
+        </article>
         <article class="skill-card" data-tags="all poison support">
           <div class="skill-top"><span class="skill-tier">Support • T2</span></div>
           <h3>Deadly Poison I</h3>

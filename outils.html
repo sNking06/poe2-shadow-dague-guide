@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Regex Vendeurs, Gear &amp; Mémo — Shadow Dague PoE 2 (1.0)</title>
-  <meta name="description" content="Regex marchands copiables en 1 clic, priorités d'équipement 1.0, 5 couches défensives et mémo rapide second écran pour le Shadow Dague PoE 2." />
+  <title>Regex Vendeurs, Gear &amp; Mémo Launch — Shadow Infiltrator &amp; Dagues PoE 2 (1.0)</title>
+  <meta name="description" content="Regex marchands copiables (bases pièges + dagues + bottes MS), priorités d'équipement Infiltrator &amp; Dagues 1.0, couches défensives et mémo rapide second écran." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
@@ -19,7 +19,7 @@
             <path d="M14.5 17.5 3 6V3h3l11.5 11.5" /><path d="M13 19l6-6" /><path d="M16 16l4 4" /><path d="M19 21l2-2" />
           </svg>
         </span>
-        <span>SHADOW DAGUE 1.0</span>
+        <span>SHADOW 1.0</span>
       </a>
 
       <nav class="nav-links" aria-label="Navigation principale">
@@ -43,8 +43,8 @@
   <section class="page-banner">
     <div class="page-banner-inner">
       <div class="breadcrumb"><a href="./index.html">Accueil</a> / <span>Regex Vendeurs &amp; Mémo</span></div>
-      <h1>Boîte à Outils Second Écran</h1>
-      <p>Regex marchands prêts à copier-coller en ville, priorités d'équipement 1.0, guide de survie et tableau mémo ultra-rapide pour le soir du lancement.</p>
+      <h1>Boîte à Outils Second Écran (Infiltrator &amp; Dagues)</h1>
+      <p>Regex marchands prêts à copier-coller en ville (bases pièges du starter Fubgun + dagues/gants), priorités d'équipement 1.0, guide de survie et tableau mémo ultra-rapide pour le soir du lancement.</p>
     </div>
   </section>
 
@@ -62,11 +62,11 @@
         <div class="regex-list">
           <div class="regex-card">
             <div class="regex-head">
-              <h3>1. Dagues &amp; Gants Leveling (Actes 1–4)</h3>
-              <button type="button" class="btn btn-ghost copy-regex-btn" data-regex="&quot;adds|physical|chaos|attack speed|socket&quot;">Copier</button>
+              <h3>1. Bases Pièges Starter Fubgun (Niv. 5 → 16+)</h3>
+              <button type="button" class="btn btn-ghost copy-regex-btn" data-regex="&quot;clamping|shrapnel|urn|trap|socket&quot;">Copier</button>
             </div>
-            <code class="regex-code">"adds|physical|chaos|attack speed|socket"</code>
-            <p class="regex-note">Conseil Fubgun : capture aussi le <strong>Flat Elemental Damage</strong> (<code>adds</code>) sur les dagues ET les gants aux vendeurs dès l'Acte 1.</p>
+            <code class="regex-code">"clamping|shrapnel|urn|trap|socket"</code>
+            <p class="regex-note">Repère immédiatement <strong>Clamping Trap</strong> (~niv. 5), <strong>Shrapnel Trap</strong> (~niv. 11) et surtout <strong>Urn Trap</strong> (~niv. 16, où investir vos orbes).</p>
           </div>
 
           <div class="regex-card">
@@ -75,12 +75,21 @@
               <button type="button" class="btn btn-ghost copy-regex-btn" data-regex="&quot;movement speed|resistance|maximum life&quot;">Copier</button>
             </div>
             <code class="regex-code">"movement speed|resistance|maximum life"</code>
-            <p class="regex-note">Priorité absolue dès l'Acte 1 : ne quittez jamais la ville sans vérifier les bottes 10–30 % MS.</p>
+            <p class="regex-note">Priorité absolue dès l'Acte 1 (Pièges comme Dagues) : ne quittez jamais la ville sans vérifier les bottes 10–30 % MS.</p>
           </div>
 
           <div class="regex-card">
             <div class="regex-head">
-              <h3>3. Dagues, Gants Crit &amp; Spirit (Actes 5–6 / Pivot)</h3>
+              <h3>3. Dagues &amp; Gants Leveling / Test Physique</h3>
+              <button type="button" class="btn btn-ghost copy-regex-btn" data-regex="&quot;adds|physical|chaos|attack speed|socket&quot;">Copier</button>
+            </div>
+            <code class="regex-code">"adds|physical|chaos|attack speed|socket"</code>
+            <p class="regex-note">Pour la route 100 % Dagues ou pour repérer de bonnes dagues physiques avant de tester <code>Blade of Night</code> + <code>Blade Vortex</code>.</p>
+          </div>
+
+          <div class="regex-card">
+            <div class="regex-head">
+              <h3>4. Dagues, Gants Crit &amp; Spirit (Actes 5–6 / Pivot)</h3>
               <button type="button" class="btn btn-ghost copy-regex-btn" data-regex="&quot;critical|attack speed|physical|spirit&quot;">Copier</button>
             </div>
             <code class="regex-code">"critical|attack speed|physical|spirit"</code>
@@ -90,36 +99,37 @@
 
         <section class="accordion" aria-label="Priorités d'équipement et conseils défensifs">
           <details open>
-            <summary>Priorités de stats par emplacement d'équipement</summary>
+            <summary>Priorités de stats par emplacement d'équipement (Infiltrator &amp; Dagues)</summary>
             <div class="accordion-body">
               <ul>
-                <li><strong>Dagues (x2) :</strong> Flat Physical / Chaos (ou Elem en A1–A2) → <strong>Local Crit Chance</strong> (critique en 1.0) → Attack Speed / +Levels.</li>
-                <li><strong>Gants :</strong> Attack Speed, Flat Damage to Attacks, <strong>modificateurs Critiques</strong>, Accuracy, Vie/Res.</li>
+                <li><strong>Armes Pièges (Starter Fubgun) :</strong> <strong>Clamping Trap</strong> (~niv. 5) → <strong>Shrapnel Trap</strong> (~niv. 11) → réserver vos orbes pour l'<strong>Urn Trap</strong> (~niv. 16). Gardez <strong>1 dague en second set</strong> pour lancer <code>Shroud</code>.</li>
+                <li><strong>Dagues (projet <code>Blade of Night</code> + <code>Blade Vortex</code> / 100 % Dague) :</strong> gros <strong>Flat &amp; % Physical</strong> (base pour Empalement) → <strong>Local Crit Chance</strong> (jusqu'à +66 % en 1.0) → Attack Speed / +Levels.</li>
+                <li><strong>Gants :</strong> Flat Damage to Attacks, Attack Speed, <strong>modificateurs Critiques</strong>, Accuracy, Vie/Res.</li>
                 <li><strong>Armures :</strong> Bases hybrides <strong>Evasion + Energy Shield</strong>, Vie max, 75 % Res Élémentaires, 25–35 % MS sur bottes.</li>
-                <li><strong>Amulette / Anneaux :</strong> <strong>+20 Spirit</strong> (pour 120 total), Accuracy, Flat Damage, Dex/Int, Résistances.</li>
+                <li><strong>Amulette / Anneaux :</strong> <strong>+20 Spirit</strong> (pour 120 total si duo Spirit), Résistances, Vie, Dex/Int, Accuracy / Flat Damage.</li>
                 <li><strong>Note filtres 1.0 (<a href="https://pathofexile2.com/news/1420" target="_blank" rel="noopener noreferrer">news/1420 ↗</a>) :</strong> 22 bases de Dagues &amp; 22 bases de Pièges ajoutées, et la support gem <em>Ambush</em> est renommée en <strong>Find Weakness</strong>.</li>
               </ul>
             </div>
           </details>
 
           <details>
-            <summary>Les 5 couches défensives d'un Shadow Mêlée (Patch 1.0)</summary>
+            <summary>Les 5 couches défensives Shadow Infiltrator / Dagues (Patch 1.0)</summary>
             <div class="accordion-body">
               <ul>
-                <li><strong>Mobilité &amp; Blind permanents :</strong> Ambush → recul (<code>Pestilent Volley</code>) → <code>Shroud</code> (Blind 8 m sur Uniques) ou <code>Bloodstalker</code> (15 % Life sur Proie).</li>
-                <li><strong>Evasion + ES (+ Ghost Dance) :</strong> Base défensive Dex/Int + <em>Shadowcloak</em> (mitigation physique plate via <strong>Dark Fortune</strong>).</li>
-                <li><strong>Guard via Cloak of Darkness :</strong> <strong>10 à 22 Guard</strong> par Darkness consommée pendant 4 s.</li>
-                <li><strong>Flasks &amp; 6 Charms (buff 1.0) :</strong> Nœuds de Flasks 2–2,5× plus forts et jusqu'à <strong>6 slots de Charms</strong> (anti-Freeze/Stun/Bleed).</li>
-                <li><strong>Duplicity + Aggro des Shades :</strong> Gardez <code>Duplicity</code> prêt pour téléporter derrière les slams de boss.</li>
+                <li><strong>Kit Infiltrator S-Tier :</strong> <strong>Stolen Sight</strong> (-30 % Crit Chance des ennemis aveuglés), <strong>Perfect Crime</strong> / <code>Scapegoat</code> (<strong>20 % des dégâts des Hits</strong> prélevés sur la Shade) et <strong>Target: Cadigan's Forge</strong> (Runic Ward basé sur le torse EV/ES).</li>
+                <li><strong>Freeze &amp; Blind actifs :</strong> <code>Freezing Trap</code> (+ <code>Deep Freeze</code>) sur le starter pièges ; <code>Shroud</code> (Blind 8 m sur Uniques, +1 charge via <strong>Expert Planning</strong>).</li>
+                <li><strong>Evasion + ES (+ Ghost Dance) :</strong> Base défensive Dex/Int solide dès la campagne.</li>
+                <li><strong>Guard via Cloak of Darkness :</strong> <strong>10 à 22 Guard</strong> par Darkness consommée pendant 4 s (surtout si passage dagues / Darkness).</li>
+                <li><strong>Flasks &amp; 6 Charms (buff 1.0) :</strong> Nœuds de Flasks 2–2,5× plus forts et jusqu'à <strong>6 slots de Charms</strong> (anti-Freeze/Stun/Bleed), + <code>Duplicity</code> en Dual Daggers.</li>
               </ul>
             </div>
           </details>
 
           <details>
-            <summary>Piège classique : gérer les boss sans reset de Shroud</summary>
+            <summary>Gérer les boss isolés (sans reset de Shroud)</summary>
             <div class="accordion-body">
               En mapping, chaque kill hors Stealth réinitialise <code>Shroud</code> (CD 9 s). Contre un boss isolé, ce reset disparaît !
-              C'est pourquoi <code>Grim Bargain</code> (+3 Darkness/s sur Crit récent) + <strong>Dark Fortune</strong> (+3 Darkness/s) + <code>Eclipse</code> (à lancer <strong>Darkness pleine</strong> car le drain double chaque seconde après 3 s) + <code>Duplicity</code> constituent votre vrai kit de bossing.
+              Sur <strong>Infiltrator</strong>, <strong>Expert Planning</strong> règle une grosse partie du problème (+1 Cooldown Use &amp; +30 % Cooldown Recovery Rate sur <code>Shroud</code> et vos pièges). En dagues endgame, <code>Grim Bargain</code> (+3 Darkness/s sur Crit récent) + <code>Eclipse</code> (à lancer <strong>Darkness pleine</strong>) + <code>Duplicity</code> complètent le kit de bossing.
             </div>
           </details>
         </section>
@@ -146,40 +156,32 @@
           </thead>
           <tbody>
             <tr>
-              <td>Plage (Niv. 1)</td>
-              <td>Ramasser dague #1 sans l'équiper → respawn → <strong>Dual Wield immédiat</strong> + <code>Shroud</code>.</td>
+              <td>Niv. 1–5 (Starter Infiltrator)</td>
+              <td><code>Shroud</code> → <code>Ethereal Knives</code> (furtivité) → <code>Freezing Trap</code>. <strong>Clamping Trap</strong> vers le niv. 5. <code>Viper Strike</code> + <code>Brutality I</code> uniquement en dépannage sur boss déjà empalé.</td>
             </tr>
             <tr>
-              <td>Acte 1 (Niv. 1–13)</td>
-              <td>Niv. 1–5 <code>Contagion</code> + <code>Viper Strike</code> → Niv. 6+ <code>Blade of Night</code>. Tuer <strong>King in the Mists</strong> (Freythorn) → <strong>consommer le crâne (+30 Spirit)</strong>.</td>
+              <td>Niv. 6–14 &amp; Spirit Acte 1</td>
+              <td><strong>Shrapnel Trap</strong> (~niv. 11) : préparer 4 <code>Shrapnel</code> → <code>Thunderstorm</code> → <code>Frost Bomb</code> → 2 <code>Freezing Trap</code> → 3 <code>Concussive Trap</code> <em>si gelé</em>. Tuer <strong>King in the Mists</strong> (Freythorn, <strong>+30 Spirit</strong>).</td>
             </tr>
             <tr>
-              <td>Vendeurs (tous les 2 niv.)</td>
-              <td>Bottes <strong>Movement Speed</strong> + dagues &amp; gants <strong>Flat Damage</strong> (physique ou élémentaire). Gardez vos Orbs rares !</td>
+              <td>Niv. 15–30 &amp; 1re Ascendance</td>
+              <td><strong>Réserver les orbes pour l'Urn Trap (~niv. 16)</strong>. Garder <strong>1 dague en second set</strong> pour <code>Shroud</code>. 1re ascendance <strong>Infiltrator → Expert Planning</strong> (+1 charge CD &amp; +30 % CDR).</td>
             </tr>
             <tr>
-              <td>Acte 2</td>
-              <td>1re Ascendancy (<em>Sekhemas</em> → <strong>Reaper's Touch</strong> +15 % Rares/Uniques ou <strong>Lethal Venom</strong> 50 %/16 s) + <code>Pestilent Volley</code> + <code>Swift Affliction I</code>.</td>
+              <td>Niv. 31–51 &amp; 2e Ascendance</td>
+              <td>Ajouter <code>Deep Freeze</code> à <code>Freezing Trap</code> ; boss gelé → <code>Shroud</code> → 4 <code>Concussive Trap</code> → <code>Detonate</code>. Acte 3 : <strong>Ignagduk (+30 Spirit = 60)</strong> + 2e ascendance <strong>Target: The Lord's Labyrinth</strong> (<code>Dart Traps</code>).</td>
             </tr>
             <tr>
-              <td>Acte 3 (Azak Bog)</td>
-              <td>Tuer <strong>Ignagduk</strong> → <strong>consommer le crâne (+30 Spirit = 60)</strong> → activer <code>Grim Bargain</code> (+3 Darkness/s sur Crit).</td>
+              <td>Niv. 52+ &amp; 3e Ascendance</td>
+              <td>Plan Fubgun (à tester) : 4 <code>Shrapnel</code> → <code>Cluster Trap</code> → malédiction (<code>Vulnerability</code> avant 3e épreuve, <code>Despair</code> après) → <code>Electrocution Trap</code> (en alternance) ; <code>Null Trap</code> pour packs. 3e passif : <strong>Target: Maligaro's Workshop</strong>.</td>
             </tr>
             <tr>
-              <td>Acte 3 (Suite)</td>
-              <td>Prendre <code>Whispers of the Damned</code> (cast en Stealth) + 2e Ascendancy (<em>Chaos</em> → <strong>Soul Collector</strong> ou <strong>Dark Fortune</strong>).</td>
-            </tr>
-            <tr>
-              <td>Acte 4</td>
-              <td>Débloquer <code>Duplicity</code> (Tier 9) + 1er vrai craft sur les deux dagues (<em>Artificer's / Whetstones / Essences</em>) + jusqu'à <strong>6 Charms</strong>.</td>
-            </tr>
-            <tr>
-              <td>Actes 5 &amp; 6</td>
-              <td>Récupérer les derniers <strong>+40 Spirit</strong> + <code>Blade Vortex</code> (T11, 200 % AS) + <code>Cloak of Darkness</code> (10–22 Guard) + <code>Eclipse</code> (lancer Darkness pleine !).</td>
+              <td>Test Projet Dagues</td>
+              <td>Dès que tu drop/craftes de <strong>bonnes dagues physiques</strong> : tester <code>Blade of Night</code> (packs) + <code>Ethereal Knives</code>/<code>Whirling Blades</code> (Empalements) + <code>Blade Vortex</code> (extraction) sur le <strong>même Infiltrator</strong> (comparer Empalements normaux vs spectraux sur boss sans adds).</td>
             </tr>
             <tr>
               <td>Règles d'or 1.0</td>
-              <td>Zéro Traps ; Crit Chance = <strong>sur le stuff</strong> ; <code>Brutality I</code> ne bloque plus le Chaos ; avec <strong>Lethal Venom</strong> (50 % / 16 s), jouer <code>Swift Affliction I</code>.</td>
+              <td><strong>Infiltrator = S-Tier</strong> (zéro tax node) ; <strong>Crit Chance = sur le stuff</strong> ; Empalement plafond 20 &amp; +20 % explosion sur cible empoisonnée (sans réduire l'Empalement de base) ; <code>Brutality I</code> ne bloque plus le Chaos ; <strong>6 Charms</strong> + Flasks 2–2,5×.</td>
             </tr>
           </tbody>
         </table>
@@ -189,7 +191,7 @@
     <nav class="page-pager" aria-label="Pagination du guide">
       <a class="pager-link prev" href="./gemmes.html">
         <span class="pager-dir">← Page précédente</span>
-        <span class="pager-title">Arsenal Dague &amp; Supports (PoE2DB)</span>
+        <span class="pager-title">Arsenal Pièges, Dagues &amp; Supports (45 PoE2DB)</span>
       </a>
       <a class="pager-link next" href="./index.html">
         <span class="pager-dir">Retour au début →</span>
@@ -199,7 +201,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>Guide Path of Exile 2 (Version 1.0 — <em>Conquerors of Wraeclast</em>) • Shadow 100 % Dague • Bon lancement !</p>
+    <p>Guide Path of Exile 2 (Version 1.0 — <em>Conquerors of Wraeclast</em>) • Shadow Infiltrator &amp; Dagues • Bon lancement !</p>
   </footer>
 
   <script src="./poe2db-data.js" defer></script>

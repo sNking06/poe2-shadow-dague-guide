@@ -994,7 +994,26 @@
       cam.x = cam.targetX = s.x + 1500;
       cam.y = cam.targetY = s.y - 1300;
       cam.scale = cam.targetScale = width < 640 ? 0.055 : 0.095;
-      draw();
+
+      // Support deep-links: ?preset=traps|impale|poison|stealth and ?focus=infiltrator|assassin|all
+      const params = new URLSearchParams(window.location.search);
+      const qPreset = params.get("preset");
+      if (qPreset && PRESETS[qPreset]) {
+        activePreset = qPreset;
+        document.querySelectorAll(".preset-btn").forEach((b) => {
+          b.setAttribute("aria-pressed", String(b.dataset.preset === qPreset));
+        });
+        recomputeHighlights();
+      }
+      const qFocus = params.get("focus");
+      if (qFocus && ["shadow", "infiltrator", "assassin", "all"].includes(qFocus)) {
+        focusZone(qFocus);
+      } else if (qPreset && matchIds.length) {
+        const first = nodes[matchIds[0]];
+        focusWorld(first.x, first.y, Math.max(cam.scale, 0.13));
+      } else {
+        draw();
+      }
     } catch (err) {
       if (loadingEl) {
         loadingEl.textContent = `Erreur de chargement de l'arbre : ${err.message}`;
