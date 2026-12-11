@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PoE 2 (1.0) — Guide Shadow Infiltrator &amp; Dagues (Accueil &amp; Stratégie)</title>
-  <meta name="description" content="Guide second écran Path of Exile 2 Version 1.0 (Conquerors of Wraeclast) : Shadow Infiltrator S-Tier (Starter Pièges Fubgun), projet dagues Blade of Night + Blade Vortex, Skill Tree officiel GGG et fiches PoE2DB." />
+  <title>PoE 2 (1.0) — Guide Shadow Infiltrator &amp; Dagues</title>
+  <meta name="description" content="Guide visuel second écran Path of Exile 2 Version 1.0 : Shadow Infiltrator S-Tier (Starter Pièges Fubgun), projet dagues Blade of Night + Blade Vortex, Skill Tree officiel GGG et 45 fiches PoE2DB." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
@@ -31,7 +31,7 @@
         <a href="./outils.html">Regex &amp; Mémo</a>
       </nav>
 
-      <a class="topbar-progress" href="./leveling.html" title="Ouvrir la checklist de leveling">
+      <a class="topbar-progress" href="./leveling.html#leveling" title="Ouvrir la checklist de leveling">
         <span id="topbar-progress-text">0%</span>
         <div class="mini-meter" aria-hidden="true">
           <div class="mini-meter-fill" id="topbar-progress-bar"></div>
@@ -40,11 +40,11 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Clean, Airy Visual Hero -->
   <section class="hero" id="top">
     <img
       src="./assets/hero-shadow.jpg"
-      alt="Assassin Shadow de Path of Exile 2 émergeant de la brume furtive avec deux dagues runiques et son clone d'ombre"
+      alt="Shadow de Path of Exile 2 émergeant de la brume furtive avec deux dagues runiques et son clone d'ombre"
       class="hero-bg"
       fetchpriority="high"
     />
@@ -53,148 +53,146 @@
     <div class="hero-content">
       <div class="hero-kicker">
         <span class="pulse-dot" aria-hidden="true"></span>
-        <span>Path of Exile 2 • Release 1.0 — Mis à jour Jour J (11 déc. 2026)</span>
+        <span>Path of Exile 2 • 1.0 Launch — 11 déc. 2026 (20h00 CET)</span>
       </div>
 
-      <h1>Shadow <span>Infiltrator &amp; Dagues</span><br />Guide 1.0 &amp; Leveling</h1>
+      <h1>Shadow <span>Infiltrator</span><br />&amp; Projet Dagues</h1>
       <p class="hero-subtitle">
-        Compagnon second écran pour le lancement du <strong>11 décembre 2026 (20h00 CET)</strong> :
-        <strong>Infiltrator (S-Tier)</strong> comme socle recommandé dès la campagne (<strong>Starter Pièges Fubgun</strong>) et pour tester <strong><code>Blade of Night</code> + <code>Blade Vortex</code></strong>, avec les options <strong>100 % Dagues</strong> et <strong>Assassin</strong> séparées.
+        Un plan clair en un coup d'œil : démarre fluide en <strong>Infiltrator Pièges (S-Tier)</strong>, puis teste <strong><code>Blade of Night</code> + <code>Blade Vortex</code></strong> sur le même perso.
       </p>
 
       <div class="hero-actions">
         <a class="btn btn-primary" href="./leveling.html">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-          Starter Infiltrator &amp; Leveling A1–A6
+          Commencer le Leveling →
         </a>
         <a class="btn btn-secondary" href="./builds.html">
-          Builds &amp; Tier Lists 1.0
-        </a>
-        <a class="btn btn-secondary" href="./skilltree.html?focus=infiltrator">
-          Skill Tree 1.0 (Infiltrator)
-        </a>
-        <a class="btn btn-secondary" href="./gemmes.html">
-          Arsenal PoE2DB (45 gemmes)
-        </a>
-        <a class="btn btn-secondary" href="./outils.html">
-          Regex Vendeurs
+          Voir les Builds &amp; Ascendancies
         </a>
       </div>
 
-      <div class="hero-stats-strip">
-        <div class="hero-stat">
-          <span class="hero-stat-label">Lancement 1.0 (CET)</span>
-          <span class="hero-stat-value" id="launch-countdown">11 déc. • 20h00</span>
+      <div class="hero-kpi-bar">
+        <div class="hero-kpi-pill">
+          <span>Lancement</span>
+          <strong id="launch-countdown">11 déc. • 20h00</strong>
         </div>
-        <div class="hero-stat">
-          <span class="hero-stat-label">Ascendancy #1 (S-Tier)</span>
-          <span class="hero-stat-value eclipse">Infiltrator</span>
+        <div class="hero-kpi-pill is-infiltrator">
+          <span>Ascendance #1</span>
+          <strong>Infiltrator (S-Tier)</strong>
         </div>
-        <div class="hero-stat">
-          <span class="hero-stat-label">Départ Campagne</span>
-          <span class="hero-stat-value poison">Starter Pièges (Fubgun)</span>
-        </div>
-        <div class="hero-stat">
-          <span class="hero-stat-label">Projet Dagues Visé</span>
-          <span class="hero-stat-value">Blade of Night + Vortex</span>
+        <div class="hero-kpi-pill">
+          <span>Campagne → Endgame</span>
+          <strong>Pièges → Dagues</strong>
         </div>
       </div>
     </div>
   </section>
 
   <main>
-    <!-- Hub Navigation -->
-    <section class="section" aria-labelledby="hub-heading">
+    <!-- 3-Step Visual Roadmap -->
+    <section class="section" aria-labelledby="roadmap-heading">
       <div class="section-header">
         <div>
-          <span class="section-eyebrow">Navigation rapide</span>
-          <h2 id="hub-heading">Les 5 Modules du Compagnon</h2>
-          <p class="section-desc">Chaque section dispose de sa propre page dédiée pour garder votre second écran propre pendant la campagne.</p>
+          <span class="section-eyebrow">Vue d'ensemble</span>
+          <h2 id="roadmap-heading">Ton Plan en 3 Étapes</h2>
         </div>
       </div>
 
-      <div class="hub-grid">
-        <a class="hub-link" href="./leveling.html">
-          <article class="hub-card">
-            <span class="hub-kicker">Page 01 • Campagne</span>
-            <h3>Leveling : Infiltrator &amp; Dagues</h3>
-            <p>Starter Fubgun (Infiltrator Pièges, 5 paliers 1–52+) en tête, suivi de la route 100 % Dagues avec checklists sauvegardées et jauge Spirit.</p>
-            <span class="hub-cta">Ouvrir le leveling →</span>
-          </article>
-        </a>
+      <div class="roadmap-grid">
+        <!-- Step 1 -->
+        <article class="roadmap-card is-primary">
+          <div class="roadmap-media">
+            <span class="roadmap-step-badge">Étape 1 • Niv. 1 → 52+</span>
+            <img src="./assets/starter-infiltrator.jpg" alt="Shadow Infiltrator posant des pièges de givre et de foudre" />
+          </div>
+          <div class="roadmap-body">
+            <h3>Starter Infiltrator · Pièges</h3>
+            <p>Montée sûre sans dépendre du drop d'armes (plan Fubgun). Dague en second set pour <code>Shroud</code>.</p>
+            <div class="combo-strip">
+              <span class="combo-chip"><code>Freezing Trap</code></span>
+              <span class="combo-arrow">→</span>
+              <span class="combo-chip"><code>Concussive Trap</code></span>
+              <span class="combo-arrow">→</span>
+              <span class="combo-chip"><code>Null Trap</code></span>
+            </div>
+            <div class="roadmap-footer">
+              <a class="btn btn-primary" href="./leveling.html">Ouvrir les 5 paliers →</a>
+            </div>
+          </div>
+        </article>
 
-        <a class="hub-link" href="./builds.html">
-          <article class="hub-card">
-            <span class="hub-kicker">Page 02 • Spécialisations</span>
-            <h3>Builds, Tier Lists &amp; Ascendancies</h3>
-            <p>Pourquoi Infiltrator est S-Tier, projet Blade of Night + Blade Vortex, 2 parcours 100 % dagues et 8/8 notables Infiltrator &amp; Assassin.</p>
-            <span class="hub-cta">Comparer les builds →</span>
-          </article>
-        </a>
+        <!-- Step 2 -->
+        <article class="roadmap-card">
+          <div class="roadmap-media">
+            <span class="roadmap-step-badge">Étape 2 • Dès bonnes dagues</span>
+            <img src="./assets/project-vortex.jpg" alt="Shadow entouré d'un tourbillon spectral de dagues Blade Vortex" />
+          </div>
+          <div class="roadmap-body">
+            <h3>Projet : Blade of Night + Vortex</h3>
+            <p>À tester sur le même Infiltrator (Empalement Spectral via <em>Maligaro's Workshop</em>), sans pivot forcé.</p>
+            <div class="combo-strip">
+              <span class="combo-chip"><code>Blade of Night</code></span>
+              <span class="combo-arrow">→</span>
+              <span class="combo-chip"><code>Whirling Blades</code></span>
+              <span class="combo-arrow">→</span>
+              <span class="combo-chip is-key"><code>Blade Vortex</code></span>
+            </div>
+            <div class="roadmap-footer">
+              <a class="btn btn-secondary" href="./builds.html#projet-dagues">Voir le projet dagues →</a>
+            </div>
+          </div>
+        </article>
 
-        <a class="hub-link" href="./skilltree.html">
-          <article class="hub-card">
-            <span class="hub-kicker">Page 03 • Arbre GGG 1.0.0</span>
-            <h3>Skill Tree Interactif</h3>
-            <p>Export officiel GGG (4 513 nœuds, 35 départs Shadow, Infiltrator &amp; Assassin), recherche, filtres Pièges/Empalement/Poison et allocation.</p>
-            <span class="hub-cta">Ouvrir l'arbre →</span>
-          </article>
-        </a>
-
-        <a class="hub-link" href="./gemmes.html">
-          <article class="hub-card">
-            <span class="hub-kicker">Page 04 • Base PoE2DB</span>
-            <h3>Arsenal Pièges, Dagues &amp; Supports</h3>
-            <p>45 gemmes actives (Pièges Fubgun, Dagues T1–T13), Malédictions, Spirit, Ascendancy et Supports avec icônes et fiches PoE2DB 1.0.</p>
-            <span class="hub-cta">Explorer les 45 gemmes →</span>
-          </article>
-        </a>
-
-        <a class="hub-link" href="./outils.html">
-          <article class="hub-card">
-            <span class="hub-kicker">Page 05 • Second écran</span>
-            <h3>Regex Vendeurs &amp; Mémo Launch</h3>
-            <p>Filtres marchands (bases pièges + dagues + bottes MS), priorités gear Infiltrator/Dagues, couches défensives et mémo rapide 1.0.</p>
-            <span class="hub-cta">Ouvrir les outils →</span>
-          </article>
-        </a>
+        <!-- Step 3 -->
+        <article class="roadmap-card">
+          <div class="roadmap-media">
+            <span class="roadmap-step-badge">Étape 3 • Second écran</span>
+            <img src="./assets/ascendancy-infiltrator.jpg" alt="Shadow Infiltrator dans une cathédrale de mécanismes et d'ombres" />
+          </div>
+          <div class="roadmap-body">
+            <h3>Skill Tree, Gemmes &amp; Regex</h3>
+            <p>Tout sous la main en jeu : arbre officiel GGG, 45 fiches PoE2DB au survol et filtres marchands 1-clic.</p>
+            <div class="roadmap-footer">
+              <a class="btn btn-secondary" href="./skilltree.html?focus=infiltrator">Skill Tree 1.0</a>
+              <a class="btn btn-ghost" href="./gemmes.html">45 Gemmes</a>
+              <a class="btn btn-ghost" href="./outils.html">Regex</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- 3 Critical 1.0 Changes -->
+    <!-- 3 Short Golden Rules -->
     <section class="section" id="patch-1-0" aria-labelledby="patch-heading">
       <div class="section-header">
         <div>
-          <span class="section-eyebrow">Règles d'or du patch 1.0</span>
-          <h2 id="patch-heading">Les 3 Changements de la 1.0 à Ne Pas Rater</h2>
-          <p class="section-desc">Ce qui change radicalement votre arbre passif et vos crafts par rapport aux habitudes d'Early Access.</p>
+          <span class="section-eyebrow">Patch 1.0 en 10 secondes</span>
+          <h2 id="patch-heading">3 Règles à Retenir</h2>
         </div>
       </div>
 
-      <div class="patch-grid">
-        <article class="patch-card crit">
-          <span class="patch-tag">Crit Rework 1.0</span>
-          <h3>Le Crit Chance vient du Stuff</h3>
-          <p>
-            La quasi-totalité des sources d'<em>Increased Critical Strike Chance</em> a été retirée de l'arbre passif et des joyaux.
-            Les dagues montent jusqu'à <strong>+66 % local Crit Chance</strong> (plus les gants et l'Ascendancy). L'arbre sert au <em>Crit Damage</em>, à l'Attack Speed et à l'Accuracy.
-          </p>
+      <div class="quick-rules-grid">
+        <article class="quick-rule-card">
+          <span class="quick-rule-icon" aria-hidden="true">👑</span>
+          <div>
+            <h3>Infiltrator = S-Tier</h3>
+            <p>Zéro nœud « taxe » dès la 1re épreuve. Compatible pièges en campagne <strong>et</strong> dagues ensuite.</p>
+          </div>
         </article>
 
-        <article class="patch-card poison">
-          <span class="patch-tag">Infiltrator S-Tier &amp; Empalement</span>
-          <h3>Infiltrator : Pièges + Pont vers les Dagues</h3>
-          <p>
-            Consensus <strong>S-Tier</strong> (Mobalytics &amp; Maxroll) : zéro nœud « taxe » (<code>Expert Planning</code>, <code>Target: The Lord's Labyrinth</code>, <code>Target: Maligaro's Workshop</code>). Bonus clé : <strong>Maligaro's Workshop</strong> rend les <em>Empalements Spectraux</em> (+ <em>Neurotoxin</em>) — idéal pour tester <code>Blade of Night</code> + <code>Blade Vortex</code> sans reroll. Côté Assassin (B-Tier), <strong>Lethal Venom</strong> passe à <strong>50 % / 16 s</strong> avec <code>Swift Affliction I</code>.
-          </p>
+        <article class="quick-rule-card">
+          <span class="quick-rule-icon" aria-hidden="true">🎯</span>
+          <div>
+            <h3>Crit Chance = sur le Stuff</h3>
+            <p>Retiré de l'arbre passif : cherche le Crit sur tes dagues (jusqu'à +66 %) et tes gants.</p>
+          </div>
         </article>
 
-        <article class="patch-card dual">
-          <span class="patch-tag">Dual Wield &amp; 6 Charms</span>
-          <h3>Double Dague + Buff Flasks/Charms</h3>
-          <p>
-            Le Dual Wielding booste directement vos skills (<strong>+30 % more AS</strong> sur <code>Blade of Night</code>, <strong>+35 % projectiles</strong> sur <code>Whirling Blades</code>, accès à <code>Duplicity</code>). Côté survie 1.0 : nœuds de <strong>Flasks 2–2,5× plus forts</strong> et jusqu'à <strong>6 slots de Charms</strong> !
-          </p>
+        <article class="quick-rule-card">
+          <span class="quick-rule-icon" aria-hidden="true">🧪</span>
+          <div>
+            <h3>6 Charms &amp; Flasks ×2</h3>
+            <p>Énorme buff survie en 1.0. Garde tes orbes en Acte 1 pour crafter l'<strong>Urn Trap</strong> (niv. 16).</p>
+          </div>
         </article>
       </div>
     </section>
@@ -203,9 +201,9 @@
     <section class="section" id="boucle" aria-labelledby="loop-heading">
       <div class="section-header">
         <div>
-          <span class="section-eyebrow">Schéma interactif • Gameplay Dagues &amp; Second Set</span>
-          <h2 id="loop-heading">La Boucle Stealth, Ambush &amp; Darkness</h2>
-          <p class="section-desc">Utile pour la dague en second set (<code>Shroud</code>) sur le starter Infiltrator et essentielle dès le passage en dagues (<code>Blade of Night</code> / <code>Blade Vortex</code> / <code>Eclipse</code>).</p>
+          <span class="section-eyebrow">Schéma interactif</span>
+          <h2 id="loop-heading">Comment marche le Gameplay Shadow</h2>
+          <p class="section-desc">Clique sur une case du schéma pour voir son rôle en une ligne.</p>
         </div>
       </div>
 
@@ -256,14 +254,14 @@
               <rect x="24" y="216" width="184" height="82" rx="12" fill="#111b1a" stroke="#34d399" stroke-width="1.8" />
               <text x="116" y="246" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">MAPPING LOOP</text>
               <text x="116" y="267" text-anchor="middle" fill="#ffffff" font-family="Cinzel, serif" font-size="15" font-weight="700">KILL RESET</text>
-              <text x="116" y="285" text-anchor="middle" fill="#a8abb8" font-family="Inter, sans-serif" font-size="11">Reset CD Shroud + Killstreak</text>
+              <text x="116" y="285" text-anchor="middle" fill="#a8abb8" font-family="Inter, sans-serif" font-size="11">Reset CD Shroud</text>
             </g>
 
             <g class="loop-node" data-loop="cloak" tabindex="0" role="button" aria-label="Cloak of Darkness : Guard défensif">
               <rect x="246" y="216" width="194" height="82" rx="12" fill="#171622" stroke="#d4af5a" stroke-width="1.8" />
               <text x="343" y="246" text-anchor="middle" fill="#f0d58c" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SPIRIT DÉFENSIF</text>
               <text x="343" y="267" text-anchor="middle" fill="#ffffff" font-family="Cinzel, serif" font-size="14" font-weight="700">CLOAK OF DARKNESS</text>
-              <text x="343" y="285" text-anchor="middle" fill="#a8abb8" font-family="Inter, sans-serif" font-size="11">1 Darkness → 10–22 Guard (4s)</text>
+              <text x="343" y="285" text-anchor="middle" fill="#a8abb8" font-family="Inter, sans-serif" font-size="11">Darkness → Guard (4s)</text>
             </g>
 
             <g class="loop-node" data-loop="eclipse" tabindex="0" role="button" aria-label="Eclipse : Ultime 100 Glory">
@@ -279,10 +277,10 @@
           <span class="loop-inspector-badge" id="loop-badge">1 • Entrée furtive</span>
           <h3 id="loop-title">Shroud (Stealth + Blind + Shade)</h3>
           <p id="loop-desc">
-            Interrompt votre animation en cours, vous propulse en Stealth sans malus de vitesse, aveugle les monstres proches et laisse un clone (Shade) qui attire l'aggro.
+            Interrompt votre action, passe en Stealth, aveugle les ennemis proches et laisse une Shade qui prend l'aggro.
           </p>
           <div class="loop-inspector-tip" id="loop-tip">
-            <strong>Astuce 1.0 :</strong> Vous pouvez lancer <code>Whispers of the Damned</code> ou <code>Ethereal Knives</code> en Ambush <em>sans briser</em> votre Stealth. Ne sprintez jamais dans un cône de détection ennemi !
+            <strong>Astuce 1.0 :</strong> <code>Ethereal Knives</code> et <code>Whispers of the Damned</code> se lancent en Ambush <em>sans briser</em> le Stealth.
           </div>
         </aside>
       </div>
@@ -290,14 +288,14 @@
 
     <nav class="page-pager" aria-label="Pagination du guide">
       <a class="pager-link next" href="./leveling.html">
-        <span class="pager-dir">Page suivante →</span>
-        <span class="pager-title">Plan de Leveling Actes 1 à 6</span>
+        <span class="pager-dir">Étape suivante →</span>
+        <span class="pager-title">Plan de Leveling (Starter Infiltrator &amp; Checklists)</span>
       </a>
     </nav>
   </main>
 
   <footer class="site-footer">
-    <p>Guide Path of Exile 2 (Version 1.0 — <em>Conquerors of Wraeclast</em>) • Shadow Infiltrator &amp; Dagues • Fiches &amp; icônes PoE2DB intégrées.</p>
+    <p>Guide Path of Exile 2 (Version 1.0 — <em>Conquerors of Wraeclast</em>) • Shadow Infiltrator &amp; Dagues • Fiches PoE2DB au survol.</p>
   </footer>
 
   <script src="./poe2db-data.js" defer></script>
