@@ -2635,3 +2635,364 @@ main {
   font-size: 0.84rem;
   margin-bottom: 0.16rem;
 }
+
+/* ==========================================================================
+   Interactive PoE 2 1.0.0 Passive Skill Tree (/skilltree)
+   ========================================================================== */
+
+.tree-page-main {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 3.5rem;
+}
+
+.tree-toolbar {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow-card);
+}
+
+.tree-toolbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.tree-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.tree-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 1 1 260px;
+  max-width: 440px;
+}
+
+.tree-search-wrap .search-input {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.tree-match-count {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--gold-bright);
+  white-space: nowrap;
+}
+
+.tree-workspace {
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 1rem;
+  align-items: stretch;
+}
+
+@media (max-width: 980px) {
+  .tree-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tree-canvas-shell {
+  position: relative;
+  height: min(74vh, 720px);
+  min-height: 460px;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(28, 33, 52, 0.75), #05060a 78%);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  touch-action: none;
+  user-select: none;
+}
+
+@media (max-width: 640px) {
+  .tree-canvas-shell {
+    height: 62vh;
+    min-height: 380px;
+  }
+}
+
+#tree-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+}
+
+#tree-canvas.is-dragging {
+  cursor: grabbing;
+}
+
+#tree-canvas.is-hovering {
+  cursor: pointer;
+}
+
+.tree-canvas-hud {
+  position: absolute;
+  bottom: 0.85rem;
+  right: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+  z-index: 5;
+}
+
+.tree-hud-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: rgba(11, 13, 20, 0.9);
+  color: var(--gold-bright);
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  backdrop-filter: blur(8px);
+}
+
+.tree-hud-btn:hover {
+  background: rgba(29, 34, 51, 0.95);
+  border-color: var(--gold-bright);
+}
+
+.tree-canvas-hint {
+  position: absolute;
+  bottom: 0.85rem;
+  left: 0.85rem;
+  background: rgba(9, 11, 17, 0.86);
+  border: 1px solid rgba(212, 175, 90, 0.24);
+  border-radius: 8px;
+  padding: 0.42rem 0.72rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  pointer-events: none;
+  max-width: calc(100% - 70px);
+}
+
+.tree-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(7, 8, 12, 0.88);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--gold-bright);
+  z-index: 10;
+}
+
+.tree-loading[hidden] {
+  display: none;
+}
+
+/* Sidebar Panel */
+.tree-sidebar {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-height: min(74vh, 720px);
+  overflow-y: auto;
+  box-shadow: var(--shadow-card);
+}
+
+@media (max-width: 980px) {
+  .tree-sidebar {
+    max-height: none;
+  }
+}
+
+.tree-counters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+}
+
+.tree-counter-box {
+  background: var(--bg-inset);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.72rem;
+}
+
+.tree-counter-box span {
+  display: block;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.tree-counter-box strong {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  color: var(--gold-bright);
+}
+
+.tree-counter-box.asc strong {
+  color: var(--eclipse-bright);
+}
+
+.tree-sidebar-actions {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.tree-sidebar-actions .btn {
+  flex: 1 1 110px;
+  justify-content: center;
+  padding: 0.48rem 0.72rem;
+  font-size: 0.8rem;
+}
+
+.tree-side-section h3 {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  color: var(--gold-bright);
+  margin: 0 0 0.45rem;
+}
+
+.tree-alloc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+}
+
+.tree-alloc-btn {
+  width: 100%;
+  text-align: left;
+  background: var(--bg-inset);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 3px solid var(--gold);
+  border-radius: 5px;
+  padding: 0.38rem 0.6rem;
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.tree-alloc-btn.asc-Assassin {
+  border-left-color: var(--poison);
+}
+
+.tree-alloc-btn.asc-Infiltrator {
+  border-left-color: var(--eclipse);
+}
+
+.tree-alloc-btn:hover {
+  border-color: var(--gold-bright);
+}
+
+.tree-stats-summary {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.26rem;
+  font-size: 0.78rem;
+  color: #9ec0ff;
+}
+
+.tree-stats-summary li {
+  padding: 0.22rem 0.45rem;
+  background: rgba(136, 170, 255, 0.06);
+  border-radius: 4px;
+}
+
+.tree-empty-msg {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Floating Node Tooltip */
+.tree-tooltip {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  width: min(330px, calc(100vw - 24px));
+  background: linear-gradient(180deg, #141825 0%, #090b10 100%);
+  border: 1px solid rgba(212, 175, 90, 0.6);
+  border-radius: 9px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85);
+  overflow: hidden;
+  display: none;
+}
+
+.tree-tooltip.visible {
+  display: block;
+}
+
+.tree-tooltip-head {
+  padding: 0.62rem 0.85rem;
+  background: linear-gradient(90deg, rgba(212, 175, 90, 0.16), rgba(19, 22, 33, 0.92));
+  border-bottom: 1px solid rgba(212, 175, 90, 0.25);
+}
+
+.tree-tooltip-head h4 {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  margin: 0;
+  color: #fff;
+}
+
+.tree-tooltip-type {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gold-bright);
+  margin-top: 0.15rem;
+}
+
+.tree-tooltip-body {
+  padding: 0.65rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  color: #9ec0ff;
+  line-height: 1.4;
+}
+
+.tree-tooltip-foot {
+  padding: 0.42rem 0.85rem;
+  background: rgba(5, 6, 9, 0.92);
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--poison-bright);
+}
