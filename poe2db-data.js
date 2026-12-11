@@ -1063,5 +1063,49 @@ window.POE2DB_SPELLS = {
     ],
     "icon": "./assets/icons/detonate.webp",
     "url": "https://poe2db.tw/us/Detonate"
+  },
+  "Into_the_Shadows": {
+    "slug": "Into_the_Shadows",
+    "name": "Into The Shadows",
+    "aliases": [
+      "Into The Shadows",
+      "Into the Shadows"
+    ],
+    "type": "Into the Shadows",
+    "category": "eclipse",
+    "tags": "",
+    "props": [
+      "Ascendancy: Assassin",
+      "Character: Shadow"
+    ],
+    "weapon": "",
+    "desc": "Grants Skill: Into The Shadows",
+    "mods": [],
+    "icon": "./assets/icons/into_the_shadows.webp",
+    "url": "https://poe2db.tw/us/Into_the_Shadows"
+  },
+  "Dart_Traps": {
+    "slug": "Dart_Traps",
+    "name": "Dart Traps",
+    "aliases": [
+      "Dart Traps"
+    ],
+    "type": "Attack",
+    "category": "eclipse",
+    "tags": "Trigger, Projectile",
+    "props": [
+      "Cooldown Time: 0.30 s (6 Times)",
+      "Attack Damage: (40—116)% of base",
+      "Projectile Speed: 20 metres per Second"
+    ],
+    "weapon": "",
+    "desc": "This skill is Triggered when your Hazards are activated, and fires Maiming and Poisoning darts in a cross pattern.",
+    "mods": [
+      "Hits inflict Poison",
+      "Maim on Hit",
+      "Fires +4 Projectiles"
+    ],
+    "icon": "./assets/icons/dart_traps.webp",
+    "url": "https://poe2db.tw/us/Dart_Traps"
   }
 };
