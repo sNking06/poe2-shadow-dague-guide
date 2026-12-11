@@ -51,18 +51,19 @@
     <section class="section" id="arsenal" style="padding-top: 2.2rem;" aria-labelledby="arsenal-heading">
       <div class="section-header">
         <div>
-          <span class="section-eyebrow">26 fiches PoE2DB intégrées</span>
+          <span class="section-eyebrow">29 fiches PoE2DB • Patch 1.0 Final (11 déc.)</span>
           <h2 id="arsenal-heading">Filtrer l'Arsenal Complet</h2>
         </div>
       </div>
 
       <div class="arsenal-controls">
         <div class="filter-bar" role="group" aria-label="Filtrer les gemmes par rôle">
-          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Toutes (26)</button>
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Toutes (29)</button>
           <button type="button" class="filter-btn" data-filter="poison" aria-pressed="false">Poison</button>
           <button type="button" class="filter-btn" data-filter="eclipse" aria-pressed="false">Crit / Darkness</button>
           <button type="button" class="filter-btn" data-filter="defense" aria-pressed="false">Stealth &amp; Défense</button>
           <button type="button" class="filter-btn" data-filter="spirit" aria-pressed="false">Spirit Gems</button>
+          <button type="button" class="filter-btn" data-filter="ascendancy" aria-pressed="false">Ascendancy</button>
           <button type="button" class="filter-btn" data-filter="support" aria-pressed="false">Supports</button>
         </div>
         <input type="search" id="arsenal-search" class="search-input" placeholder="Rechercher un sort ou un effet..." aria-label="Rechercher une gemme" />
@@ -71,17 +72,17 @@
       <div class="arsenal-grid" id="arsenal-grid">
         <!-- Active Skills -->
         <article class="skill-card" data-tags="all poison eclipse defense">
-          <div class="skill-top"><span class="skill-tier">Tier 1</span></div>
+          <div class="skill-top"><span class="skill-tier">Tier 1 • CD 9s</span></div>
           <h3>Shroud</h3>
-          <p>Dash en Stealth, aveugle les ennemis proches et laisse une Shade. Interrompt l'action en cours.</p>
+          <p>Dash en Stealth, aveugle les ennemis proches (8 m sur Uniques) et laisse une Shade. Interrompt l'action en cours.</p>
           <div class="skill-synergy eclipse">Reset CD sur kill hors Stealth</div>
         </article>
 
         <article class="skill-card" data-tags="all poison">
-          <div class="skill-top"><span class="skill-tier">Tier 1</span></div>
+          <div class="skill-top"><span class="skill-tier">Tier 1 • BUFF</span></div>
           <h3>Viper Strike</h3>
-          <p>Frappe poison rapide (+100 % more magnitude). En Ambush, charge vos coups suivants en <em>Virulent Burst</em>.</p>
-          <div class="skill-synergy">Dual Wield : +1 poison simultané</div>
+          <p>Frappe poison rapide (<strong>+120 % more Poison Magnitude</strong>, jusqu'à 217 % Attack Damage). Ambush déclenche <em>Virulent Burst</em>.</p>
+          <div class="skill-synergy">Dual Wield : frappe avec les 2 armes (-30 % dmg)</div>
         </article>
 
         <article class="skill-card" data-tags="all eclipse">
@@ -108,7 +109,7 @@
         <article class="skill-card" data-tags="all eclipse poison">
           <div class="skill-top"><span class="skill-tier">Tier 3</span></div>
           <h3>Blade of Night</h3>
-          <p>Cleave posant <em>Engulf in Darkness</em> (explosion + Remnants +5 Darkness). Large dash en Ambush.</p>
+          <p>Cleave posant <em>Grasp of Darkness</em> (explosion + Remnants +5 Darkness, jusqu'à 172 % dmg). Large dash en Ambush.</p>
           <div class="skill-synergy eclipse">Dual Wield : +30 % more Attack Speed</div>
         </article>
 
@@ -133,46 +134,46 @@
           <div class="skill-synergy eclipse">Synergie directe avec Blade of Night</div>
         </article>
 
-        <article class="skill-card" data-tags="all poison eclipse defense">
-          <div class="skill-top"><span class="skill-tier">Tier 7</span></div>
+        <article class="skill-card" data-tags="all eclipse">
+          <div class="skill-top"><span class="skill-tier">Tier 7 • Impale</span></div>
           <h3>Whirling Blades</h3>
-          <p>Déplacement rapide à la dague à travers les packs pour maintenir le rythme de map.</p>
-          <div class="skill-synergy">Mobilité fluide entre deux Shrouds</div>
+          <p>Projette <strong>20 lames</strong> (+1 par Darkness dépensée en Ambush, +35 % en Dual Wield) qui infligent <strong>Impale (200 % magnitude)</strong>.</p>
+          <div class="skill-synergy eclipse">Générateur d'Impales parfait pour Blade Vortex</div>
         </article>
 
         <article class="skill-card" data-tags="all poison eclipse defense">
           <div class="skill-top"><span class="skill-tier">Tier 9</span></div>
           <h3>Duplicity</h3>
-          <p>Contre réactif : vous téléporte dans le dos de l'attaquant tandis qu'une Shade encaisse le coup.</p>
+          <p>Contre réactif : vous téléporte dans le dos de l'attaquant en Stealth et déclenche <em>Grasp of Darkness</em> tandis qu'une Shade encaisse.</p>
           <div class="skill-synergy eclipse">Requiert Dual Daggers / Parrying Shield</div>
         </article>
 
         <article class="skill-card" data-tags="all eclipse">
-          <div class="skill-top"><span class="skill-tier">Tier 11</span></div>
+          <div class="skill-top"><span class="skill-tier">Tier 11 • 200% AS</span></div>
           <h3>Blade Vortex</h3>
-          <p>Rework 1.0 : rappelle les lames plantées dans les ennemis en un tourbillon orbital autour de vous.</p>
-          <div class="skill-synergy eclipse">Durée basée sur le nombre de hits</div>
+          <p>Rework 1.0 : extrait les <strong>Impales</strong> des ennemis ou cadavres dans 6 m pour générer des lames orbitales (200 % AS de base).</p>
+          <div class="skill-synergy eclipse">Dual Wield : +30 % more Attack Speed</div>
         </article>
 
         <article class="skill-card" data-tags="all poison eclipse">
-          <div class="skill-top"><span class="skill-tier">Tier 13</span></div>
+          <div class="skill-top"><span class="skill-tier">Tier 13 • 100 Glory</span></div>
           <h3>Eclipse</h3>
-          <p>Ultime (100 Glory) : toutes vos attaques comptent comme lancées depuis le Stealth pendant que la Darkness se draine.</p>
-          <div class="skill-synergy eclipse">Shades immortelles qui copient vos frappes</div>
+          <p>Toutes vos attaques comptent comme lancées depuis le Stealth et vos Shades sont figées. Après <strong>3 s</strong>, draine 7,3–8 Darkness/s (+100 %/s).</p>
+          <div class="skill-synergy eclipse">80 % less Darkness gained actif → lancer Darkness pleine !</div>
         </article>
 
         <!-- Spirit Gems -->
         <article class="skill-card" data-tags="all poison eclipse spirit">
           <div class="skill-top"><span class="skill-tier spirit">Spirit • 60</span></div>
           <h3>Grim Bargain</h3>
-          <p>Niv. 26 : génère <strong>+5 Darkness sur Coup Critique</strong> et augmente l'efficacité de la Darkness consommée (+10 %).</p>
-          <div class="skill-synergy eclipse">Obligatoire en bossing (Acte 3+)</div>
+          <p>Patch 1.0 final : régénère <strong>3 Darkness / sec</strong> si vous avez fait un Crit récemment, et +<strong>(10–22) %</strong> Darkness consommée.</p>
+          <div class="skill-synergy eclipse">Cumulable avec Dark Fortune (+6 Darkness/s total)</div>
         </article>
 
         <article class="skill-card" data-tags="all poison eclipse defense spirit">
           <div class="skill-top"><span class="skill-tier spirit">Spirit • 60</span></div>
           <h3>Cloak of Darkness</h3>
-          <p>Niv. 58 : convertit chaque point de Darkness dépensé en <strong>10 de Guard pendant 4 secondes</strong>.</p>
+          <p>Niv. 58 : convertit chaque point de Darkness dépensé en <strong>10 à 22 de Guard pendant 4 secondes</strong>.</p>
           <div class="skill-synergy eclipse">Duo endgame avec Grim Bargain (120 Spirit)</div>
         </article>
 
@@ -181,6 +182,28 @@
           <h3>Ghost Dance</h3>
           <p>Accumule des <em>Ghost Shrouds</em> qui rendent de l'Energy Shield basé sur votre Evasion lorsque vous subissez un coup.</p>
           <div class="skill-synergy">Couche défensive Dex/Int</div>
+        </article>
+
+        <!-- Ascendancy Granted Skills (NEW Dec 11) -->
+        <article class="skill-card" data-tags="all poison eclipse defense ascendancy">
+          <div class="skill-top"><span class="skill-tier spirit">Assassin • First Blood</span></div>
+          <h3>Bloodstalker</h3>
+          <p>Entre en Stealth (+10 % MS) + crée une Shade, cible une <em>Proie</em> et applique <em>Deathtouch</em> (10 m). Tuer la Proie rend <strong>15 % Max Life</strong> + dague chaînée.</p>
+          <div class="skill-synergy eclipse">Interrompt vos actions comme Shroud</div>
+        </article>
+
+        <article class="skill-card" data-tags="all eclipse ascendancy">
+          <div class="skill-top"><span class="skill-tier spirit">Assassin • Marked</span></div>
+          <h3>Assassin's Mark</h3>
+          <p>Marque une cible (+25–35 % Immobilisation). L'immobiliser active la Marque et applique <strong>10 Critical Weakness</strong> (+25–44 % magnitude).</p>
+          <div class="skill-synergy eclipse">Gros levier Crit après le rework 1.0</div>
+        </article>
+
+        <article class="skill-card" data-tags="all defense ascendancy">
+          <div class="skill-top"><span class="skill-tier spirit">Infiltrator • Crime</span></div>
+          <h3>Scapegoat</h3>
+          <p>Skill passif octroyé par <strong>Perfect Crime</strong> : subir un coup déclenche automatiquement l'apparition d'une Shade proche.</p>
+          <div class="skill-synergy eclipse">Couplé aux 20 % de dégâts transférés à la Shade</div>
         </article>
 
         <!-- Support Gems -->
@@ -192,23 +215,23 @@
         </article>
 
         <article class="skill-card" data-tags="all poison support">
-          <div class="skill-top"><span class="skill-tier">Support • T2</span></div>
+          <div class="skill-top"><span class="skill-tier">Support • T1 BUFF</span></div>
           <h3>Swift Affliction I</h3>
-          <p>Accélère les dégâts sur la durée tout en réduisant la durée du poison — synergie directe avec <strong>Lethal Venom</strong>.</p>
-          <div class="skill-synergy">Indispensable si vous prenez Lethal Venom</div>
+          <p>Patch 1.0 final : <strong>+30 % more DoT</strong>, <strong>+30 % more Ailment Magnitude</strong> et <strong>-20 % Duration</strong> dès le Tier 1 !</p>
+          <div class="skill-synergy">BiS absolu avec Lethal Venom (50 % / 16 s)</div>
         </article>
 
         <article class="skill-card" data-tags="all poison support">
-          <div class="skill-top"><span class="skill-tier">Support • Poison</span></div>
+          <div class="skill-top"><span class="skill-tier">Support • T1</span></div>
           <h3>Escalating Poison</h3>
-          <p>Amplifie les poisons appliqués sur des ennemis déjà empoisonnés pour fondre les rares et les boss.</p>
+          <p>Permet d'infliger un poison supplémentaire sur les cibles tout en raccourcissant la durée des poisons.</p>
           <div class="skill-synergy">Excellent en monocible Poison</div>
         </article>
 
         <article class="skill-card" data-tags="all poison support">
-          <div class="skill-top"><span class="skill-tier">Support • Poison</span></div>
+          <div class="skill-top"><span class="skill-tier">Support • T2</span></div>
           <h3>Bursting Plague</h3>
-          <p>Stocke une partie des dégâts de poison infligés qui explose en zone à la mort de la cible.</p>
+          <p>Stocke une partie des dégâts de poison infligés qui explose en <em>Plague Burst</em> à la mort de la cible.</p>
           <div class="skill-synergy">Clear explosif en mapping</div>
         </article>
 
@@ -226,32 +249,32 @@
           <div class="skill-synergy eclipse">Core Clear dès Niv. 6</div>
         </article>
 
-        <article class="skill-card" data-tags="all eclipse support">
-          <div class="skill-top"><span class="skill-tier">Support • T1</span></div>
+        <article class="skill-card" data-tags="all poison eclipse support">
+          <div class="skill-top"><span class="skill-tier">Support • T1 REWORK</span></div>
           <h3>Brutality I</h3>
-          <p>Augmente massivement les dégâts Physiques bruts (supprime les dégâts élémentaires/chaos du skill lié).</p>
-          <div class="skill-synergy eclipse">Idéal sur Blade of Night / EK / Blade Vortex</div>
+          <p>Rework 1.0 : <strong>Gain 25 % of Damage as Extra Physical</strong> (-50 % Elemental) — <strong>ne bloque PLUS le Chaos / Poison !</strong></p>
+          <div class="skill-synergy eclipse">Désormais utilisable même sur Viper Strike !</div>
         </article>
 
         <article class="skill-card" data-tags="all poison eclipse support">
-          <div class="skill-top"><span class="skill-tier">Support • T2</span></div>
+          <div class="skill-top"><span class="skill-tier">Support • T1</span></div>
           <h3>Rapid Attacks I</h3>
           <p>Accélère vos animations d'attaque pour frapper, empiler vos effets et ressortir avant la riposte.</p>
           <div class="skill-synergy">Confort &amp; DPS sur toutes les attaques Dague</div>
         </article>
 
         <article class="skill-card" data-tags="all poison eclipse defense support">
-          <div class="skill-top"><span class="skill-tier">Support • T2</span></div>
+          <div class="skill-top"><span class="skill-tier">Support • T3 (+30%)</span></div>
           <h3>Cooldown Recovery I</h3>
-          <p>Réduit le temps de recharge de vos utilitaires clés : <code>Shroud</code>, <code>Whispers of the Damned</code> ou <code>Duplicity</code>.</p>
-          <div class="skill-synergy eclipse">Fluidité en bossing</div>
+          <p>Buffé à <strong>+30 % increased Cooldown Recovery Rate</strong> : idéal sur <code>Shroud</code>, <code>Bloodstalker</code>, <code>Whispers of the Damned</code> ou <code>Duplicity</code>.</p>
+          <div class="skill-synergy eclipse">Fluidité en bossing (Niv. 33+)</div>
         </article>
 
         <article class="skill-card" data-tags="all poison eclipse support">
-          <div class="skill-top"><span class="skill-tier">Support • Utility</span></div>
+          <div class="skill-top"><span class="skill-tier">Support • T1</span></div>
           <h3>Corrosion</h3>
-          <p>Brise l'armure ennemie sur vos dégâts de poison/physique pour amplifier vos frappes sur les boss blindés.</p>
-          <div class="skill-synergy">Armor Break sur compétence secondaire</div>
+          <p>Le poison appliqué brise l'armure ennemie à hauteur de <strong>30 %</strong> des dégâts de poison (ajusté de 80 % → 30 % en 1.0).</p>
+          <div class="skill-synergy">Armor Break utilitaire sur compétence secondaire</div>
         </article>
       </div>
     </section>

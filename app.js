@@ -42,28 +42,28 @@
       tip: "<strong>Dual Wield :</strong> Toujours jouer avec deux dagues pour gagner +1 poison simultané (Viper Strike) et +30 % more AS (Blade of Night)."
     },
     darkness: {
-      badge: "3 • Moteur de Ressources",
+      badge: "3 • Moteur de Ressources (Patch 1.0 Final)",
       title: "Darkness & Glory (Grim Bargain / Dark Fortune)",
-      desc: "La Darkness (cap 30 par défaut) donne +2 % à +3 % more Damage par point dépensé en Ambush et charge votre Glory jusqu'à 100. Générez-la via les Remnants d'<em>Engulf in Darkness</em>, <code>Dark Fortune</code> (+3 Darkness/sec + 5 stacks de Shadowcloak par Remnant) ou <code>Grim Bargain</code> (+5 Darkness/Crit).",
-      tip: "<strong>Pourquoi Grim Bargain + Dark Fortune ?</strong> En bossing sans adds, ils garantissent un flux continu de Darkness, de mitigation physique (Shadowcloak) et de Glory."
+      desc: "La Darkness (cap 30) amplifie vos Ambushes et charge votre Glory jusqu'à 100. Générez-la via les Remnants de <code>Blade of Night</code> (<em>Grasp of Darkness</em>), <code>Dark Fortune</code> (+3 Darkness/s + 5 <em>Shadowcloak</em>) et <code>Grim Bargain</code> (<strong>+3 Darkness/s</strong> si Crit récent + 10–22 % Darkness consommée).",
+      tip: "<strong>Combo Bossing 1.0 :</strong> <code>Dark Fortune</code> (+3/s) + <code>Grim Bargain</code> (+3/s sur Crit récent) assurent +6 Darkness/s constants même sans adds !"
     },
     reset: {
       badge: "Boucle Mapping",
       title: "Kill Reset & Soul Collector",
-      desc: "Tuer un ennemi hors Stealth réinitialise instantanément le cooldown de <code>Shroud</code>. En Assassin, <code>Reaper's Touch</code> one-shot les blancs/bleus et <code>Soul Collector</code> débloque vos paliers permanents de Killstreak (25 → 400 kills).",
-      tip: "<strong>Rythme idéal :</strong> Shroud → Ambush (Blade of Night / Viper Strike) → kill d'un mob faible → Shroud prêt pour le pack suivant."
+      desc: "Tuer un ennemi hors Stealth réinitialise instantanément le cooldown de <code>Shroud</code> (9 s de base en 1.0). En Assassin, <code>Reaper's Touch</code> (+15 % More vs <strong>Rares &amp; Uniques</strong>) one-shot les blancs/bleus et <code>Soul Collector</code> monte vos paliers Killstreak (25 → 400).",
+      tip: "<strong>Rythme idéal :</strong> <code>Shroud</code> (ou <code>Bloodstalker</code>) → Ambush → kill d'un mob faible → <code>Shroud</code> prêt pour le pack suivant."
     },
     cloak: {
       badge: "Couche Défensive • 60 Spirit",
-      title: "Cloak of Darkness (Guard)",
-      desc: "Débloquée au niveau 58 (60 Spirit). Chaque point de Darkness consommé par vos attaques est converti en <strong>10 de Guard pendant 4 secondes</strong>.",
+      title: "Cloak of Darkness (10–22 Guard)",
+      desc: "Débloquée au niveau 58 (60 Spirit). Chaque point de Darkness consommé est converti en <strong>10 à 22 de Guard pendant 4 secondes</strong> selon le niveau de la gemme.",
       tip: "<strong>Synergie :</strong> Combinez <code>Grim Bargain</code> (60) + <code>Cloak of Darkness</code> (60) = 120 Spirit pour transformer votre DPS en bouclier permanent."
     },
     eclipse: {
       badge: "Ultime Boss • 100 Glory",
-      title: "Eclipse (Mode Ambush Permanent)",
-      desc: "À 100 Glory, <code>Eclipse</code> fait compter <strong>chaque attaque</strong> comme lancée depuis le Stealth, fige la durée de vos Shades et les force à copier vos coups de mêlée jusqu'à épuisement de votre Darkness.",
-      tip: "<strong>Fenêtre de Burst :</strong> Posez <code>Whispers of the Damned</code> juste avant d'activer <code>Eclipse</code> et déchaînez vos dagues sur le boss."
+      title: "Eclipse (Fenêtre de Burst Intense)",
+      desc: "À 100 Glory, <code>Eclipse</code> fait compter <strong>chaque attaque</strong> comme lancée depuis le Stealth et fige vos Shades. <strong>Patch 1.0 final :</strong> après <strong>3 s</strong>, draine 7,3–8 Darkness/s (+100 %/s) avec <strong>80 % less Darkness gained</strong> pendant l'effet.",
+      tip: "<strong>Timing critique :</strong> Arrivez à <strong>Darkness pleine</strong>, posez <code>Whispers of the Damned</code> en Stealth, puis claquez <code>Eclipse</code> pour une fenêtre de burst maximale."
     }
   };
 

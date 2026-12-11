@@ -7,24 +7,24 @@ window.POE2DB_SPELLS = {
     ],
     "type": "Attack",
     "category": "eclipse",
-    "tags": "AoE, Melee, Trigger, Duration, Travel",
+    "tags": "Melee, AoE, Duration, Travel",
     "props": [
       "Tier: 1",
-      "Cost: 81 Mana",
-      "Cooldown Time: 7.00s",
+      "Cost: (12—81) Mana",
+      "Cooldown Time: 9.00 s",
       "Attack Speed: 80% of base",
-      "Attack Damage: 94%"
+      "Attack Damage: (30—94)% of base"
     ],
-    "weapon": "Dagger",
-    "desc": "Cloak yourself in shadow, dash in the target direction and enter Stealth, Triggering a Shade to appear at your previous location. Targets near the Shade take minor damage and are Blinded, and Unique monsters are Blinded in a much larger radius. This Skill can be used while using other Skills to interrupt them.",
+    "weapon": "Daggers",
+    "desc": "Cloak yourself in shadow, dash in the target direction and enter Stealth, creating a Shade at your previous location. Targets near the Shade take minor damage and are Blinded, and Unique monsters are Blinded in a much larger radius. This Skill can be used while using other Skills to interrupt them.",
     "mods": [
       "Can't be Evaded",
       "300% more Stun buildup",
-      "Explosion radius is 2.5 metres",
-      "Blinds Unique monsters within 8 metre radius",
-      "While not in Stealth, killing an enemy resets this Skill's Cooldown"
+      "Shades have (25—1747) maximum Life",
+      "Hits and Blinds targets within 2.5 metre radius",
+      "Blinds Unique monsters within 8 metre radius"
     ],
-    "icon": "./assets/icons/shroud.png",
+    "icon": "./assets/icons/shroud.webp",
     "url": "https://poe2db.tw/us/Shroud"
   },
   "Viper_Strike": {
@@ -35,21 +35,21 @@ window.POE2DB_SPELLS = {
     ],
     "type": "Attack",
     "category": "poison",
-    "tags": "AoE, Melee, Strike, Trigger, Chaos",
+    "tags": "Trigger, Melee, Strike, AoE, Chaos",
     "props": [
       "Tier: 1",
-      "Cost: 22 Mana",
+      "Cost: (5—40) Mana",
       "Attack Speed: 85% of base",
-      "Attack Damage: 164%"
+      "Attack Damage: (60—217)% of base"
     ],
-    "weapon": "Dagger",
+    "weapon": "Daggers",
     "desc": "Perform a noxious stab that Poisons enemies. If the target is further away, dash to them and Trigger Virulent Burst in addition to the stab. Ambushing a target Empowers your next few Melee Attacks to also Trigger Virulent Burst the first time they Hit a target.",
     "mods": [
       "+0.3 metres to Melee Strike Range",
       "Hits inflict Poison",
-      "100% more Magnitude of Poison inflicted",
-      "While Dual Wielding, both weapons Hit separately, with 25% less Damage",
-      "Targets can be affected by +1 Poisons from this skill at the same time while Dual Wielding"
+      "120% more Magnitude of Poison inflicted",
+      "While Dual Wielding, both weapons hit with 30% less damage",
+      "Both weapons Hit separately while Dual Wielding"
     ],
     "icon": "./assets/icons/viper_strike.webp",
     "url": "https://poe2db.tw/us/Viper_Strike"
@@ -66,21 +66,20 @@ window.POE2DB_SPELLS = {
     "tags": "Projectile, Physical, Chaos",
     "props": [
       "Tier: 1",
-      "Cost: 35 Mana",
+      "Cost: (5—35) Mana",
       "Attack Speed: 75% of base",
-      "Attack Damage: 94%",
-      "Cast Time: 1.00 sec"
+      "Attack Damage: (30—79)% of base",
+      "Projectile Speed: 18.5 metres per Second"
     ],
-    "weapon": "Dagger",
+    "weapon": "Daggers",
     "desc": "Flip backwards and throw a fan of daggers, multiple of which can Hit the same target, damaging and Impaling them. Using this Skill from Stealth does not break Stealth or backflip, and throws spectral knives in a tighter spread. The spectral knives do not Hit targets or deal damage, but inflict powerful Spectral Impales.",
     "mods": [
-      "Fires 12 Projectiles",
-      "Fires 35% more Projectiles while Dual Wielding",
-      "250% more Impale Magnitude",
-      "Impales on Hit",
-      "35% more Projectile Speed"
+      "Fires (10—12) Projectiles",
+      "Fires 35% more Projectiles while Dual Wielding, distributed between your weapons",
+      "Impales 1 times on Hit",
+      "100% more Impale Magnitude"
     ],
-    "icon": "./assets/icons/ethereal_knives.png",
+    "icon": "./assets/icons/ethereal_knives.webp",
     "url": "https://poe2db.tw/us/Ethereal_Knives"
   },
   "Pestilent_Volley": {
@@ -91,21 +90,22 @@ window.POE2DB_SPELLS = {
     ],
     "type": "Attack",
     "category": "poison",
-    "tags": "AoE, Projectile, Chaos, Duration, Payoff",
+    "tags": "Projectile, AoE, Chaos, Duration, Payoff",
     "props": [
       "Tier: 3",
-      "Cost: 38 Mana",
+      "Cost: (13—68) Mana",
       "Attack Speed: 75% of base",
-      "Attack Damage: 44%"
+      "Attack Damage: (24—62)% of base",
+      "Projectile Speed: 20 metres per Second"
     ],
-    "weapon": "Dagger",
-    "desc": "Jump back and throw multiple knives, which stick into their target or terrain and explode after a short delay. Knives lodged in a Poisoned enemy create a Gas Cloud in the same area, Spreading the largest active Poison affecting the enemy the knife lodged in. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion.",
+    "weapon": "Daggers",
+    "desc": "Jump back and throw multiple knives, which stick into their target or terrain and explode after a short delay. Knives lodged in a Poisoned enemy create a Gas Cloud in the same area, Spreading the strongest Poison affecting the enemy the knife lodged in as Necrotic Poison. The cloud will explode if hit by a Detonator Skill, creating a fiery blast.",
     "mods": [
       "Detonation Time is 0.6 seconds",
       "Fires 6 Projectiles",
       "Cannot Chain",
-      "Explosion radius is 0.6 metres, +1 metre if lodged in a Poisoned target",
-      "Does not Hit, but inflicts Gaseous Poison on targets as though Hitting them"
+      "Projectiles are distributed between your weapons while Dual Wielding",
+      "Explosion radius is 0.6 metres, +1 metre if lodged in a Poisoned target"
     ],
     "icon": "./assets/icons/pestilent_volley.webp",
     "url": "https://poe2db.tw/us/Pestilent_Volley"
@@ -118,21 +118,18 @@ window.POE2DB_SPELLS = {
     ],
     "type": "Attack",
     "category": "eclipse",
-    "tags": "AoE, Melee, Strike, Trigger, Duration, Remnant",
+    "tags": "Trigger, Melee, Strike, AoE, Duration, Remnant",
     "props": [
       "Tier: 3",
-      "Cost: 23 Mana",
+      "Cost: (8—42) Mana",
       "Attack Speed: 80% of base",
-      "Attack Damage: 144%"
+      "Attack Damage: (67—172)% of base"
     ],
-    "weapon": "Dagger",
-    "desc": "Cleave with your dagger, Trigger Engulf in Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe.",
+    "weapon": "Daggers",
+    "desc": "Cleave with your dagger, Triggering Grasp of Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe.",
     "mods": [
       "+0.5 metres to Melee Strike Range",
-      "30% more attack speed while Dual Wielding",
-      "40% more Attack Speed",
-      "While Dual Wielding, both weapons Hit separately, with 35% less Damage",
-      "Remnant lasts 12 seconds"
+      "While Dual Wielding, both weapons hit with 30% more attack speed"
     ],
     "icon": "./assets/icons/blade_of_night.webp",
     "url": "https://poe2db.tw/us/Blade_of_Night"
@@ -145,21 +142,18 @@ window.POE2DB_SPELLS = {
     ],
     "type": "Attack",
     "category": "eclipse",
-    "tags": "AoE, Melee, Strike",
+    "tags": "Melee, Strike, AoE, Duration",
     "props": [
       "Tier: 5",
-      "Cost: 17 Mana",
+      "Cost: (7—31) Mana",
       "Attack Speed: 110% of base",
-      "Attack Damage: 78%"
+      "Attack Damage: (57—125)% of base"
     ],
-    "weapon": "Dagger",
-    "desc": "Strike rapidly three times, with the Final Strike creating a Shade that dashes through enemies, and causing any other Shades you have to teleport to the target and repeat the dash. When Ambushing, dash to target and immediately perform the Final Strike.",
+    "weapon": "Daggers",
+    "desc": "Strike rapidly three times, with the Final Strike creating a Shade that dashes through enemies, and causing any other Shades you have to teleport to the target and repeat the dash. When Ambushing, dash to the target and immediately perform the Final Strike.",
     "mods": [
       "First and third Attack Hit separately with both weapons while Dual Wielding",
-      "Shades have 641 maximum Life",
-      "Attack Speed: 90% of base",
-      "Attack Damage: 177%",
-      "Hits with both weapons while Dual Wielding"
+      "Shades have (126—1533) maximum Life"
     ],
     "icon": "./assets/icons/shadow_assault.webp",
     "url": "https://poe2db.tw/us/Shadow_Assault"
@@ -172,20 +166,21 @@ window.POE2DB_SPELLS = {
     ],
     "type": "Warcry",
     "category": "poison",
-    "tags": "AoE, Chaos, Duration, Spread",
+    "tags": "AoE, Chaos, Duration, Nova",
     "props": [
       "Tier: 5",
-      "Cost: 56 Mana",
-      "Cooldown Time: 6.00s",
-      "Cast Time: 0.8s"
+      "Cost: (30—85) Mana",
+      "Cooldown Time: 6.00 s",
+      "Use Time: 0.80 sec"
     ],
-    "weapon": "Dagger",
-    "desc": "Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break Stealth",
+    "weapon": "Level (14—90), (17—86) Dex, (17—86) Int",
+    "desc": "Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to a portion the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break Stealth.",
     "mods": [
       "Warcry radius is 6 metres",
-      "Links enemies' fates for 8 seconds",
-      "Empowers 1 Attack for every 10 Power of enemies in range, counting up to 50 Power",
-      "Empowered Attacks gain 42% of their damage as extra Chaos damage"
+      "Links enemies' fates for (6.5—8) second duration",
+      "Chaos damage taken by a linked target causes other linked targets to lose Life equal to 25% of damage taken",
+      "10% less life loss per linked target, up to 50%",
+      "Empowers one Attack per 10 enemy Power in range, counting up to 50 Power"
     ],
     "icon": "./assets/icons/whispers_of_the_damned.webp",
     "url": "https://poe2db.tw/us/Whispers_of_the_Damned"
@@ -198,20 +193,18 @@ window.POE2DB_SPELLS = {
     ],
     "type": "Attack",
     "category": "eclipse",
-    "tags": "AoE, Melee, Strike",
+    "tags": "Melee, Strike, AoE, Duration",
     "props": [
       "Tier: 7",
-      "Cost: 46 Mana",
+      "Cost: (25—82) Mana",
       "Attack Speed: 55% of base",
-      "Attack Damage: 122%"
+      "Attack Damage: (98—187)% of base"
     ],
-    "weapon": "Dagger",
-    "desc": "Spin forward, Hitting targets around you twice. Hitting an enemies that is Engulfed in Darkness Consumes the Debuff, manifesting a Shade that backstabs the enemy.",
+    "weapon": "Daggers",
+    "desc": "Spin forward, Hitting targets around you twice. Hitting an enemy that is Engulfed in Darkness Consumes the Debuff, manifesting a Shade that backstabs the enemy.",
     "mods": [
       "Performs an additional main hand Hit while Dual Wielding",
-      "Shades have 64% of your maximum Life",
-      "Attack Damage: 177%",
-      "While Dual Wielding, both weapons Hit separately, with 35% less Damage"
+      "Shades have (214—1533) maximum Life"
     ],
     "icon": "./assets/icons/shadow_extraction.webp",
     "url": "https://poe2db.tw/us/Shadow_Extraction"
@@ -227,18 +220,18 @@ window.POE2DB_SPELLS = {
     "tags": "Projectile, Physical",
     "props": [
       "Tier: 7",
-      "Cost: 40 Mana",
-      "Added Attack Time: +0.60s",
-      "Attack Damage: 65%"
+      "Cost: (22—71) Mana",
+      "Attack Damage: (49—87)% of base",
+      "Projectile Speed: 18.5 metres per Second"
     ],
-    "weapon": "Dagger",
+    "weapon": "Daggers",
     "desc": "Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.",
     "mods": [
-      "Fires 20 projectiles",
-      "Fires 1 additional projectile for each Darkness spent when Ambushing",
-      "Fires 35% more projectiles while Dual Wielding",
-      "250% more magnitude of Impale",
-      "Inflicts Impale on Hit"
+      "Fires 20 Projectiles",
+      "Fires 1 additional Projectiles per Darkness expended when Ambushing",
+      "Fires 35% more Projectiles while Dual Wielding, distributed between your weapons",
+      "Impales 1 times on Hit",
+      "200% more Impale Magnitude"
     ],
     "icon": "./assets/icons/whirling_blades.webp",
     "url": "https://poe2db.tw/us/Whirling_Blades"
@@ -251,19 +244,18 @@ window.POE2DB_SPELLS = {
     ],
     "type": "Attack",
     "category": "eclipse",
-    "tags": "AoE, Trigger, Duration, Channelling, Remnant",
+    "tags": "Trigger, Melee, AoE, Duration, Channelling, Remnant",
     "props": [
       "Tier: 9",
-      "Attack Damage: 125%"
+      "Attack Damage: (125—265)% of base"
     ],
     "weapon": "Dagger & Parrying Shield, Dual Daggers",
-    "desc": "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.",
+    "desc": "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Engulf them and all nearby enemies in Darkness, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.",
     "mods": [
       "Can Block Damage from enemies within 2 metres",
-      "Can Block Projectile Damage from enemies within 4 metres",
-      "Shades have 327 maximum Life",
-      "Engulf targets within 2.5 metre radius",
-      "Attack Damage: 94%"
+      "Can Block Projectile Damage from enemies within 3 metres",
+      "Shades have (327—1533) maximum Life",
+      "Triggers Grasp of Darkness on enemies within 2.5 metre radius"
     ],
     "icon": "./assets/icons/duplicity.webp",
     "url": "https://poe2db.tw/us/Duplicity"
@@ -279,19 +271,18 @@ window.POE2DB_SPELLS = {
     "tags": "AoE, Sustained, Physical, Duration, Channelling",
     "props": [
       "Tier: 11",
-      "Cost: 15.3 Mana per second",
-      "Attack Speed: 160% of base",
-      "Attack Damage: 25%",
-      "Cooldown Time: 6.00 s"
+      "Cost: (12.77—27.23) Mana per second",
+      "Attack Speed: 200% of base",
+      "Attack Damage: (15—21)% of base"
     ],
-    "weapon": "Dagger",
+    "weapon": "Daggers",
     "desc": "Channel to periodically Extract Impales from targets in a large radius around you, creating blades that are pulled into orbit around you. These blades disintegrate after Hitting enemies a fixed number of times, but continue orbiting if you stop Channelling. Your weapon also orbits you as a blade while Channelling, but returns to your hand when you stop.",
     "mods": [
-      "Hits one Impaled target per Attack time to create a blade",
-      "Removes an Impale from a Corpse instead if no target was Hit",
+      "Hits one Impaled target per Attack time to create a blade. Removes an Impale from a Corpse instead if no target was Hit",
       "Cannot Impale",
-      "40% more attack speed while Dual Wielding",
-      "Other modifiers to Attack speed also affect this Skill's cost"
+      "While Dual Wielding, both weapons hit with 30% more attack speed",
+      "Modifers to Attack speed also affect this skill's cost",
+      "Extraction radius is 6 metres"
     ],
     "icon": "./assets/icons/blade_vortex.webp",
     "url": "https://poe2db.tw/us/Blade_Vortex"
@@ -307,16 +298,15 @@ window.POE2DB_SPELLS = {
     "tags": "Buff, Conditional",
     "props": [
       "Tier: 13",
-      "Cost: 57 Mana",
-      "Cast Time: 0.75s"
+      "Cost: (65—116) Mana",
+      "Cast Time: 0.75 sec"
     ],
     "weapon": "Any Martial Weapon, Unarmed",
-    "desc": "Build Glory by gaining Darkness, When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.",
+    "desc": "Build Glory by gaining Darkness. When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.",
     "mods": [
       "Requires 100 Glory to use",
-      "Attacks count as being used from Stealth and expending maximum Darkness",
-      "Shades' durations are paused",
-      "After the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second"
+      "Attacks count as being used from Stealth and expending maximum Darkness. Shades' durations are paused. After the first 3 seconds, drains (7.3—8) Darkness per second, increasing by 100% each second",
+      "80% less Darkness gained while active"
     ],
     "icon": "./assets/icons/eclipse.webp",
     "url": "https://poe2db.tw/us/Eclipse"
@@ -334,11 +324,11 @@ window.POE2DB_SPELLS = {
       "Tier: 8",
       "Reservation: 60 Spirit"
     ],
-    "weapon": "",
-    "desc": "You've made a dark deal with Prospero. While active, you gain Darkness on Critical Hit and your Darkness is more powerful.",
+    "weapon": "Level (26—90), (28—86) Dex, (28—86) Int",
+    "desc": "You've made a dark deal with Prospero. While active, you gain Darkness regeneration when you Critically Hit and your Darkness is more powerful.",
     "mods": [
-      "Gain 5 Darkness on Critical Hit",
-      "Skills that consume Darkness coount as consuming 10% increased amount of Darkness"
+      "Regenerate 3 Darkness per second if you've dealt a Critical Hit Recently",
+      "Skills that consume Darkness count as consuming (10—22)% increased amount of Darkness"
     ],
     "icon": "./assets/icons/grim_bargain.webp",
     "url": "https://poe2db.tw/us/Grim_Bargain"
@@ -356,10 +346,10 @@ window.POE2DB_SPELLS = {
       "Tier: 14",
       "Reservation: 60 Spirit"
     ],
-    "weapon": "",
-    "desc": "Coalesce the shadows around you to protect you from harm While active, any Darkness that you consume will be converted into Guard.",
+    "weapon": "Level (58—90), (57—86) Dex, (57—86) Int",
+    "desc": "Coalesce the shadows around you to protect you from harm. While active, any Darkness that you consume will be converted into Guard.",
     "mods": [
-      "Gain 10 Guard per Darkness consumed",
+      "Gain (10—22) Guard per Darkness consumed",
       "Guard duration is 4 seconds"
     ],
     "icon": "./assets/icons/cloak_of_darkness.webp",
@@ -380,13 +370,13 @@ window.POE2DB_SPELLS = {
       "Cast Time: 1.00 sec"
     ],
     "weapon": "Level (1—90), (4—157) Int",
-    "desc": "Afflict a single enemy with a Debuff that deals Chaos damage over time. If the enemy dies while affected by Contagion, it spreads itself, Curses, and other Chaos damage over time Debuffs on the target to nearby enemies. This refreshes their durations. Reanimating or detonating a corpse affected by Contagion will cause the Minion or explosion to spread Contagion on hit.",
+    "desc": "Afflict a single enemy with a Debuff that deals Chaos damage over time. If the enemy dies while affected by Contagion, it spreads itself, Curses, and other Chaos damage over time Debuffs on the target to nearby enemies. Each Poison Spread this way is spread to one target in range, other spread Debuffs are spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the Minion or explosion to spread Contagion on hit.",
     "mods": [
       "Deals (2—93.9) Chaos damage per second",
+      "Inflicts (1—47) Decay per second",
       "Modifiers to Spell Damage apply to Debuff's Damage over Time",
-      "Debuff deals 100% more Damage for eachtime it has spread, up to 300%",
-      "Spread radius is 1.7 metres",
-      "Debuff duration is 5 seconds"
+      "Debuff deals 100% more Damage for each time it has spread, up to 300%",
+      "Spread radius is 1.7 metres"
     ],
     "icon": "./assets/icons/contagion.webp",
     "url": "https://poe2db.tw/us/Contagion"
@@ -410,11 +400,79 @@ window.POE2DB_SPELLS = {
       "Gain a Ghost Shroud every (10.1—11.7) seconds",
       "Modifiers to Cooldown Recovery Rate also apply toGhost Shroud gain frequency",
       "Maximum 3 Ghost Shrouds",
-      "When Hit, lose a Ghost Shroud Regenerate Energy Shield equal to 2% of your Evasion Rating per second if you have lost a Ghost Shroud Recently",
-      "base deal no damage [1]"
+      "When Hit, lose a Ghost Shroud Regenerate Energy Shield equal to 2% of your Evasion Rating per second if you have lost a Ghost Shroud Recently"
     ],
     "icon": "./assets/icons/ghost_dance.webp",
     "url": "https://poe2db.tw/us/Ghost_Dance"
+  },
+  "Bloodstalker": {
+    "slug": "Bloodstalker",
+    "name": "Bloodstalker",
+    "aliases": [
+      "Bloodstalker"
+    ],
+    "type": "Spell",
+    "category": "eclipse",
+    "tags": "Attack, Trigger, Projectile, AoE, Duration",
+    "props": [
+      "Cost: (14—94) Mana",
+      "Cooldown Time: 9.00 s",
+      "Cast Time: 0.60 sec"
+    ],
+    "weapon": "Any Martial Weapon, Unarmed",
+    "desc": "Single out your prey and close in for the kill, entering Stealth and creating a Shade. A random nearby enemy is chosen as your Prey, and all other nearby enemies are Deathtouched, reducing their detection range. Killing your Prey heals you and Triggers a bloodsoaked dagger that Chains between Deathtouched enemies. This Skill can be used while using other Skills to interrupt them.",
+    "mods": [
+      "Shades have (25—1747) maximum Life",
+      "Deathtouch radius is 10 metres",
+      "10% increased movement speed while in Stealth",
+      "Your Prey is singled out for 8 second duration",
+      "Recover 15% of maximum Life when your Prey is slain"
+    ],
+    "icon": "./assets/icons/bloodstalker.webp",
+    "url": "https://poe2db.tw/us/Bloodstalker"
+  },
+  "Assassins_Mark": {
+    "slug": "Assassins_Mark",
+    "name": "Assassin's Mark",
+    "aliases": [
+      "Assassin's Mark"
+    ],
+    "type": "Mark",
+    "category": "eclipse",
+    "tags": "Duration",
+    "props": [
+      "Cost: (15—66) Mana",
+      "Cooldown Time: 1.00 s"
+    ],
+    "weapon": "Level (1—90)",
+    "desc": "Mark a target, making them more susceptible to being Immobilised. Immobilising the target Activates the Mark, inflicting potent Critical Weakness and Consuming the Mark.",
+    "mods": [
+      "Limit 1 Marked targets",
+      "Hits against Marked target cause (25—35)% increased Immobilisation buildup",
+      "Marked target is Frozen, Electrocuted, Stunned or Pinned when Hit while Primed for the corresponding Debuff",
+      "Inflict 10 Critical Weakness with (25—44)% increased Magnitude on the target when Activated",
+      "Mark duration is 4 seconds"
+    ],
+    "icon": "./assets/icons/assassins_mark.webp",
+    "url": "https://poe2db.tw/us/Assassins_Mark"
+  },
+  "Scapegoat": {
+    "slug": "Scapegoat",
+    "name": "Scapegoat",
+    "aliases": [
+      "Scapegoat"
+    ],
+    "type": "Buff",
+    "category": "eclipse",
+    "tags": "Persistent, Trigger, Duration",
+    "props": [],
+    "weapon": "Level (1—90)",
+    "desc": "When you're caught in a sticky situation, a decoy is the perfect tool to throw pursuers off the scent. While active, being Hit Triggers the creation of a Shade near you.",
+    "mods": [
+      "Shades have (25—1747) maximum Life"
+    ],
+    "icon": "./assets/icons/scapegoat.webp",
+    "url": "https://poe2db.tw/us/Scapegoat"
   },
   "Deadly_Poison_I": {
     "slug": "Deadly_Poison_I",
@@ -427,11 +485,11 @@ window.POE2DB_SPELLS = {
     "category": "support",
     "tags": "Chaos",
     "props": [
-      "Category: Deadly Poison",
-      "Tier: 2 (Item Level 16)"
+      "Tier: 2 (Item Level 16)",
+      "Category: Deadly Poison"
     ],
     "weapon": "",
-    "desc": "Supports any skill that Hits enemies, causing it to deal less damage but inflict more potent Poison.",
+    "desc": "Supports any Skill that Hits, causing it to deal less damage but inflict more potent Poison.",
     "mods": [
       "Supported Skills deal 25% less Damage with Hits",
       "75% more Magnitude of Poison inflicted with Supported Skills"
@@ -449,11 +507,11 @@ window.POE2DB_SPELLS = {
     "category": "support",
     "tags": "AoE",
     "props": [
-      "Category: Concentrated Area",
-      "Tier: 1"
+      "Tier: 1",
+      "Category: Concentrated Area"
     ],
     "weapon": "",
-    "desc": "Supports any skill with an area of effect, causing that area to be smaller but any area damage it deals to be higher.",
+    "desc": "Supports any Skill with an area of effect, causing that area to be smaller but any area damage it deals to be higher.",
     "mods": [
       "Supported Skills deal 30% more Area Damage",
       "Supported Skills have 50% less Area of Effect"
@@ -472,12 +530,12 @@ window.POE2DB_SPELLS = {
     "category": "support",
     "tags": "AoE",
     "props": [
-      "Category: Increased Area of Effect",
       "Tier: 1",
+      "Category: Increased Area of Effect",
       "Cost Multiplier: 130%"
     ],
     "weapon": "",
-    "desc": "Supports any skill with an area of effect, making it larger.",
+    "desc": "Supports any Skill with an area of effect, making it larger.",
     "mods": [
       "Supported Skills have 35% increased Area of Effect"
     ],
@@ -495,16 +553,15 @@ window.POE2DB_SPELLS = {
     "category": "support",
     "tags": "Physical",
     "props": [
-      "Category: Brutality",
       "Tier: 1",
+      "Category: Brutality",
       "Cost Multiplier: 120%"
     ],
     "weapon": "",
-    "desc": "Supports any skill that deals damage, boosting its Physical damage at the expense of all other Damage Types.",
+    "desc": "Supports any Skill that deals damage, boosting its Physical damage at the expense of all other Damage Types.",
     "mods": [
-      "Supported Skills deal 25% more Physical Damage",
-      "Supported Skills deal no Chaos Damage",
-      "Supported Skills deal no Elemental Damage"
+      "Supported Skills Gain 25% of Damage as Extra Physical Damage",
+      "Supported Skills deal 50% less Elemental Damage"
     ],
     "icon": "./assets/icons/brutality_i.webp",
     "url": "https://poe2db.tw/us/Brutality_I"
@@ -520,8 +577,8 @@ window.POE2DB_SPELLS = {
     "category": "support",
     "tags": "Attack",
     "props": [
-      "Category: Rapid Attacks",
-      "Tier: 1"
+      "Tier: 1",
+      "Category: Rapid Attacks"
     ],
     "weapon": "",
     "desc": "Supports Attacks, causing them to Attack faster.",
@@ -542,14 +599,14 @@ window.POE2DB_SPELLS = {
     "category": "support",
     "tags": "",
     "props": [
-      "Category: Cooldown Recovery",
       "Tier: 3 (Item Level 33)",
+      "Category: Cooldown Recovery",
       "Cost Multiplier: 130%"
     ],
     "weapon": "",
-    "desc": "Supports skills with Cooldowns, increasing the rate at which those Cooldowns Recover. Cannot modify the skills of minions.",
+    "desc": "Supports Skills with Cooldowns, increasing the rate at which those Cooldowns Recover. Cannot Support the Skills of Minions.",
     "mods": [
-      "Supported Skills have 25% increased cooldown recovery rate"
+      "Supported Skills have 30% increased cooldown recovery rate"
     ],
     "icon": "./assets/icons/cooldown_recovery_i.webp",
     "url": "https://poe2db.tw/us/Cooldown_Recovery_I"
@@ -564,14 +621,14 @@ window.POE2DB_SPELLS = {
     "category": "support",
     "tags": "Physical, Chaos",
     "props": [
-      "Category: Corrosion",
       "Tier: 1",
+      "Category: Corrosion",
       "Cost Multiplier: 110%"
     ],
     "weapon": "",
-    "desc": "Supports any skill that Hits enemies, causing Poison it applies to also Break enemy Armour. Cannot support skills that Consume Fully Broken Armour.",
+    "desc": "Supports any Skill that Hits, causing Poison it applies to also Break target Armour. Cannot Support Skills that Consume Fully Broken Armour.",
     "mods": [
-      "Poison applied by supported Skills alsoBreaks Armour equal to 80% of Poison damage"
+      "Poison applied by supported Skills also Breaks Armour equal to 30% of Poison damage"
     ],
     "icon": "./assets/icons/corrosion.webp",
     "url": "https://poe2db.tw/us/Corrosion"
@@ -587,13 +644,14 @@ window.POE2DB_SPELLS = {
     "category": "support",
     "tags": "Duration",
     "props": [
-      "Category: Swift Affliction",
-      "Tier: 1"
+      "Tier: 1",
+      "Category: Swift Affliction"
     ],
     "weapon": "",
-    "desc": "Supports any skill that deals damage, causing it to deal more non-Ailment damage over time but have a shorter duration.",
+    "desc": "Supports any Skill that deals damage, causing it to deal more damage over time but have a shorter duration.",
     "mods": [
       "Supported Skills deal 30% more non-Ailment Damage over Time",
+      "30% more Magnitude of Damaging Ailments inflicted with Supported Skills",
       "20% less Duration of Supported Skills and Damaging Ailments they inflict"
     ],
     "icon": "./assets/icons/swift_affliction_i.webp",
@@ -609,11 +667,11 @@ window.POE2DB_SPELLS = {
     "category": "support",
     "tags": "Chaos",
     "props": [
-      "Category: Escalating Poison",
-      "Tier: 1"
+      "Tier: 1",
+      "Category: Escalating Poison"
     ],
     "weapon": "",
-    "desc": "Supports any skill that Hits enemies, allowing it to inflict an extra Poison on enemies but shortening the duration of those Poisons.",
+    "desc": "Supports any Skill that Hits, allowing it to inflict an extra Poison on targets but shortening the duration of those Poisons.",
     "mods": [
       "Targets can be affected by +1 Poisons from Supported Skills at the same time",
       "Supported Skills have 20% less Poison Duration"
@@ -629,14 +687,14 @@ window.POE2DB_SPELLS = {
     ],
     "type": "Support",
     "category": "support",
-    "tags": "AoE, Trigger, Physical, Chaos",
+    "tags": "Trigger, AoE, Physical, Chaos, Payoff",
     "props": [
-      "Category: Bursting Plague",
       "Tier: 2 (Item Level 16)",
+      "Category: Bursting Plague",
       "Cost Multiplier: 120%"
     ],
     "weapon": "",
-    "desc": "Supports skills that can Poison enemies, causing Poisoned enemies to gain Plague over time and explode in a Plague Burst on death. Cannot support the skills of Minions.",
+    "desc": "Supports any Skill that Hits, causing enemies it Poisons to gain Plague over time and explode in a Plague Burst on death. Cannot Support Skills used by Minions.",
     "mods": [
       "Poison from Supported Skills also adds 100% of Damage per Second to Enemy as Plague, up to a maximum of 20% of Enemy's maximum Life",
       "+5% to Critical Hit Chance",
