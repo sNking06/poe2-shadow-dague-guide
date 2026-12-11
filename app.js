@@ -613,22 +613,24 @@
   function positionHovercard(trigger) {
     if (!hovercard || !trigger) return;
     const rect = trigger.getBoundingClientRect();
-    const cardRect = hovercard.getBoundingClientRect();
+    const cardW = hovercard.offsetWidth || hovercard.getBoundingClientRect().width;
+    const cardH = hovercard.offsetHeight || hovercard.getBoundingClientRect().height;
     const pad = 12;
     const vw = window.innerWidth;
     const vh = window.innerHeight;
 
     let left = rect.left;
-    if (left + cardRect.width > vw - pad) {
-      left = Math.max(pad, vw - cardRect.width - pad);
+    if (left + cardW > vw - pad) {
+      left = Math.max(pad, vw - cardW - pad);
     }
     left = Math.max(pad, left);
 
     let top = rect.bottom + 10;
-    if (top + cardRect.height > vh - pad) {
-      const above = rect.top - cardRect.height - 10;
-      top = above >= pad ? above : Math.max(pad, vh - cardRect.height - pad);
+    if (top + cardH > vh - pad) {
+      const above = rect.top - cardH - 10;
+      top = above >= pad ? above : Math.max(pad, vh - cardH - pad);
     }
+    top = Math.max(pad, Math.min(top, vh - cardH - pad));
 
     hovercard.style.left = `${Math.round(left)}px`;
     hovercard.style.top = `${Math.round(top)}px`;

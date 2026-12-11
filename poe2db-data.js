@@ -704,5 +704,364 @@ window.POE2DB_SPELLS = {
     ],
     "icon": "./assets/icons/bursting_plague.webp",
     "url": "https://poe2db.tw/us/Bursting_Plague"
+  },
+  "Freezing_Trap": {
+    "slug": "Freezing_Trap",
+    "name": "Freezing Trap",
+    "aliases": [
+      "Freezing Trap"
+    ],
+    "type": "Attack",
+    "category": "eclipse",
+    "tags": "Trigger, Trap, Projectile, AoE, Cold, Hazard, Fragment",
+    "props": [
+      "Tier: 1",
+      "Cost: (7—47) Mana",
+      "Cooldown Time: 6.00 s (2 Times)"
+    ],
+    "weapon": "Traps",
+    "desc": "Throw a Trap that emits an icy burst followed by a series of smaller explosions when Triggered, with very high potential to Freeze targets. Extracting Impale from a target Triggers Ice Fragments.",
+    "mods": [
+      "movement speed +% final while performing action [-70]",
+      "Converts 100% of Physical damage to Cold damage",
+      "300% more Freeze Buildup",
+      "Extracts up to 1 additional Impales on Hit",
+      "Explosion radius is 2 metres"
+    ],
+    "icon": "./assets/icons/freezing_trap.webp",
+    "url": "https://poe2db.tw/us/Freezing_Trap"
+  },
+  "Concussive_Trap": {
+    "slug": "Concussive_Trap",
+    "name": "Concussive Trap",
+    "aliases": [
+      "Concussive Trap"
+    ],
+    "type": "Attack",
+    "category": "eclipse",
+    "tags": "Trigger, Trap, AoE, Duration, Payoff, Hazard, Wind",
+    "props": [
+      "Tier: 3",
+      "Cost: (11—57) Mana",
+      "Cooldown Time: 6.00 s (3 Times)"
+    ],
+    "weapon": "Traps",
+    "desc": "Throw a Trap that emits a forceful blast wave when Triggered, causing significant Heavy Stun buildup. Frozen targets Hit have their icy coating shattered into an explosion, Ignited targets release a cone of embers that Spread the Ignite as Ignited Ground, and any gas clouds in the area are expanded.",
+    "mods": [
+      "movement speed +% final while performing action [-70]",
+      "500% more Stun buildup",
+      "Knocks Back Enemies",
+      "Shockwave radius is 3.2 metres",
+      "Consumes Freeze on Hit to cause an icy blastConsumes Ignite on Hit to create a burst of embers"
+    ],
+    "icon": "./assets/icons/concussive_trap.webp",
+    "url": "https://poe2db.tw/us/Concussive_Trap"
+  },
+  "Cluster_Trap": {
+    "slug": "Cluster_Trap",
+    "name": "Cluster Trap",
+    "aliases": [
+      "Cluster Trap"
+    ],
+    "type": "Attack",
+    "category": "eclipse",
+    "tags": "Trigger, Trap, Projectile, AoE, Physical, Hazard",
+    "props": [
+      "Tier: 13",
+      "Cost: (60—107) Mana",
+      "Cooldown Time: 8.00 s"
+    ],
+    "weapon": "Traps",
+    "desc": "Throw a Trap that fires a mass of small bomb Projectiles when Triggered. The bombs explode after a delay, or when Detonated. Both the Trap and the bombs Impale enemies with shrapnel when they explode.",
+    "mods": [
+      "movement speed +% final while performing action [-70]",
+      "Impales 3 times on Hit",
+      "200% more Impale Magnitude",
+      "Explosion radius is 2.4 metres",
+      "Detonation Time is 3 seconds"
+    ],
+    "icon": "./assets/icons/cluster_trap.webp",
+    "url": "https://poe2db.tw/us/Cluster_Trap"
+  },
+  "Electrocution_Trap": {
+    "slug": "Electrocution_Trap",
+    "name": "Electrocution Trap",
+    "aliases": [
+      "Electrocution Trap"
+    ],
+    "type": "Attack",
+    "category": "eclipse",
+    "tags": "Trigger, Trap, AoE, Lightning, Hazard",
+    "props": [
+      "Tier: 9",
+      "Cost: (25—64) Mana",
+      "Cooldown Time: 5.00 s (2 Times)"
+    ],
+    "weapon": "Traps",
+    "desc": "Throw a Trap that discharges a blast of electricity when Triggered, Electrocuting targets caught in the blast. Any Impale on targets Hit is Electrified, causing it to deal extra Lightning damage and also Electrocute when Extracted.",
+    "mods": [
+      "movement speed +% final while performing action [-70]",
+      "Converts 100% of Physical damage to Lightning damage",
+      "Lightning damage from this skill Contributes toElectrocution Buildup",
+      "150% more Electrocution buildup",
+      "Cannot Shock"
+    ],
+    "icon": "./assets/icons/electrocution_trap.webp",
+    "url": "https://poe2db.tw/us/Electrocution_Trap"
+  },
+  "Null_Trap": {
+    "slug": "Null_Trap",
+    "name": "Null Trap",
+    "aliases": [
+      "Null Trap"
+    ],
+    "type": "Attack",
+    "category": "poison",
+    "tags": "Trigger, Trap, AoE, Chaos, Duration, Remnant, Hazard",
+    "props": [
+      "Tier: 11",
+      "Cost: (25—53) Mana",
+      "Cooldown Time: 5.00 s"
+    ],
+    "weapon": "Traps",
+    "desc": "Throws a Trap that rips a hole in space when Triggered, dealing chaos damage and Triggering Grasp of Darkness on each target Hit.",
+    "mods": [
+      "movement speed +% final while performing action [-70]",
+      "Converts 100% of Physical damage to Chaos damage",
+      "Explosion radius is 3.2 metres",
+      "Remnants last for 12 seconds",
+      "Explosion radius is 1.8 metres"
+    ],
+    "icon": "./assets/icons/null_trap.webp",
+    "url": "https://poe2db.tw/us/Null_Trap"
+  },
+  "Shrapnel_Trap": {
+    "slug": "Shrapnel_Trap",
+    "name": "Shrapnel Trap",
+    "aliases": [
+      "Shrapnel Trap",
+      "Shrapnel"
+    ],
+    "type": "Attack",
+    "category": "eclipse",
+    "tags": "Trigger, Trap, AoE, Hazard",
+    "props": [
+      "Cost: 0 Mana",
+      "Cooldown Time: 3.00 s (4 Times)"
+    ],
+    "weapon": "Traps",
+    "desc": "Throw a Trap that sprays shards of metal when Triggered, damaging and Impaling nearby enemies.",
+    "mods": [
+      "movement speed +% final while performing action [-70]",
+      "Impales (3—5) times on Hit",
+      "150% more Impale Magnitude",
+      "Explosion radius is 1.8 metres"
+    ],
+    "icon": "./assets/icons/shrapnel_trap.webp",
+    "url": "https://poe2db.tw/us/Shrapnel_Trap"
+  },
+  "Thunderstorm": {
+    "slug": "Thunderstorm",
+    "name": "Thunderstorm",
+    "aliases": [
+      "Thunderstorm"
+    ],
+    "type": "Spell",
+    "category": "gold",
+    "tags": "AoE, Sustained, Lightning, Duration, Storm",
+    "props": [
+      "Tier: 5",
+      "Cost: (23—129) Mana",
+      "Cast Time: 0.90 sec",
+      "Critical Hit Chance: 9.00%"
+    ],
+    "weapon": "Level (14—90), (17—86) Str, (17—86) Int",
+    "desc": "Conjure a thunderstorm which causes lightning strikes and torrential rain in an area. Enemies in the area are Drenched, causing them to become Shocked or Frozen more easily. Plants in the area become Overgrown.",
+    "mods": [
+      "Deals (1—5) to (16—179) Lightning Damage",
+      "Storm radius is 2.3 metres",
+      "Impact radius is 0.8 metres",
+      "Storm duration is 12 seconds",
+      "Hits one target every 0.35 seconds"
+    ],
+    "icon": "./assets/icons/thunderstorm.webp",
+    "url": "https://poe2db.tw/us/Thunderstorm"
+  },
+  "Frost_Bomb": {
+    "slug": "Frost_Bomb",
+    "name": "Frost Bomb",
+    "aliases": [
+      "Frost Bomb"
+    ],
+    "type": "Spell",
+    "category": "gold",
+    "tags": "AoE, Cold, Duration, Orb, Remnant",
+    "props": [
+      "Tier: 1",
+      "Cost: (9—99) Mana",
+      "Cooldown Time: 6.00 s",
+      "Cast Time: 0.80 sec",
+      "Critical Hit Chance: 13.00%"
+    ],
+    "weapon": "Level (1—90), (4—157) Int",
+    "desc": "Create a pulsing Orb of frost. Each pulse inflicts Elemental Exposure on nearby enemies. When the Orb's duration ends, it Detonates, dealing Cold damage to surrounding enemies and leaving behind a Cold Infusion.",
+    "mods": [
+      "Deals (7—238) to (11—358) Cold Damage",
+      "Detonation Time is 4 seconds",
+      "Chills Enemies as though dealing 300% more damage",
+      "Infusion Remnants you create can be collected from any distance",
+      "Initially applies 30% Elemental Exposure and 2% Exposure per pulse, up to a maximum of 50%"
+    ],
+    "icon": "./assets/icons/frost_bomb.webp",
+    "url": "https://poe2db.tw/us/Frost_Bomb"
+  },
+  "Freezing_Mark": {
+    "slug": "Freezing_Mark",
+    "name": "Freezing Mark",
+    "aliases": [
+      "Freezing Mark"
+    ],
+    "type": "Mark",
+    "category": "gold",
+    "tags": "Buff, Cold, Duration",
+    "props": [
+      "Tier: 7",
+      "Cost: (33—79) Mana",
+      "Cooldown Time: 0.50 s"
+    ],
+    "weapon": "Level (22—90), (24—86) Dex, (24—86) Int",
+    "desc": "Mark a target, making them more susceptible to being Frozen. When the Marked target is Frozen, the Mark Activates, granting you a Buff which gives extra Cold damage and Consuming the Mark. Marking another target while you have the Buff will remove the Buff.",
+    "mods": [
+      "Limit 1 Marked targets",
+      "Hits against Marked enemy cause (28—35)% more Freeze buildup",
+      "Marked enemy becomes Frozen whenHit while Primed for Freeze",
+      "Mark duration is 8 seconds",
+      "Buff grants 30% of damage Gained as Cold damage"
+    ],
+    "icon": "./assets/icons/freezing_mark.webp",
+    "url": "https://poe2db.tw/us/Freezing_Mark"
+  },
+  "Elemental_Weakness": {
+    "slug": "Elemental_Weakness",
+    "name": "Elemental Weakness",
+    "aliases": [
+      "Elemental Weakness"
+    ],
+    "type": "Spell",
+    "category": "eclipse",
+    "tags": "AoE, Lightning, Cold, Fire, Duration, Curse, Repeatable",
+    "props": [
+      "Tier: 7",
+      "Cost: (76—178) Mana",
+      "Cast Time: 0.70 sec"
+    ],
+    "weapon": "Level (22—90), (41—157) Int",
+    "desc": "Curse all targets in an area after a short delay, lowering their Elemental Resistances.",
+    "mods": [
+      "Curse applies after 1.5 seconds delay",
+      "Curse does not apply to enemies above level (0—39)",
+      "Curse radius is (2—3.1) metres",
+      "Curse inflicts (-59—-46)% to Elemental Resistances",
+      "Curse duration is (8.2—9) seconds"
+    ],
+    "icon": "./assets/icons/elemental_weakness.webp",
+    "url": "https://poe2db.tw/us/Elemental_Weakness"
+  },
+  "Vulnerability": {
+    "slug": "Vulnerability",
+    "name": "Vulnerability",
+    "aliases": [
+      "Vulnerability"
+    ],
+    "type": "Spell",
+    "category": "eclipse",
+    "tags": "AoE, Physical, Duration, Curse, Repeatable",
+    "props": [
+      "Tier: 7",
+      "Cost: (76—178) Mana",
+      "Cast Time: 0.70 sec"
+    ],
+    "weapon": "Level (22—90), (41—157) Int",
+    "desc": "Curse all targets in an area after a short delay, making Hits against them ignore a portion of their Armour.",
+    "mods": [
+      "Curse applies after 1.5 seconds delay",
+      "Curse does not apply to enemies above level (0—39)",
+      "Curse radius is (2—3.1) metres",
+      "Curse inflicts -(382—19210) to Total Armour",
+      "Curse duration is (8.2—9) seconds"
+    ],
+    "icon": "./assets/icons/vulnerability.webp",
+    "url": "https://poe2db.tw/us/Vulnerability"
+  },
+  "Despair": {
+    "slug": "Despair",
+    "name": "Despair",
+    "aliases": [
+      "Despair"
+    ],
+    "type": "Spell",
+    "category": "poison",
+    "tags": "AoE, Chaos, Duration, Curse, Repeatable",
+    "props": [
+      "Tier: 9",
+      "Cost: (89—178) Mana",
+      "Cast Time: 0.70 sec"
+    ],
+    "weapon": "Level (31—90), (57—157) Int",
+    "desc": "Curse all targets in an area after a short delay, lowering their Chaos Resistance.",
+    "mods": [
+      "Curse applies after 1.5 seconds delay",
+      "Curse does not apply to enemies above level (0—47)",
+      "Curse inflicts (-49—-41)% to Chaos Resistance",
+      "Curse radius is (2.2—3.1) metres",
+      "Curse duration is (8.4—9) seconds"
+    ],
+    "icon": "./assets/icons/despair.webp",
+    "url": "https://poe2db.tw/us/Despair"
+  },
+  "Deep_Freeze": {
+    "slug": "Deep_Freeze",
+    "name": "Deep Freeze",
+    "aliases": [
+      "Deep Freeze"
+    ],
+    "type": "Support",
+    "category": "support",
+    "tags": "Cold",
+    "props": [
+      "Tier: 1",
+      "Category: Deep Freeze",
+      "Cost Multiplier: 120%"
+    ],
+    "weapon": "",
+    "desc": "Supports any Skill that Hits, causing Freeze it inflicts to last longer.",
+    "mods": [
+      "Supported Skills have 50% increased Freeze Duration on Enemies"
+    ],
+    "icon": "./assets/icons/deep_freeze.webp",
+    "url": "https://poe2db.tw/us/Deep_Freeze"
+  },
+  "Detonate": {
+    "slug": "Detonate",
+    "name": "Detonate",
+    "aliases": [
+      "Detonate"
+    ],
+    "type": "Trap",
+    "category": "gold",
+    "tags": "Detonator",
+    "props": [
+      "Tier: 9",
+      "Cost: (9—19) Mana"
+    ],
+    "weapon": "Traps",
+    "desc": "Trigger all of your placed Traps, causing them to detonate in the order in which you placed them. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness.",
+    "mods": [
+      "Has no Sockets",
+      "Traps Triggered have (8—30)% more area of effect",
+      "movement speed +% final while performing action [-70]"
+    ],
+    "icon": "./assets/icons/detonate.webp",
+    "url": "https://poe2db.tw/us/Detonate"
   }
 };

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Leveling Actes 1 à 6 — Shadow Dague PoE 2 (1.0)</title>
-  <meta name="description" content="Plan de leveling interactif Actes 1 à 6 et Maps pour le Shadow 100 % Dague sur Path of Exile 2 (1.0), avec checklists, jauge de Spirit et liens PoE2DB." />
+  <title>Leveling Actes 1 à 6 &amp; Starter Fubgun — Shadow PoE 2 (1.0)</title>
+  <meta name="description" content="Plan de leveling Shadow PoE 2 (1.0) : route 100 % Dagues avec checklists sauvegardées et section distincte Starter Fubgun (Infiltrator Pièges, paliers 1–5 à 52+)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
@@ -42,17 +42,23 @@
   <section class="page-banner">
     <div class="page-banner-inner">
       <div class="breadcrumb"><a href="./index.html">Accueil</a> / <span>Leveling Actes 1 à 6</span></div>
-      <h1>Plan de Leveling Actes 1 à 6 (Niv. 1 → 65)</h1>
-      <p>Cochez vos objectifs en direct pendant la campagne : votre progression et votre jauge de Spirit (0 → 120) restent sauvegardées localement. Survolez n'importe quel sort pour ouvrir sa fiche PoE2DB.</p>
+      <h1>Plan de Leveling : Route Dagues &amp; Starter Fubgun</h1>
+      <p>Deux routes volontairement <strong>séparées</strong> pour ne pas mélanger dagues et pièges dans l'Acte 1 : ta route <strong>100 % Dagues</strong> avec checklists sauvegardées ci-dessous, puis la section distincte <strong>Starter Fubgun (Infiltrator Pièges)</strong>.</p>
+      <div class="route-jump-bar">
+        <a class="btn btn-primary" href="#leveling">Route 100 % Dagues (Checklists)</a>
+        <a class="btn btn-secondary" href="#starter-fubgun">Starter Fubgun · Pièges (Paliers 1–52+)</a>
+        <a class="btn btn-ghost" href="./builds.html#projet-dagues">Voir le projet Blade of Night + Blade Vortex →</a>
+      </div>
     </div>
   </section>
 
   <main>
+    <!-- ROUTE 1: Existing 100% Dagger Leveling Route (Checklists & localStorage untouched) -->
     <section class="section" id="leveling" style="padding-top: 2.2rem;">
       <div class="section-header">
         <div>
-          <span class="section-eyebrow">Compagnon de campagne interactif</span>
-          <h2>Checklists, Spirit &amp; Liens de Gemmes</h2>
+          <span class="section-eyebrow">Route 01 • Option 100 % Dagues (Checklists sauvegardées)</span>
+          <h2>Checklists, Spirit &amp; Liens de Gemmes (Dagues)</h2>
         </div>
         <button type="button" class="btn btn-ghost" id="reset-progress-btn">Réinitialiser la progression</button>
       </div>
@@ -92,7 +98,7 @@
 
       <!-- Accessible Tabs -->
       <div class="tabs" id="leveling-tabs">
-        <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="Actes de la campagne Path of Exile 2">
+        <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="Actes de la campagne Path of Exile 2 (route dagues)">
           <button type="button" role="tab" id="tab-a1" aria-selected="true" focusgroupstart>Acte 1 <span class="tab-lvl">Niv. 1–15</span></button>
           <button type="button" role="tab" id="tab-a2" aria-selected="false">Acte 2 <span class="tab-lvl">Niv. 16–28</span></button>
           <button type="button" role="tab" id="tab-a3" aria-selected="false">Acte 3 <span class="tab-lvl">Niv. 29–40</span></button>
@@ -108,7 +114,7 @@
               <div class="act-banner-note">
                 <span>🗡️</span>
                 <div>
-                  <strong>Astuce Plage Niveau 1 (Dual Wield instantané) :</strong> Ramassez la première dague sur le zombie <em>sans l'équiper</em>, puis respawnez au checkpoint pour recevoir une seconde dague immédiatement. Laissez le piège de départ de côté.
+                  <strong>Astuce Plage Niveau 1 (Dual Wield instantané) :</strong> Ramassez la première dague sur le zombie <em>sans l'équiper</em>, puis respawnez au checkpoint pour recevoir une seconde dague immédiatement. Laissez le piège de départ de côté sur cette route 100 % dagues.
                 </div>
               </div>
 
@@ -136,7 +142,7 @@
                 </ul>
 
                 <div class="tree-box">
-                  <strong>Route Niv. 1–13 (style GuyThatDies + Fubgun) :</strong> Niv. 1–5 en <code>Contagion</code> + <code>Shroud</code> + <code>Viper Strike</code>, puis basculez sur <strong><code>Blade of Night</code></strong> (dès Niv. 6) pour le clear. <strong>Gardez</strong> vos <em>Artificer's / Alch / Regals / Exalts</em> pour plus tard !
+                  <strong>Route Niv. 1–13 (100 % Dagues) :</strong> Niv. 1–5 en <code>Contagion</code> + <code>Shroud</code> + <code>Viper Strike</code>, puis basculez sur <strong><code>Blade of Night</code></strong> (dès Niv. 6) pour le clear. <strong>Gardez</strong> vos <em>Artificer's / Alch / Regals / Exalts</em> pour plus tard !
                 </div>
               </div>
 
@@ -205,7 +211,7 @@
                   <li>
                     <label class="check-item">
                       <input type="checkbox" data-check-id="a2-asc1" />
-                      <span class="check-text"><strong>1re Ascendancy (Sekhemas)</strong> → Assassin : <strong>Reaper's Touch</strong> (buffé : +15 % vs Rares &amp; Uniques !) ou <strong>Lethal Venom</strong> (50 % / 16 s) <span class="check-badge asc">2 PTS</span></span>
+                      <span class="check-text"><strong>1re Ascendancy (Sekhemas)</strong> → Assassin : <strong>Reaper's Touch</strong> (+15 % vs Rares &amp; Uniques) ou <strong>Lethal Venom</strong> (50 % / 16 s) <span class="check-badge asc">2 PTS</span></span>
                     </label>
                   </li>
                   <li>
@@ -217,7 +223,7 @@
                 </ul>
 
                 <div class="tree-box">
-                  <strong>Arbre passif (Niv. 16–28) :</strong> Prenez <em>Poison Magnitude</em>, <em>Dual Wield Attack Speed</em> et <em>Evasion / Energy Shield</em>. <strong>Combo Jour J :</strong> <strong>Lethal Venom</strong> (buffé à <strong>50 % / 16 s</strong>) + <code>Swift Affliction I</code> (+30 % Ailment Magnitude &amp; -20 % Duration) est monstrueux — ne prenez <em>PAS</em> d'<em>Increased Poison Duration</em> !
+                  <strong>Arbre passif (Niv. 16–28) :</strong> Prenez <em>Poison Magnitude</em>, <em>Dual Wield Attack Speed</em> et <em>Evasion / Energy Shield</em>. <strong>Combo Jour J :</strong> <strong>Lethal Venom</strong> (<strong>50 % / 16 s</strong>) + <code>Swift Affliction I</code> (+30 % Ailment Magnitude &amp; -20 % Duration) — ne prenez <em>PAS</em> d'<em>Increased Poison Duration</em> !
                 </div>
               </div>
 
@@ -432,7 +438,7 @@
               <div class="act-banner-note">
                 <span>🌘</span>
                 <div>
-                  <strong>Power Spike Final 1.0 (Oriath — 24 nouvelles zones, 18 boss) :</strong> Vous débloquez la trinité endgame du Shadow : <code>Blade Vortex</code> (T11), <code>Cloak of Darkness</code> (Niv. 58) et l'ultime <code>Eclipse</code> (T13).
+                  <strong>Power Spike Final 1.0 (Actes 5 &amp; 6) :</strong> Vous débloquez la trinité endgame du Shadow : <code>Blade Vortex</code> (T11, attaque de dague canalisée), <code>Cloak of Darkness</code> (Niv. 58) et l'ultime <code>Eclipse</code> (T13).
                 </div>
               </div>
 
@@ -494,7 +500,7 @@
                   <div class="gem-link-row">
                     <div class="gem-link-header">
                       <span class="gem-active-name">Blade Vortex</span>
-                      <span class="gem-role">Tourbillon de lames (T11)</span>
+                      <span class="gem-role">Attaque de dague canalisée (T11)</span>
                     </div>
                     <div class="socket-chain">
                       <span class="socket-pill">Bursting Plague</span>
@@ -566,6 +572,143 @@
       </div>
     </section>
 
+    <!-- ROUTE 2: Distinct Starter Fubgun Section (Infiltrator Traps — 5 Brackets) -->
+    <section class="section" id="starter-fubgun" aria-labelledby="fubgun-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Route 02 • Section distincte — Starter Pièges</span>
+          <h2 id="fubgun-heading">Starter Fubgun · Shadow Infiltrator (Pièges)</h2>
+          <p class="section-desc">
+            Route de départ en 5 paliers basée sur le <a href="https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide" target="_blank" rel="noopener noreferrer">guide écrit de Fubgun (Mobalytics) ↗</a>, volontairement séparée de la route dagues ci-dessus. Les noms des gemmes sont conservés en anglais pour les retrouver directement en jeu.
+          </p>
+        </div>
+      </div>
+
+      <div class="status-legend" aria-label="Statut des informations de cette section">
+        <span class="status-badge ggg">● Confirmé par GGG / PoE2DB</span>
+        <span class="status-badge fubgun">◆ Recommandation Fubgun</span>
+        <span class="status-badge test">◇ À tester en jeu</span>
+      </div>
+
+      <div class="fubgun-brackets">
+        <!-- Palier 1-5 -->
+        <article class="bracket-card">
+          <div class="bracket-head">
+            <span class="bracket-lvl">Palier 1–5</span>
+            <span class="status-badge fubgun">◆ Fubgun</span>
+          </div>
+          <div class="bracket-rotation">
+            <code>Shroud</code> → <code>Ethereal Knives</code> <em>(en furtivité)</em> → <code>Freezing Trap</code>
+          </div>
+          <ul class="bracket-notes">
+            <li><strong>Dépannage boss uniquement :</strong> <code>Viper Strike</code> + <code>Brutality I</code> seulement si <code>Freezing Trap</code> est en recharge et que le boss est déjà empalé.</li>
+            <li><strong>Devourer :</strong> boss facultatif qui donne des gemmes.</li>
+          </ul>
+        </article>
+
+        <!-- Palier 6-14 -->
+        <article class="bracket-card">
+          <div class="bracket-head">
+            <span class="bracket-lvl">Palier 6–14</span>
+            <span class="status-badge fubgun">◆ Fubgun</span>
+          </div>
+          <div class="bracket-rotation">
+            <em>Dès que <code>Shrapnel</code> est dispo :</em> préparer <strong>4</strong> <code>Shrapnel</code> avant le combat → <code>Thunderstorm</code> → <code>Frost Bomb</code> → <strong>2</strong> <code>Freezing Trap</code> → <strong>3</strong> <code>Concussive Trap</code>
+          </div>
+          <ul class="bracket-notes">
+            <li><strong>Condition importante :</strong> lancer les 3 <code>Concussive Trap</code> <strong>seulement si le boss est gelé</strong>.</li>
+          </ul>
+        </article>
+
+        <!-- Palier 15-30 -->
+        <article class="bracket-card">
+          <div class="bracket-head">
+            <span class="bracket-lvl">Palier 15–30</span>
+            <span class="status-badge fubgun">◆ Fubgun</span>
+          </div>
+          <div class="bracket-rotation">
+            Préparer <strong>4</strong> <code>Shrapnel</code> → <code>Frost Bomb</code> → <code>Freezing Mark</code> → <code>Elemental Weakness</code> → <strong>2</strong> <code>Freezing Trap</code> → <strong>3</strong> <code>Concussive Trap</code> <em>(si gelé)</em>
+          </div>
+          <ul class="bracket-notes">
+            <li><code>Shroud</code> aide à récupérer les charges.</li>
+            <li><strong>Second set :</strong> garde une <strong>dague en second set</strong> pour lancer <code>Shroud</code>.</li>
+            <li><code>Ethereal Knives</code> peut sortir de la rotation après la première ascendance.</li>
+          </ul>
+        </article>
+
+        <!-- Palier 31-51 -->
+        <article class="bracket-card">
+          <div class="bracket-head">
+            <span class="bracket-lvl">Palier 31–51</span>
+            <span class="status-badge fubgun">◆ Fubgun</span>
+          </div>
+          <div class="bracket-rotation">
+            Ajouter <code>Deep Freeze</code> à <code>Freezing Trap</code> • Même préparation, puis une fois le boss gelé : <code>Shroud</code> → <strong>4</strong> <code>Concussive Trap</code> → <code>Detonate</code>
+          </div>
+          <ul class="bracket-notes">
+            <li>Enchaîner <code>Shroud</code> → 4 <code>Concussive Trap</code> → <code>Detonate</code> <strong>si les charges et la Darkness le permettent</strong>.</li>
+          </ul>
+        </article>
+
+        <!-- Palier 52+ -->
+        <article class="bracket-card endgame-plan">
+          <div class="bracket-head">
+            <span class="bracket-lvl">Palier 52+</span>
+            <div style="display: flex; gap: 0.35rem; flex-wrap: wrap;">
+              <span class="status-badge fubgun">◆ Plan Fubgun</span>
+              <span class="status-badge test">◇ À tester en jeu</span>
+            </div>
+          </div>
+          <div class="bracket-rotation">
+            <strong>Boss :</strong> préparer <strong>4</strong> <code>Shrapnel</code> → <code>Cluster Trap</code> → malédiction → <code>Electrocution Trap</code> → <code>Cluster Trap</code> → <code>Electrocution Trap</code>
+          </div>
+          <ul class="bracket-notes">
+            <li><strong>Malédiction :</strong> utilise <code>Vulnerability</code> avant la 3<sup>e</sup> épreuve, puis <code>Despair</code> après.</li>
+            <li><strong>Packs :</strong> <code>Null Trap</code> pour le clear de zone.</li>
+            <li><strong>Statut :</strong> présenté comme le <em>plan de Fubgun à tester en jeu</em>, pas comme un résultat mesuré.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Memo: Armes et ascendance -->
+      <div class="fubgun-memo-grid">
+        <div class="fubgun-memo-card">
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.6rem;">
+            <h3 style="margin: 0;">Mémo Armes pièges (bases)</h3>
+            <span class="status-badge fubgun">◆ Recommandation Fubgun</span>
+          </div>
+          <ul>
+            <li><strong>Clamping Trap</strong> vers le <strong>niv. 5</strong>.</li>
+            <li><strong>Shrapnel Trap</strong> vers le <strong>niv. 11</strong>.</li>
+            <li><strong>Réserver les orbes</strong> (<em>Alchemy, Regal, Exalted, Artificer's</em>) pour l'<strong>Urn Trap</strong> vers le <strong>niv. 16</strong>, selon le guide.</li>
+            <li><strong>Mise en garde tableau Mobalytics :</strong> ne traite <strong>pas</strong> « Ruzhan's Trap » (affiché dans le tableau Mobalytics) comme une gemme à tailler pour obtenir <code>Shrapnel</code>.</li>
+          </ul>
+        </div>
+
+        <div class="fubgun-memo-card">
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.6rem;">
+            <h3 style="margin: 0;">Mémo Ascendance Infiltrator</h3>
+            <span class="status-badge fubgun">◆ Recommandation Fubgun</span>
+          </div>
+          <p style="margin: 0 0 0.4rem; font-size: 0.88rem; color: var(--text-secondary);">Ordre des passifs d'ascendance :</p>
+          <div class="asc-order-chain">
+            <span class="asc-step-pill">1. Expert Planning</span>
+            <span class="asc-step-arrow">→</span>
+            <span class="asc-step-pill">2. Target: The Lord's Labyrinth</span>
+            <span class="asc-step-arrow">→</span>
+            <span class="asc-step-pill">3. Target: Maligaro's Workshop</span>
+          </div>
+          <p style="margin: 0 0 0.85rem; font-size: 0.84rem; color: var(--text-secondary);">
+            <strong>Précision :</strong> ce sont bien les <strong>noms des passifs d'ascendance Infiltrator</strong>, et <em>pas</em> les noms des épreuves d'ascendance.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+            <a class="btn btn-ghost" href="./builds.html#projet-dagues">Mon projet dagues (Blade of Night + Blade Vortex) →</a>
+            <a class="btn btn-ghost" href="./builds.html#sources">Sources &amp; Vérifications</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <nav class="page-pager" aria-label="Pagination du guide">
       <a class="pager-link prev" href="./index.html">
         <span class="pager-dir">← Page précédente</span>
@@ -573,7 +716,7 @@
       </a>
       <a class="pager-link next" href="./builds.html">
         <span class="pager-dir">Page suivante →</span>
-        <span class="pager-title">Builds, Ascendancies &amp; Méta 1.0</span>
+        <span class="pager-title">Builds, Starter &amp; Projet Dagues</span>
       </a>
     </nav>
   </main>
