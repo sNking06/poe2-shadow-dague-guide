@@ -22,10 +22,61 @@
   const resetBtn = document.getElementById("tree-reset-btn");
 
   const tooltip = document.getElementById("tree-tooltip");
+  const ttIcon = document.getElementById("tt-icon");
   const ttName = document.getElementById("tt-name");
   const ttType = document.getElementById("tt-type");
   const ttStats = document.getElementById("tt-stats");
   const ttFoot = document.getElementById("tt-foot");
+
+  // Lazy-loaded official GGG passive icon cache + local Ascendancy artwork emblems
+  const iconCache = new Map(); // url -> { img, status: 'loading' | 'ready' | 'error' }
+  const emblemImages = {};
+  const EMBLEM_SOURCES = {
+    Infiltrator: "./assets/ascendancy-infiltrator.jpg",
+    Assassin: "./assets/hero-shadow.jpg",
+    Shadow: "./assets/project-vortex.jpg"
+  };
+
+  for (const [key, src] of Object.entries(EMBLEM_SOURCES)) {
+    const img = new Image();
+    img.decoding = "async";
+    img.onload = () => {
+      emblemImages[key] = img;
+      requestDraw();
+    };
+    img.src = src;
+  }
+
+  function getIconUrl(iconIdx) {
+    if (iconIdx === undefined || iconIdx < 0 || !treeData || !treeData.icons) return "";
+    const rel = treeData.icons[iconIdx];
+    if (!rel) return "";
+    return rel.startsWith("Art/")
+      ? `https://cdn.poe2db.tw/image/${rel}`
+      : `${treeData.iconPrefix}${rel}`;
+  }
+
+  function getReadyIconImage(iconIdx) {
+    const url = getIconUrl(iconIdx);
+    if (!url) return null;
+    let entry = iconCache.get(url);
+    if (!entry) {
+      const img = new Image();
+      img.decoding = "async";
+      entry = { img, status: "loading" };
+      iconCache.set(url, entry);
+      img.onload = () => {
+        entry.status = "ready";
+        requestDraw();
+      };
+      img.onerror = () => {
+        entry.status = "error";
+      };
+      img.src = url;
+      return null;
+    }
+    return entry.status === "ready" ? entry.img : null;
+  }
 
   // State
   let treeData = null;
@@ -399,7 +450,28 @@
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = `tree-alloc-btn ${n.asc ? "asc-" + n.asc : ""}`.trim();
-      btn.innerHTML = `<span>${n.name}</span><span style="font-size:0.7rem;color:var(--text-muted);">${n.asc || (n.kind === 2 ? "Keystone" : n.kind === 3 ? "Jewel" : "Notable")}</span>`;
+      const left = document.createElement("span");
+      left.className = "tree-alloc-left";
+      const iconUrl = getIconUrl(n.iconIdx);
+      if (iconUrl) {
+        const img = document.createElement("img");
+        img.src = iconUrl;
+        img.alt = "";
+        img.className = "tree-alloc-icon";
+        img.loading = "lazy";
+        left.appendChild(img);
+      }
+      const label = document.createElement("span");
+      label.textContent = n.name;
+      left.appendChild(label);
+
+      const badge = document.createElement("span");
+      badge.style.fontSize = "0.7rem";
+      badge.style.color = "var(--text-muted)";
+      badge.textContent = n.asc || (n.kind === 2 ? "Keystone" : n.kind === 3 ? "Jewel" : "Notable");
+
+      btn.appendChild(left);
+      btn.appendChild(badge);
       btn.addEventListener("click", () => focusWorld(n.x, n.y, 0.2));
       li.appendChild(btn);
       notablesListEl.appendChild(li);
@@ -495,6 +567,9 @@
     document.querySelectorAll("#focus-shadow, #focus-assassin, #focus-infiltrator, #focus-all").forEach((b) => {
       b.setAttribute("aria-pressed", String(b.id === `focus-${zone}`));
     });
+    document.querySelectorAll("[data-tree-shortcut]").forEach((c) => {
+      c.classList.toggle("is-active", c.dataset.treeShortcut === zone);
+    });
     if (zone === "shadow") {
       const s = nodes[treeData.shadowStart];
       focusWorld(s.x + 1500, s.y - 1300, width < 640 ? 0.055 : 0.095);
@@ -519,23 +594,63 @@
     });
   }
 
-  function drawAscendancyHalo(cx, cy, r, title, fillRgba, strokeRgba, labelColor) {
+  function drawArtworkEmblem(cx, cy, r, key, title, strokeRgba, glowRgba, labelColor, veilAlpha = 0.56) {
     const p = worldToScreen(cx, cy);
     const sr = r * cam.scale;
+    if (p.x + sr < -40 || p.x - sr > width + 40 || p.y + sr < -40 || p.y - sr > height + 40) return;
+
     ctx.save();
+    // Circular clipped custom artwork
     ctx.beginPath();
     ctx.arc(p.x, p.y, sr, 0, Math.PI * 2);
-    ctx.fillStyle = fillRgba;
-    ctx.fill();
-    ctx.lineWidth = Math.max(1, 2 * cam.scale * 10);
+    ctx.save();
+    ctx.clip();
+
+    const img = emblemImages[key];
+    if (img && img.naturalWidth > 0) {
+      const scale = Math.max((sr * 2) / img.naturalWidth, (sr * 2) / img.naturalHeight);
+      const dw = img.naturalWidth * scale;
+      const dh = img.naturalHeight * scale;
+      ctx.drawImage(img, p.x - dw / 2, p.y - dh / 2, dw, dh);
+      // Dark atmospheric radial veil so passive lines & icons remain razor-sharp
+      const grad = ctx.createRadialGradient(p.x, p.y, sr * 0.15, p.x, p.y, sr);
+      grad.addColorStop(0, `rgba(9, 11, 18, ${veilAlpha * 0.65})`);
+      grad.addColorStop(1, `rgba(9, 11, 18, ${Math.min(0.88, veilAlpha + 0.24)})`);
+      ctx.fillStyle = grad;
+      ctx.fillRect(p.x - sr, p.y - sr, sr * 2, sr * 2);
+    } else {
+      ctx.fillStyle = glowRgba;
+      ctx.fill();
+    }
+    ctx.restore();
+
+    // Ornate double ring border
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, sr, 0, Math.PI * 2);
+    ctx.lineWidth = Math.max(1.5, Math.min(3.5, 22 * cam.scale));
     ctx.strokeStyle = strokeRgba;
     ctx.stroke();
 
-    if (sr > 45) {
-      ctx.font = `700 ${Math.max(11, Math.min(20, sr * 0.12))}px Cinzel, serif`;
-      ctx.fillStyle = labelColor;
+    if (sr > 35) {
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, sr - Math.max(4, sr * 0.03), 0, Math.PI * 2);
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = "rgba(212, 175, 90, 0.28)";
+      ctx.stroke();
+    }
+
+    if (title && sr > 48) {
+      const fontSize = Math.max(11, Math.min(20, sr * 0.11));
+      ctx.font = `700 ${fontSize}px Cinzel, serif`;
       ctx.textAlign = "center";
-      ctx.fillText(title, p.x, p.y - sr + Math.max(18, sr * 0.16));
+      const labelY = p.y - sr + Math.max(20, sr * 0.14);
+      ctx.fillStyle = "rgba(9, 11, 18, 0.72)";
+      const tw = ctx.measureText(title).width + 18;
+      ctx.beginPath();
+      ctx.roundRect(p.x - tw / 2, labelY - fontSize * 0.85, tw, fontSize * 1.25, 999);
+      ctx.fill();
+      ctx.fillStyle = labelColor;
+      ctx.fillText(title, p.x, labelY);
     }
     ctx.restore();
   }
@@ -546,9 +661,16 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, width, height);
 
-    // Subtle Ascendancy halos (Assassin & Infiltrator)
-    drawAscendancyHalo(13220, -10560, 1480, "ASSASSIN", "rgba(52, 211, 153, 0.06)", "rgba(52, 211, 153, 0.34)", "#6ee7b7");
-    drawAscendancyHalo(11470, -8340, 1580, "INFILTRATOR", "rgba(180, 108, 255, 0.07)", "rgba(180, 108, 255, 0.36)", "#d8b4fe");
+    // Illustrated circular emblems behind Shadow Start, Infiltrator & Assassin wheels
+    const emb = treeData.emblems || {};
+    if (emb.Shadow) {
+      drawArtworkEmblem(emb.Shadow.x, emb.Shadow.y, emb.Shadow.r, "Shadow", "SHADOW", "rgba(212, 175, 90, 0.55)", "rgba(212, 175, 90, 0.08)", "#f0d58c", 0.52);
+    }
+    const inf = emb.Infiltrator || { x: 11466.5, y: -8338.7, r: 1560 };
+    drawArtworkEmblem(inf.x, inf.y, inf.r, "Infiltrator", "INFILTRATOR • S-TIER", "rgba(180, 108, 255, 0.65)", "rgba(180, 108, 255, 0.09)", "#d8b4fe", 0.48);
+
+    const ass = emb.Assassin || { x: 13221.5, y: -10555.9, r: 1538 };
+    drawArtworkEmblem(ass.x, ass.y, ass.r, "Assassin", "ASSASSIN", "rgba(52, 211, 153, 0.55)", "rgba(52, 211, 153, 0.08)", "#6ee7b7", 0.52);
 
     // Precompute preview set for fast edge highlight
     const previewSet = new Set(previewPath);
@@ -670,8 +792,32 @@
       }
       ctx.fill();
 
-      // Node border
-      ctx.lineWidth = isHovered ? 2.6 : (n.kind >= 1 ? Math.max(1.2, 16 * cam.scale) : Math.max(0.7, 9 * cam.scale));
+      // Official GGG passive icon clipped cleanly inside the node when large enough
+      const minIconR = (n.kind === 1 || n.kind === 2 || n.asc) ? 4 : 5.5;
+      if (r >= minIconR && n.iconIdx >= 0 && n.kind !== 3) {
+        const iconImg = getReadyIconImage(n.iconIdx);
+        if (iconImg) {
+          ctx.save();
+          ctx.clip();
+          ctx.globalAlpha = (isAlloc || isHovered || isMatch) ? 1.0 : 0.76;
+          const ir = n.kind === 2 ? r * 1.15 : r;
+          ctx.drawImage(iconImg, p.x - ir, p.y - ir, ir * 2, ir * 2);
+          ctx.restore();
+        }
+      }
+
+      // Re-stroke crisp node border on top of the icon
+      ctx.beginPath();
+      if (n.kind === 2 || n.kind === 3) {
+        ctx.moveTo(p.x, p.y - r * 1.15);
+        ctx.lineTo(p.x + r * 1.15, p.y);
+        ctx.lineTo(p.x, p.y + r * 1.15);
+        ctx.lineTo(p.x - r * 1.15, p.y);
+        ctx.closePath();
+      } else {
+        ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+      }
+      ctx.lineWidth = isHovered ? 2.8 : (isAlloc ? Math.max(2, 20 * cam.scale) : (n.kind >= 1 ? Math.max(1.3, 16 * cam.scale) : Math.max(0.8, 9 * cam.scale)));
       if (isHovered) {
         ctx.strokeStyle = "#ffffff";
       } else if (isAlloc) {
@@ -729,6 +875,15 @@
     }
 
     ttName.textContent = node.name || "Passif";
+    if (ttIcon) {
+      const iconUrl = getIconUrl(node.iconIdx);
+      if (iconUrl) {
+        ttIcon.src = iconUrl;
+        ttIcon.hidden = false;
+      } else {
+        ttIcon.hidden = true;
+      }
+    }
     const typeLabels = ["Passif mineur", "Notable", "Keystone", "Châsse de Joyau", "Départ de classe", "Départ d'Ascendancy"];
     ttType.textContent = node.asc ? `Ascendancy ${node.asc} • ${typeLabels[node.kind]}` : typeLabels[node.kind];
 
@@ -945,6 +1100,31 @@
     showLocalToast("Arbre passif réinitialisé.");
   });
 
+  // Illustrated visual shortcut cards above toolbar
+  document.querySelectorAll("[data-tree-shortcut]").forEach((card) => {
+    card.addEventListener("click", () => {
+      const zone = card.dataset.focus;
+      const preset = card.dataset.preset;
+      document.querySelectorAll("[data-tree-shortcut]").forEach((c) => {
+        c.classList.toggle("is-active", c === card);
+      });
+      if (preset) {
+        activePreset = preset;
+        searchInput.value = "";
+        document.querySelectorAll(".preset-btn").forEach((b) => {
+          b.setAttribute("aria-pressed", String(b.dataset.preset === preset));
+        });
+        recomputeHighlights();
+      }
+      if (zone) {
+        focusZone(zone);
+      } else if (preset && matchIds.length) {
+        const first = nodes[matchIds[0]];
+        focusWorld(first.x, first.y, Math.max(cam.scale, 0.13));
+      }
+    });
+  });
+
   window.addEventListener("resize", resize);
 
   // Boot: fetch compact GGG 1.0.0 skilltree-data.json
@@ -960,7 +1140,7 @@
       adj = new Map();
 
       for (const [id, tuple] of Object.entries(treeData.nodes)) {
-        const [x, y, kind, asc, name, stats] = tuple;
+        const [x, y, kind, asc, name, stats, iconIdx = -1] = tuple;
         const obj = {
           id,
           x,
@@ -969,6 +1149,7 @@
           asc,
           name,
           stats,
+          iconIdx,
           searchBlob: `${name} ${asc} ${stats.join(" ")}`.toLowerCase()
         };
         nodes[id] = obj;

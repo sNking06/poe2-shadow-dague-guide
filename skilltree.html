@@ -43,14 +43,49 @@
   <section class="page-banner">
     <div class="page-banner-inner">
       <div class="breadcrumb"><a href="./index.html">Accueil</a> / <span>Skill Tree Officiel 1.0.0</span></div>
-      <h1>Passive Skill Tree 1.0.0 — Shadow, Infiltrator (S-Tier) &amp; Assassin</h1>
+      <h1>Passive Skill Tree 1.0.0 — Shadow &amp; Infiltrator</h1>
       <p>
-        Données extraites de l'export officiel GGG (<a href="https://github.com/grindinggear/poe2-skilltree-export" target="_blank" rel="noopener noreferrer"><code>poe2-skilltree-export</code> 1.0.0 preview ↗</a>) avec les <strong>35 nœuds de départ Shadow</strong> appliqués. Clique un nœud pour tracer le chemin le plus court, ou filtre directement sur <strong>Infiltrator</strong>, <strong>Pièges</strong> ou <strong>Empalement</strong>.
+        Arbre officiel GGG (<a href="https://github.com/grindinggear/poe2-skilltree-export" target="_blank" rel="noopener noreferrer"><code>poe2-skilltree-export</code> ↗</a>) avec les <strong>icônes officielles des passifs</strong>, les emblèmes <strong>Infiltrator &amp; Assassin</strong> et le calcul automatique du plus court chemin.
       </p>
     </div>
   </section>
 
   <main class="tree-page-main">
+    <!-- Illustrated Quick-Jump Visual Cards -->
+    <div class="tree-visual-strip" role="group" aria-label="Accès rapides illustrés sur l'arbre">
+      <button type="button" class="tree-visual-card is-active" data-tree-shortcut="shadow" data-focus="shadow" data-preset="none">
+        <img src="./assets/hero-shadow.jpg" alt="" />
+        <div class="tree-visual-meta">
+          <span>Zone de départ</span>
+          <strong>Départ Shadow (35 nœuds)</strong>
+        </div>
+      </button>
+
+      <button type="button" class="tree-visual-card" data-tree-shortcut="infiltrator" data-focus="infiltrator" data-preset="traps">
+        <img src="./assets/ascendancy-infiltrator.jpg" alt="" />
+        <div class="tree-visual-meta">
+          <span>S-Tier • Choix #1</span>
+          <strong>Infiltrator (8/8)</strong>
+        </div>
+      </button>
+
+      <button type="button" class="tree-visual-card" data-tree-shortcut="impale" data-focus="shadow" data-preset="impale">
+        <img src="./assets/project-vortex.jpg" alt="" />
+        <div class="tree-visual-meta">
+          <span>Projet Dagues</span>
+          <strong>Empalement &amp; Vortex</strong>
+        </div>
+      </button>
+
+      <button type="button" class="tree-visual-card" data-tree-shortcut="assassin" data-focus="assassin" data-preset="poison">
+        <img src="./assets/archetype-poison.jpg" alt="" />
+        <div class="tree-visual-meta">
+          <span>Alternative B-Tier</span>
+          <strong>Assassin (8/8)</strong>
+        </div>
+      </button>
+    </div>
+
     <!-- Controls Toolbar -->
     <div class="tree-toolbar" role="region" aria-label="Contrôles de l'arbre passif">
       <div class="tree-toolbar-row">
@@ -153,8 +188,11 @@
   <!-- Floating Node Tooltip -->
   <div class="tree-tooltip" id="tree-tooltip" role="tooltip" aria-hidden="true">
     <div class="tree-tooltip-head">
-      <h4 id="tt-name"></h4>
-      <div class="tree-tooltip-type" id="tt-type"></div>
+      <img class="tree-tooltip-icon" id="tt-icon" alt="" hidden />
+      <div>
+        <h4 id="tt-name"></h4>
+        <div class="tree-tooltip-type" id="tt-type"></div>
+      </div>
     </div>
     <div class="tree-tooltip-body" id="tt-stats"></div>
     <div class="tree-tooltip-foot" id="tt-foot"></div>
